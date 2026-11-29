@@ -18,12 +18,20 @@
 //     (새 플레이어 객체인지는 엔티티 번호 getId() 로 본다 — 새 객체마다 새 번호. KubeJS 6 에서 tickCount 는 undefined,
 //      java.lang.System 은 클래스 필터로 막힘)
 //   - 인챈트 레벨은 SME 자신의 ModEnchantmentHelper.getEnchantmentLevel 로 읽는다 (SME 와 똑같이 판단)
-//   - 고친 것은 서버 로그에 "[MoreUp] SME 능력치 보정" 으로 남긴다
+//   - 고친 것은 서버 로그에 "[MoreUp] SME 능력치 보정" 으로 남긴다 (1.14.5 부터 플레이어마다 1분에 한 줄)
+//
+// 1.14.5 (2026-11-29 사용자 요청 "인챈트 의 힘을 30% 너프", 범위 "특수 인챈트만"):
+//   보강·단련·생명력 강화·가벼운 칼날·공격 사거리 배율을 SME 원래 값의 0.7 배로 둔다 (MOREUP_SME_FIX_POWER).
+//   SME 는 장비를 낄 때 원래 값을 더하므로, 이 보정이 1초 안에 0.7 배 값으로 다시 맞춘다
+//   (끼거나 벗은 직후 최대 1초 동안은 SME 원래 계산 값이 보일 수 있다). 아이템 설명에 뜨는 수치는 SME 원래 값 그대로다.
+//   무거운 칼날(공격 속도 감소, 불리한 효과)과 블록 사거리(건축 편의)는 그대로 둔다
 // ============================================================
 
 const MOREUP_SME_FIX_INTERVAL = 20      // 몇 틱마다 검사할지 (20 = 1초)
 const MOREUP_SME_FIX_WAIT_ROUNDS = 2    // 접속·부활 직후 건너뛸 검사 횟수
 const MOREUP_SME_FIX_EPSILON = 0.0001
+const MOREUP_SME_FIX_POWER = 0.7        // 1.14.5: 특수 인챈트 30% 너프 (1 이면 SME 원래 값)
+const MOREUP_SME_FIX_LOG_GAP_MS = 60000 // 같은 플레이어 보정 로그는 1분에 한 줄
 
 const $SmeFixDefaultAttributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.DefaultAttributes')
 const $SmeFixEntityType = Java.loadClass('net.minecraft.world.entity.EntityType')
@@ -31,21 +39,23 @@ const $SmeFixEquipmentSlot = Java.loadClass('net.minecraft.world.entity.Equipmen
 const $SmeFixForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
 const $SmeFixResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
 
-// [능력치 ID, 인챈트 ID, 배율, 'armor' | 'hand', SME 설정 필드 이름] — 배율은 SME ArmorEnchantments·WeaponAttributes·ReachEnchantments 와 같음
+// [능력치 ID, 인챈트 ID, 배율, 'armor' | 'hand', SME 설정 필드 이름] — 배율은 SME ArmorEnchantments·WeaponAttributes·ReachEnchantments 원래 값
+// x MOREUP_SME_FIX_POWER (1.14.5 너프, 불리한 효과·건축 편의는 원래 값)
 const MOREUP_SME_FIX_RULES = [
-    ['minecraft:generic.armor', 'so_many_enchants:reinforcement', 2.0, 'armor', 'reinforcement'],
-    ['minecraft:generic.armor_toughness', 'so_many_enchants:temper', 1.0, 'armor', 'temper'],
-    ['minecraft:generic.max_health', 'so_many_enchants:health_boost', 2.0, 'armor', 'healthBoost'],
+    ['minecraft:generic.armor', 'so_many_enchants:reinforcement', 2.0 * MOREUP_SME_FIX_POWER, 'armor', 'reinforcement'],
+    ['minecraft:generic.armor_toughness', 'so_many_enchants:temper', 1.0 * MOREUP_SME_FIX_POWER, 'armor', 'temper'],
+    ['minecraft:generic.max_health', 'so_many_enchants:health_boost', 2.0 * MOREUP_SME_FIX_POWER, 'armor', 'healthBoost'],
     ['minecraft:generic.attack_speed', 'so_many_enchants:heavy_blade', -0.1, 'hand', 'heavyBlade'],
-    ['minecraft:generic.attack_speed', 'so_many_enchants:light_blade', 0.5, 'hand', 'lightBlade'],
+    ['minecraft:generic.attack_speed', 'so_many_enchants:light_blade', 0.5 * MOREUP_SME_FIX_POWER, 'hand', 'lightBlade'],
     ['forge:entity_reach', 'so_many_enchants:block_reach', 1.0, 'hand', 'blockReach'],
-    ['so_many_enchants:player.attack_distance', 'so_many_enchants:attack_reach', 1.5, 'hand', 'attackReach']
+    ['so_many_enchants:player.attack_distance', 'so_many_enchants:attack_reach', 1.5 * MOREUP_SME_FIX_POWER, 'hand', 'attackReach']
 ]
 
 let moreupSmeFixTable = null   // 처음 쓸 때 만든다 (레지스트리가 준비된 뒤)
 let moreupSmeFixCounter = 0
 let moreupSmeFixSeen = {}   // UUID 문자열 → { obj: 플레이어 엔티티 번호, rounds: 그 객체로 지나간 검사 횟수 } (퇴장 시 정리)
 let moreupSmeFixHelper = null
+let moreupSmeFixLogAt = {}  // UUID 문자열 → 마지막 보정 로그 시각(ms)
 
 function moreupSmeFixEnabled(field) {
     try {
@@ -119,7 +129,12 @@ function moreupSmeFixPlayer(player) {
         if (Math.abs(current - expected) < MOREUP_SME_FIX_EPSILON) return
         instance.setBaseValue(expected)
         fixed++
-        console.info(`[MoreUp] SME 능력치 보정: ${player.username} ${attrId} 기본값 ${current.toFixed(3)} → ${expected.toFixed(3)}`)
+        let logKey = String(player.stringUuid)
+        let now = Date.now()
+        if (!(moreupSmeFixLogAt[logKey] > now - MOREUP_SME_FIX_LOG_GAP_MS)) {
+            moreupSmeFixLogAt[logKey] = now
+            console.info(`[MoreUp] SME 능력치 보정: ${player.username} ${attrId} 기본값 ${current.toFixed(3)} → ${expected.toFixed(3)} (1분 동안 이 플레이어의 다음 보정 로그는 생략)`)
+        }
     })
     if (fixed > 0 && player.getHealth() > player.getMaxHealth()) player.setHealth(player.getMaxHealth())
     return fixed
@@ -159,6 +174,7 @@ ServerEvents.tick(event => {
 PlayerEvents.loggedOut(event => {
     try {
         delete moreupSmeFixSeen[String(event.player.stringUuid)]
+        delete moreupSmeFixLogAt[String(event.player.stringUuid)]
     } catch (e) {
         console.error(`[MoreUp] SME 능력치 보정 퇴장 정리 실패: ${e}`)
     }

@@ -11,7 +11,8 @@ badEyesight = false
 #Set this to false to change fluid recipes in the manual to use decimals on buckets instead of fractions
 fluidFractions = true
 #Controls if item tooltips should contain the tags names of items. These tooltips are only visible in advanced tooltip mode (F3+H)
-tagTooltips = true
+# More Up: 고급 툴팁(F3+H)에서 태그 목록이 길게 뜨는 것 끔 (2026-11-28 사용자 요청)
+tagTooltips = false
 #Increase the distance at which certain TileEntities (specifically windmills) are still visible. This is a modifier, so set it to 1 for default render distance, to 2 for doubled distance and so on.
 #Range: 0.0 ~ 1.7976931348623157E308
 increasedTileRenderdistance = 1.5

@@ -3,18 +3,18 @@
 	#Activates or disables enchantment
 	Active = true
 	#Chance of blocking an attack 0.15 at default.
-	Chance = 0.1005
+	Chance = 0.07035
 
 [Evasive]
 	#Activates or disables enchantment
 	Active = true
-	Chance = 0.15
+	Chance = 0.105
 
 [Agility]
 	#Activates or disables enchantment
 	Active = true
 	#Speed per level of enchantment
-	Speed = 0.007
+	Speed = 0.0049
 	#Max level of enchantment
 	"Max Level" = 2
 
@@ -22,7 +22,7 @@
 	#Activates or disables enchantment
 	Active = true
 	#Percentage of damage healed per level.
-	Percentage = 0.06
+	Percentage = 0.042
 	#Max level of enchantment
 	"Max Level" = 1
 
@@ -44,7 +44,7 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Percentual amount of health per level
-	Health = 0.07
+	Health = 0.049
 
 [Purge]
 	#Activates or disables enchantment
@@ -52,11 +52,11 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Chance per level
-	Chance = 0.07
+	Chance = 0.049
 	#Base bonus damage when purging a positive effect
-	"Base dmg" = 2.5
+	"Base dmg" = 1.75
 	#Damage bonus per level of purge
-	"Increase dmg" = 2.5
+	"Increase dmg" = 1.75
 
 ["Ash Destroyer"]
 	#Activates or disables enchantment
@@ -64,7 +64,7 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Percentage of damage per level
-	"Damage Increase" = 0.2
+	"Damage Increase" = 0.14
 
 [Headless]
 	#Activates or disables enchantment
@@ -76,13 +76,13 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Base damage bonus for poisoned enemies, doesnt scale with levels
-	"Poisoned base damage" = 2.25
+	"Poisoned base damage" = 1.575
 	#Damage bonus per level to poisoned enemies
-	"Poisoned bonus damage" = 0.75
+	"Poisoned bonus damage" = 0.525
 	#Base damage bonus for withered enemies, doesnt scale with levels
-	"Withered base damage" = 1.5
+	"Withered base damage" = 1.05
 	#Damage bonus per level to withered enemies
-	"Withered bonus damage" = 0.5
+	"Withered bonus damage" = 0.35
 
 ["Curse of Possession"]
 	#Activates or disables enchantment
@@ -94,7 +94,7 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Bonus attack speed per level
-	"Attack Speed" = 0.05
+	"Attack Speed" = 0.035
 
 ["Advanced Swifter Slashes"]
 	#Activates or disables enchantment
@@ -102,9 +102,9 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Bonus base attack speed
-	"Attack Speed Base" = 0.25
+	"Attack Speed Base" = 0.175
 	#Bonus attack speed per level
-	"Attack Speed" = 0.05
+	"Attack Speed" = 0.035
 
 ["Supreme Swifter Slashes"]
 	#Activates or disables enchantment
@@ -114,9 +114,9 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Bonus base attack speed
-	"Attack Speed Base" = 0.5
+	"Attack Speed Base" = 0.35
 	#Bonus attack speed per level
-	"Attack Speed" = 0.1
+	"Attack Speed" = 0.07
 
 ["Advanced Looting"]
 	#Activates or disables enchantment
@@ -142,7 +142,7 @@
 	#Max level of enchantment
 	"Max Level" = 4
 	#Percentage of damage that ignores reductions per level
-	Percentage = 0.175
+	Percentage = 0.1225
 
 ["Advanced Protection"]
 	#Activates or disables enchantment
@@ -214,9 +214,9 @@
 	#Activates or disables enchantment
 	Active = true
 	#Increased damage at level 1
-	"Base damage" = 4.0
+	"Base damage" = 2.8
 	#Increased damage per level
-	"Damage Increase" = 0.5
+	"Damage Increase" = 0.35
 
 ["Supreme Sharpness"]
 	#Activates or disables enchantment
@@ -228,13 +228,13 @@
 	#Activates or disables enchantment
 	Active = true
 	#Chance of ignoring iframes
-	Chance = 0.035
+	Chance = 0.0245
 
 [Range]
 	#Activates or disables enchantment
 	Active = true
 	#Multiplier Speed for arrows, below 1 will cause arrows to be slower
-	Boost = 1.15
+	Boost = 1.105
 
 ["Advanced Power"]
 	#Activates or disables enchantment
@@ -248,7 +248,7 @@
 	#Max level of enchantment
 	"Max Level" = 4
 	#Percentage of damage that ignores reductions per level
-	Percentage = 0.175
+	Percentage = 0.1225
 
 [Vulnerability]
 	#Activates or disables enchantment
@@ -256,13 +256,13 @@
 	#Max level of enchantment
 	"Max Level" = 4
 	#Percentage of damage increased per level
-	Percentage = 0.052
+	Percentage = 0.0364
 
 ["Double Edge"]
 	#Activates or disables enchantment
 	Active = true
 	#Percentage of damage dealt increased
-	"Damage Bonus" = 0.25
+	"Damage Bonus" = 0.175
 	#Percentage of damage dealt to itself
 	"Self Damage" = 0.5
 
@@ -272,7 +272,7 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Attack Speed Decrease
-	Percentage = 0.14
+	Percentage = 0.098
 
 ["Advanced Smite"]
 	#Activates or disables enchantment
@@ -300,9 +300,9 @@
 	#Max level of enchantment
 	"Max Level" = 4
 	#Base percentage of damage that ignores armor
-	Base = 0.1005
+	Base = 0.07035
 	#Percentage of damage that ignores armor per level
-	Percentage = 0.1005
+	Percentage = 0.07035
 
 ["Magic Piercing"]
 	#Activates or disables enchantment
@@ -310,9 +310,9 @@
 	#Max level of enchantment
 	"Max Level" = 4
 	#Base percentage of damage that ignores armor
-	Base = 0.1005
+	Base = 0.07035
 	#Percentage of damage that ignores enchantments per level
-	Percentage = 0.1005
+	Percentage = 0.07035
 
 ["Critical Strike"]
 	#Activates or disables enchantment
@@ -320,11 +320,11 @@
 	#Max level of enchantment
 	"Max Level" = 4
 	#Percentage of damage per level
-	"Level Damage Increase" = 0.25
+	"Level Damage Increase" = 0.175
 	#Base percentage damage
-	"Base Damage Increase" = 0.5
+	"Base Damage Increase" = 0.35
 	#Percentage chance per level
-	"Chance Increase" = 0.05
+	"Chance Increase" = 0.035
 
 ["Giant Slayer"]
 	#Activates or disables enchantment
@@ -332,9 +332,9 @@
 	#Max level of enchantment
 	"Max Level" = 4
 	#Percentage of damage per level
-	"Level Damage Increase" = 0.01
+	"Level Damage Increase" = 0.007
 	#Base percentage damage
-	"Base Damage Increase" = 0.02
+	"Base Damage Increase" = 0.014
 	#Max damage bonus possible
 	"Max damage" = 10.0
 
@@ -344,9 +344,9 @@
 	#Max level of enchantment
 	"Max Level" = 4
 	#Percentage of missing health as damage per level
-	"Level Damage Increase" = 0.1
+	"Level Damage Increase" = 0.07
 	#Base Percentage of missing health as damage
-	"Base Damage Increase" = 0.1
+	"Base Damage Increase" = 0.07
 	#Max damage bonus possible
 	"Max damage" = 10.0
 
@@ -356,7 +356,7 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Max amount of absorption per level
-	Absorption = 1.5
+	Absorption = 1.05
 
 [Heating]
 	#Activates or disables enchantment
@@ -398,7 +398,7 @@
 	#Max level of enchantment
 	"Max Level" = 4
 	#Increase in damage per kill
-	"Damage Increase" = 0.06
+	"Damage Increase" = 0.042
 	#Initial max amount of kills
 	"Base kills" = 80
 	#Increase in max amount of kills per level
@@ -422,7 +422,7 @@
 	#Increase duration in ticks per level
 	"Duration per level" = 20
 	#Increased thorn damage if target is already on fire
-	"Multiplier bonus" = 1.5
+	"Multiplier bonus" = 1.35
 
 ["Freezing Thorns"]
 	#Activates or disables enchantment
@@ -434,7 +434,7 @@
 	#Increase duration in ticks per level
 	"Duration per level" = 20
 	#Increased thorn damage if target is already freezing
-	"Multiplier bonus" = 1.5
+	"Multiplier bonus" = 1.35
 
 [Cleaving]
 	#Activates or disables enchantment
@@ -442,9 +442,9 @@
 	#Max level of enchantment
 	"Max Level" = 3
 	#Increased percentage per level
-	"Increased percentage" = 0.1
+	"Increased percentage" = 0.07
 	#Base Percentage of damage
-	"Base percentage" = 0.1
+	"Base percentage" = 0.07
 	#This activates the tweak, if set to false, the will disable the enchantment in some cases
 	"Cleaving Tweak" = true
 
@@ -496,11 +496,11 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Bonus flat damage per level
-	"Flat Bonus" = 1.25
+	"Flat Bonus" = 0.875
 	#Amount of extra freezing amount needed to deal even more damage, an integer
 	Threshold = 0
 	#Percentual bonus damage per level when the freezing point is reached
-	"Percentage Bonus" = 0.1
+	"Percentage Bonus" = 0.07
 
 ["Natural Blocking"]
 	#Activates or disables enchantment
@@ -508,9 +508,9 @@
 	#Max level of enchantment
 	"Max Level" = 2
 	#Percentage of damage reduced as base
-	"Base reduction" = 0.1
+	"Base reduction" = 0.07
 	#Damage reduction per level
-	"Reduction per level" = 0.05
+	"Reduction per level" = 0.035
 
 [Repairable]
 	#Activates or disables enchantment
@@ -526,9 +526,9 @@
 	#Max level of enchantment
 	"Max Level" = 2
 	#Base percentage of healing
-	"Base increase" = 0.1
+	"Base increase" = 0.07
 	#Percentage of healing increase per level
-	"Level increase" = 0.05
+	"Level increase" = 0.035
 
 ["Advanced Razors Edge, only works if Spartan Weaponry is on"]
 	#Activates or disables enchantment
@@ -558,11 +558,11 @@
 	#Max level of enchantment
 	"Max Level" = 5
 	#Base damage bonus for slowed enemies, doesnt scale with levels
-	"Slowed base damage" = 0.75
+	"Slowed base damage" = 0.525
 	#Damage bonus per level to slowed enemies
-	"Slowed bonus damage" = 1.25
+	"Slowed bonus damage" = 0.875
 	#Base damage bonus for weakened enemies, doesnt scale with levels
-	"Weakened base damage" = 0.75
+	"Weakened base damage" = 0.525
 	#Damage bonus per level to weakened enemies
-	"Weakened bonus damage" = 0.75
+	"Weakened bonus damage" = 0.525
 

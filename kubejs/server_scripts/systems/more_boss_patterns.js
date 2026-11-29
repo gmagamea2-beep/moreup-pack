@@ -8,6 +8,7 @@
 // 그 위에 예고(파티클·소리·액션바)가 있는 패턴을 몇 초마다 하나씩 쓴다.
 //   1단계(체력 100~66%): 황혼 낙인, 유성우, 별의 고리, 그림자 도약, 황혼의 창, 월식
 //   2단계(66~33%)     : + 중력 붕괴, 영혼 사슬, 황혼의 장막, 흩어지는 별빛, 황혼의 눈
+//   (1.14.5) 2단계부터 : + 부식의 황혼 (갑옷 4부위 내구도 최대치의 30%씩, 1 남김)
 //   3단계(33% 이하)   : + 시간 역행, 심판의 운석, 기존 패턴 강화
 //   체력 20%·8%       : 최후의 황혼 (안전 지대 밖에 있으면 큰 피해, 한 번씩)
 //
@@ -75,7 +76,9 @@ const MOREUP_MORE_PATTERNS = {
     eclipse:         { enabled: true, weight: 9,  minPhase: 1, cooldown: 18, damage: 10, delay: 50, flipDelay: 35 },
     star_scatter:    { enabled: true, weight: 8,  minPhase: 2, cooldown: 22, damage: 8,  radius: 4.0, delay: 60, maxMarks: 8 },
     dusk_gaze:       { enabled: true, weight: 8,  minPhase: 2, cooldown: 28, damage: 9,  delay: 50, angle: 60, slowSeconds: 3 },
-    judgment_meteor: { enabled: true, weight: 8,  minPhase: 3, cooldown: 26, damage: 10, radius: 4.0, delay: 70, need: 3, failMultiplier: 1.5, minShare: 0.3 }
+    judgment_meteor: { enabled: true, weight: 8,  minPhase: 3, cooldown: 26, damage: 10, radius: 4.0, delay: 70, need: 3, failMultiplier: 1.5, minShare: 0.3 },
+    // 1.14.5 (2026-11-29): 갑옷 내구도 부식. armorLoss = 부위마다 최대 내구도의 비율 (내구도 1 아래로는 안 깎음)
+    dusk_corrosion:  { enabled: true, weight: 8,  minPhase: 2, cooldown: 30, damage: 5,  radius: 9.0, radius3: 11.0, delay: 50, armorLoss: 0.30 }
 }
 
 // 테스트 서버 전용: 이 태그가 붙은 엔티티도 대상에 넣는다 (평소에는 null)
@@ -823,6 +826,64 @@ MOREUP_MORE_PATTERN_FNS.judgment_meteor = (rec, boss, targets, phase) => {
         })
     })
     return cfg.delay + 15
+}
+
+// 16. 부식의 황혼 (1.14.5, 2026-11-29 사용자 요청 "모어에게 갑옷에 내구도를 심각하게 깍는거 하나넣어주고"):
+//     모어 둘레에 녹색 부식 안개 원을 그리고 2.5초 뒤 터진다. 원 안에 있으면 작은 피해 + 갑옷 4부위가
+//     각각 최대 내구도의 armorLoss(30%)만큼 깎인다. 내구도는 1 아래로 내려가지 않는다 (부서지지 않음, 사용자 결정 "안 부수기").
+//     피하려면 원 밖으로 멀리 떨어진다. 3단계에서는 원이 더 넓다
+const $MoreUpMoreEquipSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot')
+const MOREUP_MORE_ARMOR_SLOTS = [$MoreUpMoreEquipSlot.HEAD, $MoreUpMoreEquipSlot.CHEST, $MoreUpMoreEquipSlot.LEGS, $MoreUpMoreEquipSlot.FEET]
+
+// 대상이 입은 갑옷 4부위의 내구도를 최대치의 ratio 만큼 깎는다 (최소 1 남김). 깎은 부위 수를 돌려준다
+function moreupMoreCorrodeArmor(t, ratio) {
+    let hit = 0
+    MOREUP_MORE_ARMOR_SLOTS.forEach(slot => {
+        let stack = t.getItemBySlot(slot)
+        if (stack == null || stack.isEmpty() || !stack.isDamageableItem()) return
+        let max = Number(stack.getMaxDamage())
+        if (!(max > 1)) return
+        let now = Number(stack.getDamageValue())
+        let next = Math.min(max - 1, now + Math.max(1, Math.ceil(max * ratio)))
+        if (next <= now) return
+        stack.setDamageValue(next)
+        hit++
+    })
+    return hit
+}
+
+MOREUP_MORE_PATTERN_FNS.dusk_corrosion = (rec, boss, targets, phase) => {
+    let cfg = MOREUP_MORE_PATTERNS.dusk_corrosion
+    let r = phase >= 3 ? cfg.radius3 : cfg.radius
+    let cx = boss.x
+    let cy = boss.y
+    let cz = boss.z
+    moreupMoreWarn(targets, 'message.moreup.more.dusk_corrosion')
+    moreupMoreSound(rec, 'minecraft:entity.zombie_villager.converted', cx, cy, cz, 2, 0.5)
+    moreupMoreRepeat(rec, 0, Math.floor(cfg.delay / 5), 5, (b, i) => {
+        moreupMoreCircle(rec, 'minecraft:dust 0.35 0.75 0.15 2.0', cx, cy + 0.2, cz, r, r * 3)
+        moreupMoreParticle(rec, 'minecraft:sneeze', cx, cy + 1, cz, r / 2, 0.6, r / 2, 0.01, 25)
+        if (i % 4 === 0) {
+            let left = Math.max(1, Math.ceil((cfg.delay - i * 5) / 20))
+            moreupMoreWarn(moreupMoreTargets(b), 'message.moreup.more.dusk_corrosion.count', [String(left)])
+        }
+    })
+    moreupMoreLater(rec, cfg.delay, b => {
+        moreupMoreParticle(rec, 'minecraft:item_slime', cx, cy + 0.8, cz, r / 2, 0.5, r / 2, 0.1, 80)
+        moreupMoreParticle(rec, 'minecraft:large_smoke', cx, cy + 0.5, cz, r / 2, 0.3, r / 2, 0.02, 40)
+        moreupMoreSound(rec, 'minecraft:block.lava.extinguish', cx, cy, cz, 2, 0.5)
+        moreupMoreTargets(b).forEach(t => {
+            if (Math.abs(t.y - cy) > 4 || moreupMoreDist2(t.x, t.z, cx, cz) > r * r) return
+            moreupMoreHurt(rec, t, cfg.damage)
+            let n = 0
+            try { n = moreupMoreCorrodeArmor(t, cfg.armorLoss) } catch (e) { moreupMoreError('갑옷 부식', e) }
+            if (n > 0) {
+                moreupMoreWarn([t], 'message.moreup.more.dusk_corrosion.hit')
+                moreupMoreSound(rec, 'minecraft:entity.item.break', t.x, t.y, t.z, 1, 0.6)
+            }
+        })
+    })
+    return cfg.delay + 10
 }
 
 // ---------- 평타 강화 (1.14.2) ----------
