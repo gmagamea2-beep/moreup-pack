@@ -42,5 +42,15 @@
   "item.appflux.part_flux_accessor": "플럭스 접속기",
   "item.appflux.printed_energy_processor": "인쇄된 에너지 회로",
   "item.appflux.redstone_crystal": "레드스톤 수정",
-  "item.appflux.sky_harden_insulating_resin": "하늘돌 절연 수지"
+  "item.appflux.sky_harden_insulating_resin": "하늘돌 절연 수지",
+  "item.appflux.induction_card.tooltip": "AE 장치가 에너지를 받거나 보낼 수 있게 한다",
+  "item.appflux.induction_card.tooltip.02": "휴대용 FE 셀이 플레이어 인벤토리를 충전할 수 있게 한다",
+  "block.appflux.flux_accessor.tooltip.1": "네트워크에서 에너지를 끌어온다.",
+  "block.appflux.flux_accessor.tooltip.2": "에너지를 밀어 보내려면 바깥쪽 케이블이 필요하다",
+  "appflux.key.flux": "에너지",
+  "appflux.type.fe.name": "FE",
+  "appflux.type.gteu.name": "EU(GT)",
+  "appflux.cell.storage": "저장량: %s %s",
+  "group.pattern_provider.name": "ME 패턴 공급기",
+  "group.fe_portable_cells.name": "휴대용 FE 셀"
 }

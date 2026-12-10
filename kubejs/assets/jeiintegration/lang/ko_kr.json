@@ -1,0 +1,13 @@
+{
+  "tooltip.jeiintegration.burnTime": "연소 시간:",
+  "tooltip.jeiintegration.burnTime.suffix": "틱",
+  "tooltip.jeiintegration.durability": "내구도:",
+  "tooltip.jeiintegration.enchantability": "마법 부여 효율:",
+  "tooltip.jeiintegration.hunger": "허기:",
+  "tooltip.jeiintegration.saturation": "포화:",
+  "tooltip.jeiintegration.maxStackSize": "최대 묶음 크기:",
+  "tooltip.jeiintegration.nbtTagData": "NBT:",
+  "tooltip.jeiintegration.registryName": "ID:",
+  "tooltip.jeiintegration.tags": "태그:",
+  "tooltip.jeiintegration.translationKey": "번역 키:"
+}

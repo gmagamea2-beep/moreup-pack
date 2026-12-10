@@ -10,6 +10,7 @@
 	quests: [
 		{
 			description: ["엔더 성채 주변의 거대한 골렘."]
+			icon: "cataclysm:ender_golem_spawn_egg"
 			id: "40A09AD527E4AD7B"
 			rewards: [
 				{
@@ -27,7 +28,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "78BF850709388265"
 					team_reward: false
@@ -41,22 +41,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:ender_golem"
-					id: "7D4BC622CE930B37"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:ender_golem"
+				id: "7D4BC622CE930B37"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&5&l[ ⚔ 엔더 골렘 ]"
 			x: 0.0d
 			y: 0.0d
-			icon: "cataclysm:ender_golem_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["40A09AD527E4AD7B"]
+			icon: "cataclysm:the_prowler_spawn_egg"
 			id: "372AE85B49983247"
 			rewards: [
 				{
@@ -74,7 +72,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 75"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7143ACE73A1F9419"
 					team_reward: false
@@ -82,28 +79,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "0BC881A15AF75017"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:the_prowler"
-					id: "70E63757F6EE1CF7"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:the_prowler"
+				id: "70E63757F6EE1CF7"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&7&l[ ⚔ 프라울러 ]"
 			x: 1.75d
 			y: -5.25d
-			icon: "cataclysm:the_prowler_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["372AE85B49983247"]
+			icon: "cataclysm:void_core"
 			id: "78B6E50574439EAE"
 			rewards: [
 				{
@@ -121,7 +115,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 125"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "2BCB89C2E06888C3"
 					team_reward: false
@@ -135,22 +128,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:ender_guardian"
-					id: "037AFFED5458CFE9"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:ender_guardian"
+				id: "037AFFED5458CFE9"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&5&l[ ⚔ 엔더 가디언 ]"
 			x: 3.5d
 			y: -5.25d
-			icon: "cataclysm:void_core"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["78B6E50574439EAE"]
+			icon: "cataclysm:void_core"
 			id: "2AEC281070208502"
 			rewards: [
 				{
@@ -168,7 +159,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7A1B05892487CCD1"
 					team_reward: false
@@ -176,21 +166,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7ECD18696D71954B"
-					item: "cataclysm:void_core"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7ECD18696D71954B"
+				item: "cataclysm:void_core"
+				type: "item"
+			}]
 			title: "&5&l[ ✦ 공허의 핵 ]"
 			x: 5.25d
 			y: -3.75d
-			icon: "cataclysm:void_core"
 		}
 		{
 			dependencies: ["40A09AD527E4AD7B"]
 			description: ["위더의 기계 사도."]
+			icon: "cataclysm:witherite_ingot"
 			id: "7606ADACA99106CD"
 			rewards: [
 				{
@@ -207,7 +195,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 125"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7D06CD1A18891C8C"
 					team_reward: false
@@ -221,22 +208,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:the_harbinger"
-					id: "7E2390AEE08D32D8"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:the_harbinger"
+				id: "7E2390AEE08D32D8"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&4&l[ ⚔ 하빈저 ]"
 			x: 1.75d
 			y: -3.75d
-			icon: "cataclysm:witherite_ingot"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["7606ADACA99106CD"]
+			icon: "cataclysm:witherite_ingot"
 			id: "72F09941B139DD86"
 			rewards: [
 				{
@@ -254,7 +239,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "72CA2ECDBB3E237B"
 					team_reward: false
@@ -262,21 +246,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "70D62481B6106B6C"
-					item: "cataclysm:witherite_ingot"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "70D62481B6106B6C"
+				item: "cataclysm:witherite_ingot"
+				type: "item"
+			}]
 			title: "&8&l[ ✦ 위더라이트 주괴 ]"
 			x: 3.5d
 			y: -3.75d
-			icon: "cataclysm:witherite_ingot"
 		}
 		{
 			dependencies: ["7606ADACA99106CD"]
 			description: ["네더의 용암 요새."]
+			icon: "cataclysm:monstrous_horn"
 			id: "7E9BC7E8533C073C"
 			rewards: [
 				{
@@ -294,7 +276,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 150"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "59F044CECB422D40"
 					team_reward: false
@@ -302,28 +283,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "4159CEDDA033B263"
 					item: "moreup:boss_essence_legendary"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:netherite_monstrosity"
-					id: "4B490C6B891EE2AF"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:netherite_monstrosity"
+				id: "4B490C6B891EE2AF"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&c&l[ ⚔ 네더라이트 몬스트로시티 ]"
 			x: 3.5d
 			y: -2.25d
-			icon: "cataclysm:monstrous_horn"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["7E9BC7E8533C073C"]
+			icon: "cataclysm:monstrous_horn"
 			id: "7C338CDA10B8EA7C"
 			rewards: [
 				{
@@ -341,7 +319,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "21E4EDED84AD8590"
 					team_reward: false
@@ -349,21 +326,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "75E125B1D92856E3"
-					item: "cataclysm:monstrous_horn"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "75E125B1D92856E3"
+				item: "cataclysm:monstrous_horn"
+				type: "item"
+			}]
 			title: "&c&l[ ✦ 괴물의 뿔 ]"
 			x: 5.25d
 			y: -2.25d
-			icon: "cataclysm:monstrous_horn"
 		}
 		{
 			dependencies: ["7606ADACA99106CD"]
 			description: ["심해의 왕."]
+			icon: "cataclysm:abyssal_egg"
 			id: "7655FEEDD3468043"
 			rewards: [
 				{
@@ -380,7 +355,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 150"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7E6578AA6C8615AE"
 					team_reward: false
@@ -388,29 +362,26 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "0902254E6BC6EAA6"
 					item: "moreup:boss_essence_legendary"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:the_leviathan"
-					id: "76A7B28AB293F864"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:the_leviathan"
+				id: "76A7B28AB293F864"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&3&l[ ⚔ 레비아탄 ]"
 			x: 3.5d
 			y: -0.75d
-			icon: "cataclysm:abyssal_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["7606ADACA99106CD"]
 			description: ["사막 깊은 곳의 고대 존재."]
+			icon: "cataclysm:remnant_skull"
 			id: "7C0D32AAA1AC0150"
 			rewards: [
 				{
@@ -427,7 +398,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 150"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "701EB843646D217D"
 					team_reward: false
@@ -435,28 +405,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "79DE46BAC6EF43A4"
 					item: "moreup:boss_essence_legendary"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:ancient_remnant"
-					id: "13DBEEDA8FACBA91"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:ancient_remnant"
+				id: "13DBEEDA8FACBA91"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&6&l[ ⚔ 고대의 잔해 ]"
 			x: 3.5d
 			y: 0.75d
-			icon: "cataclysm:remnant_skull"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["7606ADACA99106CD"]
+			icon: "cataclysm:cursium_ingot"
 			id: "7792E230A1B61B23"
 			rewards: [
 				{
@@ -474,7 +441,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 150"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "762A6FFFB26EBED4"
 					team_reward: false
@@ -482,28 +448,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "2499910A4AE52180"
 					item: "moreup:boss_essence_legendary"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:maledictus"
-					id: "77139681E0C37967"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:maledictus"
+				id: "77139681E0C37967"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&b&l[ ⚔ 말레딕투스 ]"
 			x: 3.5d
 			y: 2.25d
-			icon: "cataclysm:cursium_ingot"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["7606ADACA99106CD"]
+			icon: "cataclysm:essence_of_the_storm"
 			id: "75950DF7D7A1F962"
 			rewards: [
 				{
@@ -521,7 +484,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 150"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "2CE8290FE801493B"
 					team_reward: false
@@ -529,29 +491,32 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "23A38DEC7C900EC7"
 					item: "moreup:boss_essence_legendary"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:scylla"
-					id: "70A19986CF723357"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:scylla"
+				id: "70A19986CF723357"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&9&l[ ⚔ 스킬라 ]"
 			x: 3.5d
 			y: 3.75d
-			icon: "cataclysm:essence_of_the_storm"
-			shape: "hexagon"
 		}
 		{
-			dependencies: ["7E9BC7E8533C073C", "7655FEEDD3468043", "7C0D32AAA1AC0150", "7792E230A1B61B23", "75950DF7D7A1F962"]
+			dependencies: [
+				"7E9BC7E8533C073C"
+				"7655FEEDD3468043"
+				"7C0D32AAA1AC0150"
+				"7792E230A1B61B23"
+				"75950DF7D7A1F962"
+			]
 			description: ["불꽃의 기사. 최종 보스에 버금가는 1티어 보스."]
+			icon: "cataclysm:ignitium_ingot"
 			id: "722C6806E3F3A942"
 			rewards: [
 				{
@@ -569,7 +534,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 250"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "799D9BCA63252192"
 					team_reward: false
@@ -583,23 +547,21 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:ignis"
-					id: "54042DC057BA5D73"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:ignis"
+				id: "54042DC057BA5D73"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&6&l[ ⚔ 이그니스 ]"
 			x: 5.25d
 			y: -0.75d
-			icon: "cataclysm:ignitium_ingot"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["722C6806E3F3A942"]
 			description: ["대보스 8종의 증표를 모으면 &e세계의 파편: 전쟁&r을 만들 수 있다."]
+			icon: "cataclysm:ignitium_ingot"
 			id: "743D097D51B18A81"
 			rewards: [
 				{
@@ -616,7 +578,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 150"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "65C162A3E1F7CA0F"
 					team_reward: false
@@ -669,10 +630,10 @@
 			title: "&4&l[ ✦ 대재앙의 증표 ]"
 			x: 7.0d
 			y: -0.75d
-			icon: "cataclysm:ignitium_ingot"
 		}
 		{
 			dependencies: ["40A09AD527E4AD7B"]
+			icon: "cataclysm:coral_golem_spawn_egg"
 			id: "7A4CB90AEFA16FFD"
 			rewards: [
 				{
@@ -690,7 +651,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "45CFFD1F5F3FA4D4"
 					team_reward: false
@@ -704,22 +664,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:coral_golem"
-					id: "7D75DFB2DE25F9B2"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:coral_golem"
+				id: "7D75DFB2DE25F9B2"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&3&l[ ⚔ 코랄 골렘 ]"
 			x: 1.75d
 			y: -2.25d
-			icon: "cataclysm:coral_golem_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["7A4CB90AEFA16FFD"]
+			icon: "cataclysm:coralssus_spawn_egg"
 			id: "28974621B61273F3"
 			rewards: [
 				{
@@ -737,7 +695,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "4012AA4CB995494B"
 					team_reward: false
@@ -745,28 +702,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "50F2EDE6374538DC"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:coralssus"
-					id: "7D6579F2A9D04E4B"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:coralssus"
+				id: "7D6579F2A9D04E4B"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&3&l[ ⚔ 코랄서스 ]"
 			x: 3.5d
 			y: 5.25d
-			icon: "cataclysm:coralssus_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["40A09AD527E4AD7B"]
+			icon: "cataclysm:kobolediator_spawn_egg"
 			id: "108A1C5770C2EF64"
 			rewards: [
 				{
@@ -784,7 +738,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "1D6A62AA2B91E2A5"
 					team_reward: false
@@ -792,28 +745,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "0CFC9FAF451EB670"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:kobolediator"
-					id: "0C26032F78E2ED8A"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:kobolediator"
+				id: "0C26032F78E2ED8A"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&6&l[ ⚔ 코볼레디에이터 ]"
 			x: 1.75d
 			y: -0.75d
-			icon: "cataclysm:kobolediator_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["40A09AD527E4AD7B"]
+			icon: "cataclysm:wadjet_spawn_egg"
 			id: "2AC060D442E60A5E"
 			rewards: [
 				{
@@ -831,7 +781,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7228F916CE9B45ED"
 					team_reward: false
@@ -845,22 +794,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:wadjet"
-					id: "7AD5FA4C91EE6901"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:wadjet"
+				id: "7AD5FA4C91EE6901"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&e&l[ ⚔ 바제트 ]"
 			x: 1.75d
 			y: 0.75d
-			icon: "cataclysm:wadjet_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["40A09AD527E4AD7B"]
+			icon: "cataclysm:aptrgangr_spawn_egg"
 			id: "7017371AADFDBBE4"
 			rewards: [
 				{
@@ -878,7 +825,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "1CFCC1BE52A54FA3"
 					team_reward: false
@@ -886,28 +832,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "07006BC1F31F0155"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:aptrgangr"
-					id: "769FF2118DEE46CE"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:aptrgangr"
+				id: "769FF2118DEE46CE"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&7&l[ ⚔ 아프트강그 ]"
 			x: 1.75d
 			y: 2.25d
-			icon: "cataclysm:aptrgangr_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["40A09AD527E4AD7B"]
+			icon: "cataclysm:amethyst_crab_spawn_egg"
 			id: "734DA7DC23085911"
 			rewards: [
 				{
@@ -925,7 +868,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "2FE0098E750BD0C6"
 					team_reward: false
@@ -933,28 +875,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "7D0CE314ACA0C61F"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:amethyst_crab"
-					id: "57493FF915AB500F"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:amethyst_crab"
+				id: "57493FF915AB500F"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&d&l[ ⚔ 자수정 게 ]"
 			x: 1.75d
 			y: 3.75d
-			icon: "cataclysm:amethyst_crab_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["7655FEEDD3468043"]
+			icon: "cataclysm:clawdian_spawn_egg"
 			id: "463F1782BF4ED803"
 			rewards: [
 				{
@@ -972,7 +911,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 60"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "71EE96FC4EE54C1B"
 					team_reward: false
@@ -986,23 +924,21 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "cataclysm:clawdian"
-					id: "7276DB6819E10E34"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "cataclysm:clawdian"
+				id: "7276DB6819E10E34"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&c&l[ ⚔ 클로디언 ]"
 			x: 5.25d
 			y: 0.75d
-			icon: "cataclysm:clawdian_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["40A09AD527E4AD7B"]
 			description: ["대재앙 무기의 재료."]
+			icon: "cataclysm:black_steel_ingot"
 			id: "7D0E32782ADD6CAB"
 			rewards: [
 				{
@@ -1020,7 +956,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "6AAD0D1452D8617A"
 					team_reward: false
@@ -1028,21 +963,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 4L
-					id: "78ED2265B82DB8C2"
-					item: "cataclysm:black_steel_ingot"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "78ED2265B82DB8C2"
+				item: "cataclysm:black_steel_ingot"
+				type: "item"
+			}]
 			title: "&8&l[ ✦ 흑강 주괴 ]"
 			x: 1.75d
 			y: 5.25d
-			icon: "cataclysm:black_steel_ingot"
 		}
 		{
 			dependencies: ["7C0D32AAA1AC0150"]
+			icon: "cataclysm:ancient_metal_ingot"
 			id: "7815781461535FBA"
 			rewards: [
 				{
@@ -1060,7 +993,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "727BCB68DE690466"
 					team_reward: false
@@ -1068,21 +1000,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 4L
-					id: "7F6A638F11040AFB"
-					item: "cataclysm:ancient_metal_ingot"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "7F6A638F11040AFB"
+				item: "cataclysm:ancient_metal_ingot"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 고대의 금속 주괴 ]"
 			x: 5.25d
 			y: 2.25d
-			icon: "cataclysm:ancient_metal_ingot"
 		}
 		{
 			dependencies: ["7792E230A1B61B23"]
+			icon: "cataclysm:cursium_chestplate"
 			id: "78A63B22B1D8AEFB"
 			rewards: [
 				{
@@ -1099,7 +1029,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 75"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "4FA8611C0ED952CB"
 					team_reward: false
@@ -1107,21 +1036,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "1CAE15D6B2D96EE2"
-					item: "cataclysm:cursium_chestplate"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1CAE15D6B2D96EE2"
+				item: "cataclysm:cursium_chestplate"
+				type: "item"
+			}]
 			title: "&5&l[ ✦ 커스뮴 흉갑 ]"
 			x: 5.25d
 			y: 3.75d
-			icon: "cataclysm:cursium_chestplate"
 		}
 		{
 			dependencies: ["722C6806E3F3A942"]
 			description: ["보스를 다시 부르는 제단."]
+			icon: "cataclysm:altar_of_fire"
 			id: "74E5118D65B4EE33"
 			rewards: [
 				{
@@ -1139,7 +1066,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "1A28CE7A4EC4F433"
 					team_reward: false
@@ -1162,7 +1088,6 @@
 			title: "&c&l[ ✦ 대재앙의 제단 ]"
 			x: 7.0d
 			y: 0.75d
-			icon: "cataclysm:altar_of_fire"
 		}
 	]
 	title: "&b&l✦ 대재앙 (Cataclysm)"

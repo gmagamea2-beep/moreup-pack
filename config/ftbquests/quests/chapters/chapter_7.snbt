@@ -29,7 +29,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 100"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "2664164872FB479B"
 					team_reward: false
@@ -39,13 +38,11 @@
 			]
 			shape: "gear"
 			size: 1.5d
-			tasks: [
-				{
-					id: "45BAE996A26603FA"
-					title: "이야기를 읽었다"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "45BAE996A26603FA"
+				title: "이야기를 읽었다"
+				type: "checkmark"
+			}]
 			title: "&b&l[ ❂ 별이 남긴 흔적 ]"
 			x: 0.0d
 			y: 0.0d
@@ -77,7 +74,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "38FB2A77D9697B78"
 					team_reward: false
@@ -85,13 +81,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "02C077CE14317EBE"
-					item: "moreup:relic_tech"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "02C077CE14317EBE"
+				item: "moreup:relic_tech"
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 특이점 핵 ]"
 			x: 1.75d
 			y: -6.75d
@@ -123,7 +117,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "487A7A6636A54D9C"
 					team_reward: false
@@ -131,13 +124,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "01894A10778E7FA8"
-					item: "moreup:relic_magic"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "01894A10778E7FA8"
+				item: "moreup:relic_magic"
+				type: "item"
+			}]
 			title: "&5&l[ ✦ 대마법사의 서 ]"
 			x: 1.75d
 			y: -5.25d
@@ -169,7 +160,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "53B9FA719401D266"
 					team_reward: false
@@ -177,13 +167,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "14A9EEC36185BBE3"
-					item: "moreup:relic_war"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "14A9EEC36185BBE3"
+				item: "moreup:relic_war"
+				type: "item"
+			}]
 			title: "&c&l[ ✦ 전쟁군주의 인장 ]"
 			x: 1.75d
 			y: -3.75d
@@ -215,7 +203,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "53C41B5F8E486A0F"
 					team_reward: false
@@ -223,13 +210,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "6EB8E9D101BB4CDE"
-					item: "moreup:relic_dragon"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "6EB8E9D101BB4CDE"
+				item: "moreup:relic_dragon"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 용심장 부적 ]"
 			x: 1.75d
 			y: -2.25d
@@ -261,7 +246,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7AA28065288C0E58"
 					team_reward: false
@@ -269,13 +253,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7C029215A23EBBF7"
-					item: "moreup:relic_sky"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7C029215A23EBBF7"
+				item: "moreup:relic_sky"
+				type: "item"
+			}]
 			title: "&e&l[ ✦ 창공의 깃털 ]"
 			x: 1.75d
 			y: -0.75d
@@ -307,7 +289,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "380A3B1CA38DCB03"
 					team_reward: false
@@ -315,13 +296,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7E055AD4AF498FA7"
-					item: "moreup:relic_twilight"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7E055AD4AF498FA7"
+				item: "moreup:relic_twilight"
+				type: "item"
+			}]
 			title: "&2&l[ ✦ 황혼의 등불 ]"
 			x: 1.75d
 			y: 0.75d
@@ -353,7 +332,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "25747BF9DDCD9DA4"
 					team_reward: false
@@ -361,13 +339,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "796ABC8879697AE2"
-					item: "moreup:relic_depths"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "796ABC8879697AE2"
+				item: "moreup:relic_depths"
+				type: "item"
+			}]
 			title: "&8&l[ ✦ 심연의 눈 ]"
 			x: 1.75d
 			y: 2.25d
@@ -399,7 +375,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "702D16CA63513164"
 					team_reward: false
@@ -407,13 +382,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7B6B342D59DBA5D5"
-					item: "moreup:relic_harvest"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7B6B342D59DBA5D5"
+				item: "moreup:relic_harvest"
+				type: "item"
+			}]
 			title: "&a&l[ ✦ 풍요의 뿔 ]"
 			x: 1.75d
 			y: 3.75d
@@ -445,7 +418,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "3785C3BFFC6D10AD"
 					team_reward: false
@@ -453,13 +425,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "52E72885E18EF8C0"
-					item: "moreup:relic_end"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "52E72885E18EF8C0"
+				item: "moreup:relic_end"
+				type: "item"
+			}]
 			title: "&d&l[ ✦ 종말의 모래시계 ]"
 			x: 1.75d
 			y: 5.25d
@@ -476,7 +446,11 @@
 				"13E35D14283A3A8E"
 				"67B003E2BCA0B3B2"
 			]
-			description: ["&7\"아홉 개의 유물이 서로를 알아보고 낮게 울렸다. 세계가 당신을 다시 기억하기 시작했다.\"&r", "", "&f세계의 유물 아홉 개를 모두 만들었습니다."]
+			description: [
+				"&7\"아홉 개의 유물이 서로를 알아보고 낮게 울렸다. 세계가 당신을 다시 기억하기 시작했다.\"&r"
+				""
+				"&f세계의 유물 아홉 개를 모두 만들었습니다."
+			]
 			icon: "moreup:star_core"
 			id: "750C4C9F8F339E98"
 			rewards: [
@@ -501,7 +475,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 300"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "72FD3219910BA8DF"
 					team_reward: false
@@ -511,13 +484,11 @@
 			]
 			shape: "gear"
 			size: 1.5d
-			tasks: [
-				{
-					id: "7E64F110925E1D02"
-					title: "아홉 유물을 모두 모았다"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "7E64F110925E1D02"
+				title: "아홉 유물을 모두 모았다"
+				type: "checkmark"
+			}]
 			title: "&6&l[ ❂ 아홉 유물의 주인 ]"
 			x: 3.5d
 			y: -0.75d
@@ -543,7 +514,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 150"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "0AC2D92FDB9FA203"
 					team_reward: false
@@ -551,20 +521,21 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 7L
-					id: "7AC2DAFDDE318918"
-					item: "moreup:star_scale"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 7L
+				id: "7AC2DAFDDE318918"
+				item: "moreup:star_scale"
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 되찾은 비늘 ]"
 			x: 1.75d
 			y: 6.75d
 		}
 		{
-			dependencies: ["733D68760372EA0F", "7084E727B8C21E26"]
+			dependencies: [
+				"733D68760372EA0F"
+				"7084E727B8C21E26"
+			]
 			description: [
 				"&7\"비늘을 황혼의 파편 둘레에 엮자, 오래전 멈췄던 심장이 다시 뛰었다.\"&r"
 				""
@@ -589,7 +560,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "40C1DC796C03B265"
 					team_reward: false
@@ -597,20 +567,23 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "24C5B54B984A4B27"
-					item: "moreup:star_core"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "24C5B54B984A4B27"
+				item: "moreup:star_core"
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 성룡의 핵 ]"
 			x: 3.5d
 			y: 0.75d
 		}
 		{
 			dependencies: ["56FDB8D9374FDB4D"]
-			description: ["&7\"황혼의 칼날 위로 별빛이 내려앉았다.\"&r", "", "&f대장장이 작업대: &b형판 성룡의 핵&f + &5황혼의 검&f + &b성룡의 핵", "&7마법 부여와 이름은 그대로 남습니다."]
+			description: [
+				"&7\"황혼의 칼날 위로 별빛이 내려앉았다.\"&r"
+				""
+				"&f대장장이 작업대: &b형판 성룡의 핵&f + &5황혼의 검&f + &b성룡의 핵"
+				"&7마법 부여와 이름은 그대로 남습니다."
+			]
 			icon: {
 				Count: 1
 				id: "moreup:star_sword"
@@ -629,7 +602,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "59B93D1FA65355F5"
 					team_reward: false
@@ -637,26 +609,27 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "43D47DEEE6396797"
-					item: {
-						Count: 1
-						id: "moreup:star_sword"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "43D47DEEE6396797"
+				item: {
+					Count: 1
+					id: "moreup:star_sword"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 성룡의 검 ]"
 			x: 5.25d
 			y: -4.5d
 		}
 		{
 			dependencies: ["56FDB8D9374FDB4D"]
-			description: ["&f대장장이 작업대: 성룡의 핵 + &5황혼의 대검&f + 성룡의 핵", "&7느리지만 가장 무겁고 멀리 닿는 일격."]
+			description: [
+				"&f대장장이 작업대: 성룡의 핵 + &5황혼의 대검&f + 성룡의 핵"
+				"&7느리지만 가장 무겁고 멀리 닿는 일격."
+			]
 			icon: {
 				Count: 1
 				id: "moreup:star_greatsword"
@@ -675,7 +648,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "43C09F711FEBBF86"
 					team_reward: false
@@ -683,26 +655,27 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "1A2B02BF8B8D2135"
-					item: {
-						Count: 1
-						id: "moreup:star_greatsword"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "1A2B02BF8B8D2135"
+				item: {
+					Count: 1
+					id: "moreup:star_greatsword"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 성룡의 대검 ]"
 			x: 5.25d
 			y: -3.0d
 		}
 		{
 			dependencies: ["56FDB8D9374FDB4D"]
-			description: ["&f대장장이 작업대: 성룡의 핵 + &5황혼의 클로&f + 성룡의 핵", "&7빠른 연속 공격."]
+			description: [
+				"&f대장장이 작업대: 성룡의 핵 + &5황혼의 클로&f + 성룡의 핵"
+				"&7빠른 연속 공격."
+			]
 			icon: {
 				Count: 1
 				id: "moreup:star_claw"
@@ -721,7 +694,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "5FD4189DE19FF527"
 					team_reward: false
@@ -729,26 +701,27 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "78340C3FA1568CE6"
-					item: {
-						Count: 1
-						id: "moreup:star_claw"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "78340C3FA1568CE6"
+				item: {
+					Count: 1
+					id: "moreup:star_claw"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 성룡의 발톱 ]"
 			x: 5.25d
 			y: -1.5d
 		}
 		{
 			dependencies: ["56FDB8D9374FDB4D"]
-			description: ["&f대장장이 작업대: 성룡의 핵 + &5황혼의 창&f + 성룡의 핵", "&7가장 긴 사거리."]
+			description: [
+				"&f대장장이 작업대: 성룡의 핵 + &5황혼의 창&f + 성룡의 핵"
+				"&7가장 긴 사거리."
+			]
 			icon: {
 				Count: 1
 				id: "moreup:star_spear"
@@ -767,7 +740,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "736B44AE00C1F51C"
 					team_reward: false
@@ -775,26 +747,27 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7962D22AC1863A89"
-					item: {
-						Count: 1
-						id: "moreup:star_spear"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "7962D22AC1863A89"
+				item: {
+					Count: 1
+					id: "moreup:star_spear"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 성룡의 창 ]"
 			x: 5.25d
 			y: 0.0d
 		}
 		{
 			dependencies: ["56FDB8D9374FDB4D"]
-			description: ["&f대장장이 작업대: 성룡의 핵 + &5황혼의 활&f + 성룡의 핵", "&7화살 피해 x3.5."]
+			description: [
+				"&f대장장이 작업대: 성룡의 핵 + &5황혼의 활&f + 성룡의 핵"
+				"&7화살 피해 x3.5."
+			]
 			icon: {
 				Count: 1
 				id: "moreup:star_bow"
@@ -813,7 +786,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "76D4BDFFA969A38F"
 					team_reward: false
@@ -821,19 +793,17 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7C818580FABB283E"
-					item: {
-						Count: 1
-						id: "moreup:star_bow"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "7C818580FABB283E"
+				item: {
+					Count: 1
+					id: "moreup:star_bow"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 성룡의 활 ]"
 			x: 5.25d
 			y: 1.5d
@@ -870,7 +840,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 400"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "488E2E7722E80CC4"
 					team_reward: false
@@ -930,7 +899,12 @@
 		}
 		{
 			dependencies: ["56FDB8D9374FDB4D"]
-			description: ["&7\"날개를 펼치자 바람이 먼저 길을 비켜 주었다.\"&r", "", "&f겉날개 + 황혼의 망토 + 성룡의 핵 4", "&a능력&f: 등 칸에 끼우면 겉날개처럼 활공한다 (내구도 없음), 최대 체력 +6"]
+			description: [
+				"&7\"날개를 펼치자 바람이 먼저 길을 비켜 주었다.\"&r"
+				""
+				"&f겉날개 + 황혼의 망토 + 성룡의 핵 4"
+				"&a능력&f: 등 칸에 끼우면 겉날개처럼 활공한다 (내구도 없음), 최대 체력 +6"
+			]
 			icon: "moreup:star_wings"
 			id: "742A7057DEEC885B"
 			rewards: [
@@ -943,7 +917,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 300"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "30AC5BED1F3A41CE"
 					team_reward: false
@@ -951,19 +924,22 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "527A2CC33D5934BE"
-					item: "moreup:star_wings"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "527A2CC33D5934BE"
+				item: "moreup:star_wings"
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 성룡의 날개 ]"
 			x: 5.25d
 			y: 4.5d
 		}
 		{
-			dependencies: ["750C4C9F8F339E98", "2E00A47E5A3D4E80", "712999FC5AE63CF0", "742A7057DEEC885B"]
+			dependencies: [
+				"750C4C9F8F339E98"
+				"2E00A47E5A3D4E80"
+				"712999FC5AE63CF0"
+				"742A7057DEEC885B"
+			]
 			description: [
 				"&7\"아홉 유물이 노래하고, 비늘이 빛나고, 날개가 하늘을 덮었다.\"&r"
 				"&7\"훔쳐 간 이들은 모두 사라졌다. 이제 당신은 처음 그대로의 모습, 하늘을 건너는 별의 용이다.\"&r"
@@ -1001,7 +977,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 500"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7FE4EF82052FD722"
 					team_reward: false
@@ -1011,13 +986,11 @@
 			]
 			shape: "gear"
 			size: 1.5d
-			tasks: [
-				{
-					id: "77232E905E83E4DB"
-					title: "모든 것을 되찾았다"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "77232E905E83E4DB"
+				title: "모든 것을 되찾았다"
+				type: "checkmark"
+			}]
 			title: "&b&l[ ★ 별로 돌아온 용 ]"
 			x: 7.0d
 			y: 0.0d

@@ -5,11 +5,12 @@
 	group: "7E05AA7C371599AC"
 	icon: "sophisticatedstorage:diamond_chest"
 	id: "7FAEF98EF531DD17"
-	order_index: 33
+	order_index: 34
 	quest_links: [ ]
 	quests: [
 		{
 			description: ["Sophisticated Storage 상자다. 등급을 올리면 칸이 늘고 강화 슬롯이 생긴다."]
+			icon: "sophisticatedstorage:chest"
 			id: "742C2E2B202E6C67"
 			rewards: [
 				{
@@ -27,7 +28,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 15"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "75AE0A12CA844065"
 					team_reward: false
@@ -50,11 +50,11 @@
 			title: "&6&l[ ✦ 나무 상자 ]"
 			x: 0.0d
 			y: -0.75d
-			icon: "sophisticatedstorage:chest"
 		}
 		{
 			dependencies: ["742C2E2B202E6C67"]
 			description: ["구리 등급은 조합대에서 바로 올린다."]
+			icon: "sophisticatedstorage:copper_chest"
 			id: "739DFD5643B5A0E6"
 			rewards: [
 				{
@@ -72,7 +72,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 20"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7E620FE4A06EA26A"
 					team_reward: false
@@ -80,21 +79,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7C712950C14FE269"
-					item: "sophisticatedstorage:copper_chest"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7C712950C14FE269"
+				item: "sophisticatedstorage:copper_chest"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 구리 상자 ]"
 			x: 1.75d
 			y: -3.75d
-			icon: "sophisticatedstorage:copper_chest"
 		}
 		{
 			dependencies: ["739DFD5643B5A0E6"]
 			description: ["철 등급부터는 상자를 조합대에서 바로 올릴 수 없다. 철판이 들어간 등급 강화 키트를 만들어 설치한 상자에 쓴다."]
+			icon: "sophisticatedstorage:iron_chest"
 			id: "724ED0052EA568C0"
 			rewards: [
 				{
@@ -112,7 +109,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7E057D465C2E1A37"
 					team_reward: false
@@ -120,21 +116,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "20D053DF51269A6C"
-					item: "sophisticatedstorage:iron_chest"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "20D053DF51269A6C"
+				item: "sophisticatedstorage:iron_chest"
+				type: "item"
+			}]
 			title: "&7&l[ ✦ 철 상자 ]"
 			x: 3.5d
 			y: -2.25d
-			icon: "sophisticatedstorage:iron_chest"
 		}
 		{
 			dependencies: ["724ED0052EA568C0"]
 			description: ["금판이 들어간 강화 키트로 올린다."]
+			icon: "sophisticatedstorage:gold_chest"
 			id: "20AF8C56227156C8"
 			rewards: [
 				{
@@ -152,7 +146,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "5CCB849BEED5118B"
 					team_reward: false
@@ -160,21 +153,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7C1D84CF20EF2227"
-					item: "sophisticatedstorage:gold_chest"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7C1D84CF20EF2227"
+				item: "sophisticatedstorage:gold_chest"
+				type: "item"
+			}]
 			title: "&e&l[ ✦ 금 상자 ]"
 			x: 5.25d
 			y: -1.5d
-			icon: "sophisticatedstorage:gold_chest"
 		}
 		{
 			dependencies: ["20AF8C56227156C8"]
 			description: ["Create 정밀 기계 장치가 들어간 강화 키트로 올린다. 중반에 노려볼 만한 큰 상자다."]
+			icon: "sophisticatedstorage:diamond_chest"
 			id: "79E74C3A8388B438"
 			rewards: [
 				{
@@ -192,7 +183,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "095A297B4F924929"
 					team_reward: false
@@ -200,21 +190,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "76121EB830C0B754"
-					item: "sophisticatedstorage:diamond_chest"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "76121EB830C0B754"
+				item: "sophisticatedstorage:diamond_chest"
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 다이아 상자 ]"
 			x: 7.0d
 			y: -0.75d
-			icon: "sophisticatedstorage:diamond_chest"
 		}
 		{
 			dependencies: ["79E74C3A8388B438"]
 			description: ["관문: 다이아→네더라이트 강화 키트에 중급 보스 정수가 들어간다."]
+			icon: "sophisticatedstorage:netherite_chest"
 			id: "71AD686831EFA35D"
 			rewards: [
 				{
@@ -232,7 +220,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 75"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7EB739CE12EE0D92"
 					team_reward: false
@@ -240,23 +227,21 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "063BDAFDF71DA8B0"
-					item: "sophisticatedstorage:netherite_chest"
-					type: "item"
-				}
-			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "063BDAFDF71DA8B0"
+				item: "sophisticatedstorage:netherite_chest"
+				type: "item"
+			}]
 			title: "&5&l[ ★ 네더라이트 상자 ]"
 			x: 8.75d
 			y: 0.0d
-			icon: "sophisticatedstorage:netherite_chest"
-			shape: "gear"
-			size: 1.5d
 		}
 		{
 			dependencies: ["742C2E2B202E6C67"]
 			description: ["모든 상자 강화의 바탕이다."]
+			icon: "sophisticatedstorage:upgrade_base"
 			id: "1FD425900E9FE1FB"
 			rewards: [
 				{
@@ -274,7 +259,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 15"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "128410E19C1B72D0"
 					team_reward: false
@@ -282,22 +266,23 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 2L
-					id: "3934BCCE21D31B5F"
-					item: "sophisticatedstorage:upgrade_base"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "3934BCCE21D31B5F"
+				item: "sophisticatedstorage:upgrade_base"
+				type: "item"
+			}]
 			title: "&7&l[ ✦ 강화 틀 ]"
 			x: 1.75d
 			y: -2.25d
-			icon: "sophisticatedstorage:upgrade_base"
 		}
 		{
-			dependencies: ["1FD425900E9FE1FB", "724ED0052EA568C0"]
+			dependencies: [
+				"1FD425900E9FE1FB"
+				"724ED0052EA568C0"
+			]
 			description: ["한 칸에 더 많이 쌓인다."]
+			icon: "sophisticatedstorage:stack_upgrade_tier_1"
 			id: "71C6864CF6852D05"
 			rewards: [
 				{
@@ -315,7 +300,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "5437701B3373C642"
 					team_reward: false
@@ -323,20 +307,21 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "752DE5812ED77619"
-					item: "sophisticatedstorage:stack_upgrade_tier_1"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "752DE5812ED77619"
+				item: "sophisticatedstorage:stack_upgrade_tier_1"
+				type: "item"
+			}]
 			title: "&a&l[ ✦ 묶음 강화 1 ]"
 			x: 5.25d
 			y: 0.0d
-			icon: "sophisticatedstorage:stack_upgrade_tier_1"
 		}
 		{
-			dependencies: ["71C6864CF6852D05", "20AF8C56227156C8"]
+			dependencies: [
+				"71C6864CF6852D05"
+				"20AF8C56227156C8"
+			]
+			icon: "sophisticatedstorage:stack_upgrade_tier_2"
 			id: "5E82F58F9BB5C08C"
 			rewards: [
 				{
@@ -354,7 +339,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7E4FC1FDA9011185"
 					team_reward: false
@@ -362,21 +346,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "75C16CFBB26FF91D"
-					item: "sophisticatedstorage:stack_upgrade_tier_2"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "75C16CFBB26FF91D"
+				item: "sophisticatedstorage:stack_upgrade_tier_2"
+				type: "item"
+			}]
 			title: "&a&l[ ✦ 묶음 강화 2 ]"
 			x: 7.0d
 			y: 0.75d
-			icon: "sophisticatedstorage:stack_upgrade_tier_2"
 		}
 		{
 			dependencies: ["1FD425900E9FE1FB"]
 			description: ["들어온 물건을 블록으로 압축하거나 넘치는 것을 버린다."]
+			icon: "sophisticatedstorage:compacting_upgrade"
 			id: "244953B8718EE2B0"
 			rewards: [
 				{
@@ -394,7 +376,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "40681E3A7923CB9D"
 					team_reward: false
@@ -417,11 +398,17 @@
 			title: "&b&l[ ✦ 압축·버리기 강화 ]"
 			x: 3.5d
 			y: -0.75d
-			icon: "sophisticatedstorage:compacting_upgrade"
 		}
 		{
 			dependencies: ["742C2E2B202E6C67"]
 			description: ["상자를 내용물째 들고 옮긴다."]
+			icon: {
+				Count: 1
+				id: "sophisticatedstorage:packing_tape"
+				tag: {
+					Damage: 0
+				}
+			}
 			id: "5ABCC6C903636746"
 			rewards: [
 				{
@@ -439,7 +426,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 15"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "750223EEB8D0CFB4"
 					team_reward: false
@@ -447,21 +433,25 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "705F7596396A8DEC"
-					item: "sophisticatedstorage:packing_tape"
-					type: "item"
+			tasks: [{
+				id: "705F7596396A8DEC"
+				item: {
+					Count: 1
+					id: "sophisticatedstorage:packing_tape"
+					tag: {
+						Damage: 0
+					}
 				}
-			]
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 포장 테이프 ]"
 			x: 1.75d
 			y: -0.75d
-			icon: "sophisticatedstorage:packing_tape"
 		}
 		{
 			dependencies: ["724ED0052EA568C0"]
 			description: ["주변 상자를 하나로 묶어 꺼내고 넣는다. 이 팩에서는 비교기 대신 AE2 논리 처리기가 들어간다."]
+			icon: "sophisticatedstorage:controller"
 			id: "7E8D3C95E3F739E6"
 			rewards: [
 				{
@@ -479,7 +469,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "785B5487E626CB26"
 					team_reward: false
@@ -502,10 +491,10 @@
 			title: "&b&l[ ✦ 저장소 제어기 ]"
 			x: 5.25d
 			y: 1.5d
-			icon: "sophisticatedstorage:controller"
 		}
 		{
 			description: ["Functional Storage 서랍이다. 한 종류의 물건을 많이 담는다."]
+			icon: "functionalstorage:oak_1"
 			id: "7027E42BD778A862"
 			rewards: [
 				{
@@ -523,7 +512,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 15"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "0F9886253C64E0FD"
 					team_reward: false
@@ -546,11 +534,11 @@
 			title: "&6&l[ ✦ 서랍 ]"
 			x: 0.0d
 			y: 0.75d
-			icon: "functionalstorage:oak_1"
 		}
 		{
 			dependencies: ["7027E42BD778A862"]
 			description: ["주괴·조각·블록을 자동으로 바꿔 담는다."]
+			icon: "functionalstorage:compacting_drawer"
 			id: "7E7080BE485FE947"
 			rewards: [
 				{
@@ -568,7 +556,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 25"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "798D67A7F99DFA1C"
 					team_reward: false
@@ -576,21 +563,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "17800E84D2F72606"
-					item: "functionalstorage:compacting_drawer"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "17800E84D2F72606"
+				item: "functionalstorage:compacting_drawer"
+				type: "item"
+			}]
 			title: "&7&l[ ✦ 압축 서랍 ]"
 			x: 1.75d
 			y: 0.75d
-			icon: "functionalstorage:compacting_drawer"
 		}
 		{
 			dependencies: ["7027E42BD778A862"]
 			description: ["서랍 용량을 늘린다."]
+			icon: "functionalstorage:copper_upgrade"
 			id: "7247F471F068360F"
 			rewards: [
 				{
@@ -608,7 +593,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "2378E173E4940AD5"
 					team_reward: false
@@ -631,10 +615,10 @@
 			title: "&e&l[ ✦ 서랍 강화 ]"
 			x: 1.75d
 			y: 2.25d
-			icon: "functionalstorage:copper_upgrade"
 		}
 		{
 			dependencies: ["7247F471F068360F"]
+			icon: "functionalstorage:diamond_upgrade"
 			id: "71D6FF78B9265E7E"
 			rewards: [
 				{
@@ -652,7 +636,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 60"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7B7D57BA1F0EFB18"
 					team_reward: false
@@ -675,11 +658,11 @@
 			title: "&b&l[ ✦ 다이아·네더라이트 서랍 강화 ]"
 			x: 3.5d
 			y: 0.75d
-			icon: "functionalstorage:diamond_upgrade"
 		}
 		{
 			dependencies: ["7247F471F068360F"]
 			description: ["연결한 서랍 전체를 한 곳에서 넣고 뺀다. 이 팩에서는 비교기 대신 AE2 논리 처리기가 들어간다."]
+			icon: "functionalstorage:storage_controller"
 			id: "738E7A9AE30180E9"
 			rewards: [
 				{
@@ -696,7 +679,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "3630C56C057D064C"
 					team_reward: false
@@ -719,11 +701,11 @@
 			title: "&b&l[ ✦ 서랍 컨트롤러 ]"
 			x: 3.5d
 			y: 2.25d
-			icon: "functionalstorage:storage_controller"
 		}
 		{
 			dependencies: ["7027E42BD778A862"]
 			description: ["장비처럼 겹치지 않는 물건을 많이 담는다."]
+			icon: "functionalstorage:armory_cabinet"
 			id: "76BE232155C71CBE"
 			rewards: [
 				{
@@ -741,7 +723,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "76DF8300234BD0E0"
 					team_reward: false
@@ -749,17 +730,14 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "393821649E5F94FD"
-					item: "functionalstorage:armory_cabinet"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "393821649E5F94FD"
+				item: "functionalstorage:armory_cabinet"
+				type: "item"
+			}]
 			title: "&7&l[ ✦ 무기고 ]"
 			x: 1.75d
 			y: 3.75d
-			icon: "functionalstorage:armory_cabinet"
 		}
 	]
 	title: "&b&l✦ 저장 창고"

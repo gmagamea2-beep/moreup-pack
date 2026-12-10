@@ -1,0 +1,15 @@
+{
+  "gui.ae2wtlib.trash": "휴지통",
+  "item.ae2wtlib.quantum_bridge_card": "양자 다리 카드",
+  "item.ae2wtlib.quantum_bridge_card.desc": "무선 터미널이 ME 양자 연결 챔버에 연결되어 거리 제한 없이 쓸 수 있게 한다",
+  "gui.ae2wtlib.magnetcard.desc.me_no_magnet": "자석 끔, ME로 줍기",
+  "gui.ae2wtlib.wireless_terminal_settings_title": "무선 터미널 설정",
+  "gui.ae2wtlib.magnet_settings_title": "자석 설정",
+  "gui.ae2wtlib.pick_block.text": "블록 집기 활성화",
+  "gui.ae2wtlib.craft_if_missing.text": "없으면 조합",
+  "gui.ae2wtlib.restock.text": "다시 채우기",
+  "gui.ae2wtlib.magnet.text": "자석",
+  "gui.ae2wtlib.pickup_to_me.text": "ME 시스템으로 줍기",
+  "key.ae2.ae2wtlib_stow": "손에 든 아이템을 ME 시스템에 넣기",
+  "chat.ae2wtlib.NetworkNotPowered": "네트워크에 전력이 없습니다"
+}

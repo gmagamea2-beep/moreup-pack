@@ -3,13 +3,29 @@
 	default_quest_shape: ""
 	filename: "moreup_bossominium"
 	group: "7E05AA7C371599AC"
-	icon: "bossominium:the_bossdexium"
+	icon: {
+		Count: 1
+		ForgeCaps: {
+			Parent: {
+				Items: [ ]
+				Size: 0
+			}
+		}
+		id: "bossominium:the_bossdexium"
+		tag: {
+			Inventory: {
+				Items: [ ]
+				Size: 0
+			}
+		}
+	}
 	id: "198A22C793EFAF11"
 	order_index: 19
 	quest_links: [ ]
 	quests: [
 		{
 			description: ["보스오미니움 보스들. 안내서(Bossdexium)에서 위치와 공략을 볼 수 있다."]
+			icon: "bossominium:forest_guardian_boss_spawn_egg"
 			id: "756ECB302A13E131"
 			rewards: [
 				{
@@ -27,7 +43,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7884DCFDE7AF2D82"
 					team_reward: false
@@ -35,27 +50,24 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "7E755D438B6F8D6F"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:forest_guardian_boss"
-					id: "17723206203D7189"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:forest_guardian_boss"
+				id: "17723206203D7189"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&2&l[ ⚔ 숲의 수호자 ]"
 			x: 0.0d
 			y: -1.5d
-			icon: "bossominium:forest_guardian_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
+			icon: "bossominium:crypt_mummy_boss_spawn_egg"
 			id: "36B4E951CEB385E7"
 			rewards: [
 				{
@@ -73,7 +85,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "72DC551ED39D71AE"
 					team_reward: false
@@ -81,27 +92,24 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "0CE052B21B528C6B"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:crypt_mummy_boss"
-					id: "7EC59DFB00F24D7F"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:crypt_mummy_boss"
+				id: "7EC59DFB00F24D7F"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&e&l[ ⚔ 지하 묘지 미라 ]"
 			x: 0.0d
 			y: 0.0d
-			icon: "bossominium:crypt_mummy_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
+			icon: "bossominium:drowned_king_boss_spawn_egg"
 			id: "053A365474A8C60E"
 			rewards: [
 				{
@@ -119,7 +127,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "455051FF1B18195D"
 					team_reward: false
@@ -127,28 +134,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "785666202CF90A81"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:drowned_king_boss"
-					id: "721F28C52C3CAF50"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:drowned_king_boss"
+				id: "721F28C52C3CAF50"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&3&l[ ⚔ 익사한 왕 ]"
 			x: 0.0d
 			y: 1.5d
-			icon: "bossominium:drowned_king_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["756ECB302A13E131"]
+			icon: "bossominium:fungal_brute_boss_spawn_egg"
 			id: "3163A3D63328A9B7"
 			rewards: [
 				{
@@ -166,7 +170,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "795CD910B0F97755"
 					team_reward: false
@@ -174,28 +177,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "7AAD6AC4F94FFA91"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:fungal_brute_boss"
-					id: "1C4337905CF04C52"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:fungal_brute_boss"
+				id: "1C4337905CF04C52"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&2&l[ ⚔ 균류 야수 ]"
 			x: 1.75d
 			y: -1.5d
-			icon: "bossominium:fungal_brute_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["36B4E951CEB385E7"]
+			icon: "bossominium:hell_hound_boss_spawn_egg"
 			id: "3020F3732261C564"
 			rewards: [
 				{
@@ -213,7 +213,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "2A2221DA9907A7BD"
 					team_reward: false
@@ -221,28 +220,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "7CF690D50A8FAE8C"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:hell_hound_boss"
-					id: "4CD6B91E47D75907"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:hell_hound_boss"
+				id: "4CD6B91E47D75907"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&c&l[ ⚔ 지옥 사냥개 ]"
 			x: 1.75d
 			y: 0.0d
-			icon: "bossominium:hell_hound_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["053A365474A8C60E"]
+			icon: "bossominium:netherrack_heart_boss_spawn_egg"
 			id: "1AE286160BCF54B1"
 			rewards: [
 				{
@@ -260,7 +256,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7B259A4322CACF29"
 					team_reward: false
@@ -268,28 +263,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "71A36DF3719EF0A4"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:netherrack_heart_boss"
-					id: "706DB88278F32982"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:netherrack_heart_boss"
+				id: "706DB88278F32982"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&c&l[ ⚔ 네더랙 심장 ]"
 			x: 1.75d
 			y: 1.5d
-			icon: "bossominium:netherrack_heart_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["3163A3D63328A9B7"]
+			icon: "bossominium:skelenado_boss_spawn_egg"
 			id: "71A568F0012641E5"
 			rewards: [
 				{
@@ -307,7 +299,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7C062555C13EED28"
 					team_reward: false
@@ -315,28 +306,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "76ED7AFFB2BD1640"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:skelenado_boss"
-					id: "2E843B601794A568"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:skelenado_boss"
+				id: "2E843B601794A568"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&7&l[ ⚔ 스켈레네이도 ]"
 			x: 3.5d
 			y: -1.5d
-			icon: "bossominium:skelenado_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["3020F3732261C564"]
+			icon: "bossominium:strayed_warrior_boss_spawn_egg"
 			id: "272DEF06B18FB94E"
 			rewards: [
 				{
@@ -354,7 +342,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "338309F7F1A25009"
 					team_reward: false
@@ -362,28 +349,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "739A2408DBFC086D"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:strayed_warrior_boss"
-					id: "301A2F6B285FCE2D"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:strayed_warrior_boss"
+				id: "301A2F6B285FCE2D"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&7&l[ ⚔ 길 잃은 전사 ]"
 			x: 3.5d
 			y: 0.0d
-			icon: "bossominium:strayed_warrior_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["1AE286160BCF54B1"]
+			icon: "bossominium:golden_ring_boss_spawn_egg"
 			id: "78F67B3E8A2640A1"
 			rewards: [
 				{
@@ -401,7 +385,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "71B53AD46F204E34"
 					team_reward: false
@@ -409,28 +392,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "759F55F31F2E671B"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:golden_ring_boss"
-					id: "75C797011F674BB9"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:golden_ring_boss"
+				id: "75C797011F674BB9"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&6&l[ ⚔ 황금 고리 ]"
 			x: 3.5d
 			y: 1.5d
-			icon: "bossominium:golden_ring_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["71A568F0012641E5"]
+			icon: "bossominium:badlands_colossal_boss_spawn_egg"
 			id: "793C4E5840AC36FD"
 			rewards: [
 				{
@@ -448,7 +428,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "681880C75D6DBC36"
 					team_reward: false
@@ -456,28 +435,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "3FDD3853D1BB3771"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:badlands_colossal_boss"
-					id: "13F4FF5C4028C5E2"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:badlands_colossal_boss"
+				id: "13F4FF5C4028C5E2"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&6&l[ ⚔ 악지 거상 ]"
 			x: 5.25d
 			y: -1.5d
-			icon: "bossominium:badlands_colossal_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["272DEF06B18FB94E"]
+			icon: "bossominium:cultisager_boss_spawn_egg"
 			id: "76CD168FB4BCABD9"
 			rewards: [
 				{
@@ -495,7 +471,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "1C59C899F4011274"
 					team_reward: false
@@ -503,28 +478,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "4D5AD6CF0FB99F95"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:cultisager_boss"
-					id: "231BECD65FAD1F33"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:cultisager_boss"
+				id: "231BECD65FAD1F33"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&5&l[ ⚔ 컬티세이저 ]"
 			x: 5.25d
 			y: 0.0d
-			icon: "bossominium:cultisager_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["78F67B3E8A2640A1"]
+			icon: "bossominium:morsemancer_boss_spawn_egg"
 			id: "3A0CD368618AB031"
 			rewards: [
 				{
@@ -542,7 +514,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7B982B8A4C91B3D2"
 					team_reward: false
@@ -550,28 +521,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "78D59F808C746466"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:morsemancer_boss"
-					id: "762C666D6897B297"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:morsemancer_boss"
+				id: "762C666D6897B297"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&5&l[ ⚔ 모스맨서 ]"
 			x: 5.25d
 			y: 1.5d
-			icon: "bossominium:morsemancer_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["793C4E5840AC36FD"]
+			icon: "bossominium:purerman_boss_spawn_egg"
 			id: "3ACCE51B89FA7A76"
 			rewards: [
 				{
@@ -589,7 +557,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "05CFAF4B08F4B363"
 					team_reward: false
@@ -597,28 +564,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "7F4D293BCCEA914E"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:purerman_boss"
-					id: "398076F256B2F7B9"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:purerman_boss"
+				id: "398076F256B2F7B9"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&f&l[ ⚔ 퓨어맨 ]"
 			x: 7.0d
 			y: -1.5d
-			icon: "bossominium:purerman_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["76CD168FB4BCABD9"]
+			icon: "bossominium:redstone_turret_boss_spawn_egg"
 			id: "23874CA5E9636C0B"
 			rewards: [
 				{
@@ -636,7 +600,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "2487385A93537DBA"
 					team_reward: false
@@ -644,28 +607,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "3BB3AA1AD5061CDA"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:redstone_turret_boss"
-					id: "504FB1C67DE7026A"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:redstone_turret_boss"
+				id: "504FB1C67DE7026A"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&c&l[ ⚔ 레드스톤 포탑 ]"
 			x: 7.0d
 			y: 0.0d
-			icon: "bossominium:redstone_turret_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["3A0CD368618AB031"]
+			icon: "bossominium:soul_reaper_boss_spawn_egg"
 			id: "7A1A8026A7C18089"
 			rewards: [
 				{
@@ -683,7 +643,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "5E6242A1C0FD1368"
 					team_reward: false
@@ -691,28 +650,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "7B4B3766ED8F60D3"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:soul_reaper_boss"
-					id: "70C998A7684A337A"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:soul_reaper_boss"
+				id: "70C998A7684A337A"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&3&l[ ⚔ 영혼 수확자 ]"
 			x: 7.0d
 			y: 1.5d
-			icon: "bossominium:soul_reaper_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["3ACCE51B89FA7A76"]
+			icon: "bossominium:vengeful_trader_boss_spawn_egg"
 			id: "78FDA10F110EBFBC"
 			rewards: [
 				{
@@ -730,7 +686,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7C8F291E21B0A517"
 					team_reward: false
@@ -738,28 +693,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "3CA8D795B57B9C15"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:vengeful_trader_boss"
-					id: "7242DD0FBBB97D67"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:vengeful_trader_boss"
+				id: "7242DD0FBBB97D67"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&a&l[ ⚔ 복수심에 찬 상인 ]"
 			x: 8.75d
 			y: -1.5d
-			icon: "bossominium:vengeful_trader_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["23874CA5E9636C0B"]
+			icon: "bossominium:chorus_beast_boss_spawn_egg"
 			id: "41500F13BF47C77B"
 			rewards: [
 				{
@@ -777,7 +729,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7CBCA9029D09F33E"
 					team_reward: false
@@ -785,28 +736,25 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "44FA394F7357E50D"
 					item: "moreup:boss_essence_mid"
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:chorus_beast_boss"
-					id: "2F4D5DD6442C7207"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:chorus_beast_boss"
+				id: "2F4D5DD6442C7207"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&d&l[ ⚔ 후렴 야수 ]"
 			x: 8.75d
 			y: 0.0d
-			icon: "bossominium:chorus_beast_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["7A1A8026A7C18089"]
+			icon: "bossominium:fallarota_boss_spawn_egg"
 			id: "7AE42CF3C85329EB"
 			rewards: [
 				{
@@ -824,7 +772,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "76A94E55B71ED1C1"
 					team_reward: false
@@ -838,22 +785,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:fallarota_boss"
-					id: "614E67068380B9D0"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:fallarota_boss"
+				id: "614E67068380B9D0"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&b&l[ ⚔ 팔라로타 ]"
 			x: 8.75d
 			y: 1.5d
-			icon: "bossominium:fallarota_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["78FDA10F110EBFBC"]
+			icon: "bossominium:huntress_boss_spawn_egg"
 			id: "20FC47F403A07E92"
 			rewards: [
 				{
@@ -871,7 +816,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 60"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "78E1E71C126EC030"
 					team_reward: false
@@ -885,22 +829,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:huntress_boss"
-					id: "74EBF292BF75E381"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:huntress_boss"
+				id: "74EBF292BF75E381"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&2&l[ ⚔ 여사냥꾼 ]"
 			x: 10.5d
 			y: -1.5d
-			icon: "bossominium:huntress_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["41500F13BF47C77B"]
+			icon: "bossominium:ancient_remnant_boss_spawn_egg"
 			id: "708B018B86FF24A0"
 			rewards: [
 				{
@@ -918,7 +860,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 60"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "42D36CFD28AF7D41"
 					team_reward: false
@@ -932,22 +873,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:ancient_remnant_boss"
-					id: "7B2D06DC42263999"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:ancient_remnant_boss"
+				id: "7B2D06DC42263999"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&6&l[ ⚔ 고대의 잔해 ]"
 			x: 10.5d
 			y: 0.0d
-			icon: "bossominium:ancient_remnant_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["7AE42CF3C85329EB"]
+			icon: "bossominium:end_stone_sentinel_boss_spawn_egg"
 			id: "76457305231684E8"
 			rewards: [
 				{
@@ -965,7 +904,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 60"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7D674014F60E6FD5"
 					team_reward: false
@@ -979,22 +917,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:end_stone_sentinel_boss"
-					id: "4A7C4AA00A14A509"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:end_stone_sentinel_boss"
+				id: "4A7C4AA00A14A509"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&e&l[ ⚔ 엔드 돌 파수꾼 ]"
 			x: 10.5d
 			y: 1.5d
-			icon: "bossominium:end_stone_sentinel_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["20FC47F403A07E92"]
+			icon: "bossominium:ruin_boss_spawn_egg"
 			id: "5A5C85F354659AAE"
 			rewards: [
 				{
@@ -1012,7 +948,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 60"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7E9BB922D9002CCB"
 					team_reward: false
@@ -1026,22 +961,20 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:ruin_boss"
-					id: "7EC1F96A7074BF51"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:ruin_boss"
+				id: "7EC1F96A7074BF51"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&8&l[ ⚔ 루인 ]"
 			x: 12.25d
 			y: -0.75d
-			icon: "bossominium:ruin_boss_spawn_egg"
-			shape: "hexagon"
 		}
 		{
 			dependencies: ["708B018B86FF24A0"]
+			icon: "bossominium:moss_mech_boss_spawn_egg"
 			id: "7CE65E16C73C7260"
 			rewards: [
 				{
@@ -1059,7 +992,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 60"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7434370E75ED8151"
 					team_reward: false
@@ -1073,19 +1005,16 @@
 					type: "item"
 				}
 			]
-			tasks: [
-				{
-					entity: "bossominium:moss_mech_boss"
-					id: "0CD422FB421722ED"
-					type: "kill"
-					value: 1L
-				}
-			]
+			shape: "hexagon"
+			tasks: [{
+				entity: "bossominium:moss_mech_boss"
+				id: "0CD422FB421722ED"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&a&l[ ⚔ 이끼 기계 ]"
 			x: 12.25d
 			y: 0.75d
-			icon: "bossominium:moss_mech_boss_spawn_egg"
-			shape: "hexagon"
 		}
 	]
 	title: "&b&l✦ 보스오미니움"

@@ -1,0 +1,14 @@
+{
+  "death.attack.cofh.knife": "%1$s이(가) %2$s에게 칼에 찔렸습니다!",
+  "death.attack.cofh.knife.item": "%1$s이(가) %3$s을(를) 든 %2$s에게 찔렸습니다!",
+  "info.cofh.key_not_bound": "단축키: CoFH - '%s'이(가) 지정되지 않았습니다.",
+  "info.cofh.unit_mb": "mB",
+  "info.cofh.unit_mb_t": "mB/t",
+  "info.cofh.unit_rf": "RF",
+  "info.cofh.unit_rf_t": "RF/t",
+  "info.cofh.mode_toggle": "'%s'을(를) 눌러 모드 바꾸기.",
+  "effect.cofh_core.cold_resistance": "냉기 저항",
+  "effect.cofh_core.true_invisibility": "완전 투명화",
+  "info.cofh_core.fluid_filter.0": "유체가 든 아이템을 칸에 넣으면 그 유체가 필터 목록에 추가된다.",
+  "info.cofh_core.fluid_filter.1": "추가 설정으로 동작을 세밀하게 조정할 수 있다."
+}

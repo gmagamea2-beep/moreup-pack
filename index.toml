@@ -945,6 +945,10 @@ file = "config/forgeendertech/Biomes/integrateddynamics$meneglin.cfg"
 hash = "f14093a6400e43881189735f4dac4c8574522f85f939dffc4be28f7509998ac4"
 
 [[files]]
+file = "config/forgeendertech/Biomes/minecraft$beach.cfg"
+hash = "32519d79ad11ac7eac5bc49dda734630f9efa39924d58cfa02035cf4373a350e"
+
+[[files]]
 file = "config/forgeendertech/Biomes/minecraft$birch_forest.cfg"
 hash = "7d594e0dcc05ce8f8675fc9d569ba980973b5a05fae92e4bffc9d976ba1a4af8"
 
@@ -1166,187 +1170,187 @@ hash = "a56a9479b0e9507e8598cc6d77d165bf071aab79d0f36018b1c97d510644c39f"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "1e52a6032e7959cb74aa356462b50f69c30332d29f347182c772f633eae6de4e"
+hash = "12024ee07c2d30f8313c8a62ce3ddf7a41d9b9cdf308b6c6a7e0fc97cbb37298"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/593182E579CF4F4F.snbt"
-hash = "8e2a2ddacbeb95a72eff53832108da4565be3b436f02c13b9af764e5f14336d6"
+hash = "70e5a265eba303e97f137f6a63daeafa94db0dc0f248ae9fa36ba5aa79ad2e09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_1.snbt"
-hash = "49b8927fa4ae5188f93259378b5455871df5394fb34101212d13bfdbeb57f132"
+hash = "93c5f8b54d1e88f9b9e1f7879e8b74e13bdd31571b733b11c97b5ca700bc1b65"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_2.snbt"
-hash = "2ec1cc7d58bc2cfee9fb28afe1ed7a1413bcdc75436a54c31a35ed3fe620f038"
+hash = "56acf4843257d16c96e0bed3cc5e382fd277ba602377b39808d4e723ea2e6249"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_3.snbt"
-hash = "34e5ea933000bf45d1fe1299d6976a4f733748a5766e515062ba590b3c0c0c86"
+hash = "9bafad9610b5e4a37d3a80a4b1dce4ca24fa0fdd53a2fcc7dac244417b07273b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_4.snbt"
-hash = "c8f2960b5f5768de908bb2b274fac21af9f8a652188220f578608425ed90d176"
+hash = "8bc68df5d97b4550d6fbb3e3584959f6bf3e7eac64d764a3b9dc6eaf576a52e4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_5.snbt"
-hash = "500811ff6b16daa1daa37c0873c976a242835499d0b825af789b609fed94cee7"
+hash = "556246a4742d2ad507a09dec99ce9cf8bc6f573e3d93186637e766c470c4fd79"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_6.snbt"
-hash = "6857826c7ec4138aed3ced2288d12ee2c11e924ea8c17926576427d38e4dcbd7"
+hash = "972b010beba738bf8a08143d191f21b84de6e04a6008cf6eafa2d8b95e37dcc0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_7.snbt"
-hash = "50e14a0f0519c4d3120a736310fd91282689ba8258c95188e725cfd1e33582e6"
+hash = "2ae85c2bef33bd3e537b19c99da1560675629314516e6a509be0188ebd6106f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_accessories.snbt"
-hash = "cad604670480a7c562c4070ce1ed1682658118b6f928b96d97ce89ae2cc2531a"
+hash = "1e6fd9ce4070652f7abc3590b282ccd7930c8023f2539f112b6d781735c907ee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_ae2.snbt"
-hash = "acfde00421f5e3cec9760ab82a64d4772fae18e66e7064442cc11577c042d3d0"
+hash = "b4d5052af4ea18b219fb5a70e3d31ed5863df1c6bff3a4eae58d399d4c5a5e57"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_aether.snbt"
-hash = "412fb58d1dec72de065dad3e4227ddb44592dc8f76abbc3b2bfcdae0d14d823b"
+hash = "5b653d6cc9898ca55539648103fe6891f20c46f82a810210c1475e2a4124f7de"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_aircraft.snbt"
-hash = "70e9a42226c9064d47e93ffd2e8b2e9704a49837066015d8f5c89b086bfdc0cc"
+hash = "daa0de1511dc875cc05c9027e8abeee4c101efdd5249aaace451749114f97249"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_bossominium.snbt"
-hash = "448410caeb18c65b54106bc0fccf6dae0b143b2b4620ea38ffc88f5101115b83"
+hash = "27c9d966122c8a2c95687d5e8cc8bc088a50032b5edaa4f13313e426e30b0292"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_cataclysm.snbt"
-hash = "9c8a370023de605fbac1229ab1bcaf40637d569eb083675e6dc8abb5645da464"
+hash = "3223f476a541cf0921a2a109616994bc33f9dffe48247e9bd9992ecd88711f4e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_constellation.snbt"
-hash = "6092f2d205caed79d3dbd51d18887dbd9ac14fcfbce738f70e4060e52c88b543"
+hash = "317a1383df3adb9f441fa703ece30def9526d1d274cadd8ef6df1f2fe8dd9b82"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_cooking.snbt"
-hash = "b73404eb906ca65c0c9a47afed18fa6306cb120550209bb8954b739c458a133f"
+hash = "158af5e08edcc775ea0dd7531d1cb5c26f80cc59d54a67957bf28505ed50a54b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_cooking_addons.snbt"
-hash = "c1b10cbd7c316af147a5e061ff5890db604303768eec62df1ac3be679c265dd5"
+hash = "97d5d98a9e1a12c9c720589ded5e89df89b72f1e64ba08a214bdd44c440f9efb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_crazyae2.snbt"
-hash = "18029a2252278dc438c288c7840ef6fbd9abaf6206727317e8e7ae7329782153"
+hash = "456f4a58f34b97612fd6ffda67a1a2f5453203af13eb6481b8d2972d07a70501"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_create.snbt"
-hash = "b9716ad115dd8320746093a3a0ede139c1d5fd6977256d2a94a8401e9107ab70"
+hash = "049ac9fb52e4fe554eabf793ec4ba51d43c738e7f990fadfa7e166953becc704"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_create_addons.snbt"
-hash = "2c8ad9db342769aa2805c1fe5526be5e0d0df5cb0e0697d5f421ae786a495752"
+hash = "104cf5917720ecde7708d2d88ce26455794fc19cddd9a687900d8992a80b1ae0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_depths.snbt"
-hash = "bc9812ad70b45fca29546ec0fd580729b3216a26614873460ad62769f205e271"
+hash = "5546947f9069bbac4c3d34eb37ebd894febdb63512421e9259593d073bdac319"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_enderio.snbt"
-hash = "d37e8cd6d1c934c415ec8457ec89b2545244fdf6c2be2836fd511845ab870812"
+hash = "27d45645037b3bf7b9b630440e65b845b65478c3d983e8d7c24cc5f569af04a0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_essence_bounty.snbt"
-hash = "fd6a435c6c5e667f514886def69eeee63d5c4e6928555e30dc68f88aa3e1790f"
+hash = "2334306ae51c0e3e2bca3282a54d5d2706fb86baeb449be7aabdee748524976b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_fishing.snbt"
-hash = "f33cc11f9e507234b24c7657af20ec32f983777fdd8759542cca0de3ac7ae390"
+hash = "cb56fe8bf70eaf1c4c22e0c7feab3fd335e6d4607a440a46404f3473dbc31aee"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_foregoing.snbt"
-hash = "2db18d9ae523c03ccd913cb07b7d04bbea69aebf07ed1e3ea43ff06e158d2d27"
+hash = "38dbf07afa9549fc35e6d1a8475681f4572b3bf3cff7f029d39aef001b33b64c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_iceandfire.snbt"
-hash = "1042f66d353aa1a927e8bb2981eeb06273047be3776e40b6766ffda44dc57e43"
+hash = "24673ed1626a10a5b1647c15e5f7f24636181a2582f310f7944ec5fab739dd57"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_immersive.snbt"
-hash = "66bec4aa4cbd1cc83de631f9ba8ee732f503b487db593b4fd7bd29737af747c5"
+hash = "89cc16928d53c87187f2408ba2caf8e0d2fa850bb178d8f8eaf492e596708404"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_immersive_petro.snbt"
-hash = "bc6ce0407a9b6fe22e0eb8efed0623f124766ded3d0b0475bd4282a5126fb3bf"
+hash = "0e9a9df1cb136e844183fa84a467c234a08f2fc3877bfba189d39c79f7a09bdb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_integrated.snbt"
-hash = "399b902d4acd77b6cd5a8589c2880e5948ab14eddf94f4ede2b9e49ab56b69ec"
+hash = "5ca69f16975eb28235d7f9b9c731c73644671227f54fcf8a37bef2e484fcfe42"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_mekanism_adv.snbt"
-hash = "52c18eaf18dcf5049e56a9e28e24cc2a23327b2c9f4867097bb30f34e70d08c1"
+hash = "dc34717ed038decd04063f7bc1780175b59478ea004afcbda3fe644ce2f99f00"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_mekanism_extras.snbt"
-hash = "1ae6b1ffabe932c71df04a39785d5ac16df2f40ae537f202bc008a9bbc8d9be8"
+hash = "de2d3c2a8109a8156c8156c2572774354ebea0a3ea8b9ee67c35df70b1aa9a50"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_mekanism_gen.snbt"
-hash = "b1173176da1ab38295a9e75b333af5e669db8ad645e8952b76b02e2dc7b7a86f"
+hash = "b6d955741354819964fb55f747977822412b1cb1fd4cee0e8956a035fcd509fb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_mekanism_mm.snbt"
-hash = "3fc2cd75fedc5870047e98f1cea15763cdaef4d978e4c1991db78501107fe672"
+hash = "f471a93a9db1e407bf581b2da95fd1f16b13f5cce0d8a8c9ced74a178ac823ca"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_pneumaticcraft.snbt"
-hash = "6a60a8254d4e76f79195d680d929a56d43c2693e644dca600dc6f7871f5600a4"
+hash = "94d95aad69fac7a189829645dd3dd8cd84abf227fa90db83923d3ae965b1f369"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_powah.snbt"
-hash = "e527fea6673edbbcea8e9c83b6af2509c1c16399eff1af4f297afbe4ce521a87"
+hash = "77f6976aac328627098e1209a370309ca672cfeebb33f61de274517826a3161e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_power_plants.snbt"
-hash = "4317f372f63a5fa3e162acdeb0ef0f703fd4227cd30ac9b0ee1ea076e48bef8c"
+hash = "a6ff484cdb4cc3fa4bea4b8198f932b05fdad39c143bad9489dcdc88832f3824"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_raid.snbt"
-hash = "79113a05c4a556bf7a230a61832c20c9128dddb5ae04bb57d2f435f751f30f83"
+hash = "17432d21878905a7ecdca00f35f107f374a204ac2f415f0e4c7adf616e3af726"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_routers.snbt"
-hash = "b37183f57844ab8a1af2e1301e7df44f0cda18d61672cd201d3fb5fc57969b1f"
+hash = "6ea6d7b6ce77f0c6920c2be7d1516e92244fab1ee48d5c4b9646506366375c22"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_storage.snbt"
-hash = "1717826d88708859a956ed7e7122067d8bdcb88e43e2ed3507190c02e26aeba7"
+hash = "e2ec13d0c61c465beb8f1551cbb9e6414ac24c2bb3b7ba9d9e943a32ec5e0c1d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_survival.snbt"
-hash = "6444c5cb60b4ff35c4386d1994a146dd01a7a88dd9285d758974ca1dfcca4664"
+hash = "1b89c3a087395322618fafd733b80c7483310afb8a882382e540f5ed7dfd55c2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_tech_links.snbt"
-hash = "be344f243a80f5eaf6cff17f49ec4f3197fee37829a519200c65c29b448e516c"
+hash = "e3d02f467b29c477d57af382b7f7674391e84285a322479e30065fac03e9dc41"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_thermal.snbt"
-hash = "100b35a9865a1c51d304523a4d24556b81e6c37fcb2231e410bd68384ace8f28"
+hash = "84bbe880b4d93fc6f49b5260a78821c375f2238c618af50a98812b943791a29f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_twilight.snbt"
-hash = "27068d94fbabcad64167657d21f2ec2b96591cc43b02cafe39b1c330bb9b8508"
+hash = "0a307cfdd7c7f1327d008ecb52256aaa7daa1c28f4b1c14b32cf57ac111b180a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_wandering_bosses.snbt"
-hash = "25ea45bb0498bede7839e7d817a298f20cd3a4d2b4cdb5f572deb8dd709a6d46"
+hash = "fd86394c4a4641e3f300d18d51c15401b283cc483349ac37c05093a8140d44a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/moreup_weapons.snbt"
-hash = "01816bcaecd0b3c7a7eab76bf05433693e4ef80f2aff8913db783431027d2950"
+hash = "a543f068eb163e4ea5abbb76f7a962d98fda3a25b44ab10d460188b65059a07a"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1371,6 +1375,10 @@ hash = "2a68cf6eae71378bde963d6b68b812c55600c84950b7f071b11450a4d4405485"
 [[files]]
 file = "config/ftbquests/quests/reward_tables/5459431a67a99263.snbt"
 hash = "33b56e2e3ae588735277b0f79eec36612aaeee6cb93985e89e50725e5b5ed891"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/6ae41ccef3160b1e.snbt"
+hash = "6becbd5097ae7797e2cd14ad0c58ce6ef2e81c672629fe7c8d638d681fa27f3a"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/6d9cee0b264bf072.snbt"
@@ -2761,12 +2769,28 @@ file = "kubejs/assets/ae2ct/lang/ko_kr.json"
 hash = "76f297b9bf40edfd3ba98628cb735d9d61ac0829832c99476ad4547039a7d6af"
 
 [[files]]
+file = "kubejs/assets/ae2extras/lang/ko_kr.json"
+hash = "a8e23dcbbb8eff5b28799ce2a81f2351221e723c292a61118935090b86b550e1"
+
+[[files]]
 file = "kubejs/assets/ae2netanalyser/lang/ko_kr.json"
 hash = "b2a6c95e3d958413fd92b54ace09dddb6cb8264218eb4bedf0a5a3912071c295"
 
 [[files]]
 file = "kubejs/assets/ae2things/lang/ko_kr.json"
 hash = "0634d1e1be488dcadd55a69f18b810f73e37d2586aa8c1f5e7488ee684fcfa1d"
+
+[[files]]
+file = "kubejs/assets/ae2utility/lang/ko_kr.json"
+hash = "6ccae895ef04aaf9adfe027fd648a9ff9ad8cf376c4618b1751d6a4dddfeb48b"
+
+[[files]]
+file = "kubejs/assets/ae2wtlib/lang/ko_kr.json"
+hash = "91ac4d30df9cdb87f50a5314e803c81e0188d4f8fbc9ad1d9773aedd3693dc93"
+
+[[files]]
+file = "kubejs/assets/aeinfinitybooster/lang/ko_kr.json"
+hash = "a6d19ad7cd8cee0b8cddf217e48a1a37c5f8e56f8f1e99c8083ecbb46b84ff7b"
 
 [[files]]
 file = "kubejs/assets/aether/lang/ko_kr.json"
@@ -2777,12 +2801,16 @@ file = "kubejs/assets/aetherdelight/lang/ko_kr.json"
 hash = "76d6ff16f7089ad90c598c2b5679470ebed198bdb59f140c1e839e6d8ffb0e6f"
 
 [[files]]
+file = "kubejs/assets/alltheores/lang/ko_kr.json"
+hash = "75fec8e4627893ff929b2a8984a22cf4bbfeb389bdd6d8467c3d6179fd06e95b"
+
+[[files]]
 file = "kubejs/assets/amendments/lang/ko_kr.json"
 hash = "c99c36d7f8bc60dcf81418ae07b1673e2b8039a220fb35e2b9d1f5cd7be66d97"
 
 [[files]]
 file = "kubejs/assets/appflux/lang/ko_kr.json"
-hash = "3922d691875b002fd7608f2b9a8553954307b760279ef09b2c60858314caf15b"
+hash = "cfa50ec7d0074f1fa34c03a0d2a29d9a2058d4b364575265d52bba60b72830bc"
 
 [[files]]
 file = "kubejs/assets/aquamirae/lang/ko_kr.json"
@@ -2819,6 +2847,10 @@ hash = "25b00dba36713cd985ea34df0d91183a41d89722563d2469df94590f1de704a8"
 [[files]]
 file = "kubejs/assets/bclib/lang/ko_kr.json"
 hash = "ea29573165d74f416c5b81c63e4392402ada609228dbf6a398719ba14f1b451e"
+
+[[files]]
+file = "kubejs/assets/bdlib/lang/ko_kr.json"
+hash = "618252b0097d9d2a80e75b262daeb2bc677e60e1a7084d775733012cecd3bed8"
 
 [[files]]
 file = "kubejs/assets/betterfortresses/lang/ko_kr.json"
@@ -2903,6 +2935,10 @@ hash = "b09f9216700db6525f12305fcce39b6c03a4309afb97dd11f555bf2607bc2aa1"
 [[files]]
 file = "kubejs/assets/citadel/lang/ko_kr.json"
 hash = "039f8b80135957ca821e1a9f6e49b376387cb5c3f0613f43009e4eda34207117"
+
+[[files]]
+file = "kubejs/assets/cofh_core/lang/ko_kr.json"
+hash = "787333ec6ad20ae9982908cdb9109b465c5ce23ad12ca04e913dfc517b3706d5"
 
 [[files]]
 file = "kubejs/assets/collective/lang/ko_kr.json"
@@ -3129,6 +3165,14 @@ file = "kubejs/assets/entityculling/lang/ko_kr.json"
 hash = "3bf6c350ce8c2de9ebd75c206d1a63be9254d487e6e93052feb8cf5b11285eeb"
 
 [[files]]
+file = "kubejs/assets/expandedae/lang/ko_kr.json"
+hash = "3d40945c9dc13e39ed039da15678b1abb3e0605b1c1ff31588ad12d72d47882a"
+
+[[files]]
+file = "kubejs/assets/expatternprovider/lang/ko_kr.json"
+hash = "14a625beadb00b905286a241b76a0276a8ae672bd009ea100129c3b0753bcb00"
+
+[[files]]
 file = "kubejs/assets/explorerscompass/lang/ko_kr.json"
 hash = "dace52a34f69aee11edadb1f42ca4f4fe5b41d64e024ae6a17ef1f763379c4af"
 
@@ -3142,7 +3186,7 @@ hash = "d27e1dafb3d62c38740b6ac965f047bbb541ad692130b2f250b68fe0b89b330b"
 
 [[files]]
 file = "kubejs/assets/fluxnetworks/lang/ko_kr.json"
-hash = "ad4b82766316ae61b48981b80c9ab9c239b03a0c7080c1f2bb798eb4d82ceed8"
+hash = "167ee0042476928e78ba6b607917ec0bfb1520dac9f6197487259cd85491e331"
 
 [[files]]
 file = "kubejs/assets/fn/lang/ko_kr.json"
@@ -3266,7 +3310,7 @@ hash = "358bee3418c539d34795092df41538086dff52dba0641a85862a4278a13accfe"
 
 [[files]]
 file = "kubejs/assets/incendium/lang/ko_kr.json"
-hash = "3172533412175b6579f0fb9d2aeac6853f3fe397cd7dd6d6371e79b641852342"
+hash = "109e71ecf184e6944e4d10b7a89abc0c0cfcb75ba9ef78226f776ae487813c6f"
 
 [[files]]
 file = "kubejs/assets/industrialforegoing/lang/ko_kr.json"
@@ -3297,12 +3341,28 @@ file = "kubejs/assets/jamlib/lang/ko_kr.json"
 hash = "795f6cb87b4848eb4b8da43943fd085ea41498d889bed7d85389f31ed335a946"
 
 [[files]]
+file = "kubejs/assets/jecalculation/lang/ko_kr.json"
+hash = "601f4bee30a10d6b5bb4ca8cd96572029af5ef27dba6f5e00ad5954630a81969"
+
+[[files]]
+file = "kubejs/assets/jeed/lang/ko_kr.json"
+hash = "103750359ad04d1990edf7ad991c736780942d97ff3c7bacb25b617c2574ec93"
+
+[[files]]
 file = "kubejs/assets/jei/lang/ko_kr.json"
 hash = "fc5b97fbce02c3da6d36d019f2a4f448e6791415557675687158ca358b8f5371"
 
 [[files]]
 file = "kubejs/assets/jei_mekanism_multiblocks/lang/ko_kr.json"
 hash = "c72c6c81ffd08128e6c1fc97f98947faef4aeca32a30913d5c933d3dc6ab9d5f"
+
+[[files]]
+file = "kubejs/assets/jeiintegration/lang/ko_kr.json"
+hash = "840f91510e0a710d2c15c3dbbcfd8c651583bdbbd17747a6035251da1b6aa7c7"
+
+[[files]]
+file = "kubejs/assets/jeresources/lang/ko_kr.json"
+hash = "f78db26c58f4a9afaa3ed1cac9bf005806a51e29f3482f4617ed0cdbb2a95056"
 
 [[files]]
 file = "kubejs/assets/jlme/lang/ko_kr.json"
@@ -3315,6 +3375,10 @@ hash = "7a20edb39f560f5d6c216b2625333fe525c4f3ba937bd0dac7ed2a1cd1e99d32"
 [[files]]
 file = "kubejs/assets/journeymapteams/lang/ko_kr.json"
 hash = "2a54488b2ccf649deeebe5b70c45c49a2778214143426bb9eb259ef83ffd0833"
+
+[[files]]
+file = "kubejs/assets/justenoughbreeding/lang/ko_kr.json"
+hash = "2d9895304a23a841ac5d4a6d5f4db5de99db53df5192e20c0c2125d315703ea8"
 
 [[files]]
 file = "kubejs/assets/justenoughprofessions/lang/ko_kr.json"
@@ -3334,7 +3398,15 @@ hash = "c3980a8b29d3b0e27b8872e0ed8c13e5a3ed22e0a3d8a460a6179b31d3a599f5"
 
 [[files]]
 file = "kubejs/assets/laserio/lang/ko_kr.json"
-hash = "e1d02611c66aaa313ae44e4ff75643ce816bd96b897227933f055a1901f8ca16"
+hash = "b26687dc3eed19c51a552dd99b5d873c0a8aa3265df10e17437a6b0d51adbd26"
+
+[[files]]
+file = "kubejs/assets/ldlib/lang/ko_kr.json"
+hash = "ef1414fc78fef35991f470a2f418f7c3bbfae884d5971977af2d3568ddd69437"
+
+[[files]]
+file = "kubejs/assets/legendary_monsters/lang/ko_kr.json"
+hash = "0fad596179520dc40306ba33bd5798fa47c0352942961dad75e2634a544712fe"
 
 [[files]]
 file = "kubejs/assets/lendersdelight/lang/ko_kr.json"
@@ -3459,6 +3531,10 @@ hash = "c308e1ade1c7ad9baccc6a3c1553bdfbf9f0af07b5476b9f523cbcbf613ee179"
 [[files]]
 file = "kubejs/assets/mekmm/lang/ko_kr.json"
 hash = "06672204a32f1af0ee5d64603ce4723b5fdfa96e24c4fbcde0368566a8ea1b93"
+
+[[files]]
+file = "kubejs/assets/merequester/lang/ko_kr.json"
+hash = "f2649ac51def74753a214615c81adc43f8022ebe4dff857ce502971551c22399"
 
 [[files]]
 file = "kubejs/assets/mining_dimension/lang/ko_kr.json"
@@ -3742,7 +3818,7 @@ hash = "03dab1a90ba99e75d189cf78d2aa50d7b5b1f17a17551f1fa8dca95dbb337b67"
 
 [[files]]
 file = "kubejs/assets/mowziesmobs/lang/ko_kr.json"
-hash = "e344fb5077e0087b503543f32a4f0e2e3c515cd64dcc56a7af7f2141e72dc64a"
+hash = "4a9455b8e0fda93f5d27c559ad0490b40ac1bac803e13814b7082c834c1c687f"
 
 [[files]]
 file = "kubejs/assets/mynethersdelight/lang/ko_kr.json"
@@ -3767,6 +3843,10 @@ hash = "8515373c3b46cc527df9e5661b8327d31c93d1534517e5698235f31012042554"
 [[files]]
 file = "kubejs/assets/neruina/lang/ko_kr.json"
 hash = "28e590733d412231b70586d728bea8b4010e825c0a1c6b32d0bac5d57dcba291"
+
+[[files]]
+file = "kubejs/assets/netherportalfix/lang/ko_kr.json"
+hash = "572664cd93e14d1b5bb0a463caaf56e7b87cba7425f57a8199a77c2b9c7c5449"
 
 [[files]]
 file = "kubejs/assets/nethersdelight/lang/ko_kr.json"
@@ -3814,7 +3894,7 @@ hash = "f309bbf70d90c791a12f17572b2efde1e3b20e7e30967115022237ab667b1138"
 
 [[files]]
 file = "kubejs/assets/pneumaticcraft/lang/ko_kr.json"
-hash = "d253975c6bdd4c4d15c6aab73ac29f3d2b923fef49e2bf19d4ba4c346c11b815"
+hash = "d0d5af0b83a3cb9a04cc4f39cce7143ab72dcfa4e7bcc9e0f543019bcd2d293a"
 
 [[files]]
 file = "kubejs/assets/polylib/lang/ko_kr.json"
@@ -3898,7 +3978,7 @@ hash = "91a02ed4673861dbf27c7dee49a586f92d3721bc84189be2271c9aae88785a0f"
 
 [[files]]
 file = "kubejs/assets/sophisticatedstorage/lang/ko_kr.json"
-hash = "6489b6b12f643e098614f8198455a8be40149a2c8e85ee2a98aebb1f5459bdca"
+hash = "d5c385c289c3bb6cbc86299a43141687e1c0515edfe8b1ddf6bf6f3d89aaed5d"
 
 [[files]]
 file = "kubejs/assets/sound_physics_remastered/lang/ko_kr.json"
@@ -3963,6 +4043,10 @@ hash = "2d89b4cd9fa297542a06a6cb1bf14e1eab08f1afef76ff7187cc077fd1ae7d56"
 [[files]]
 file = "kubejs/assets/thermal/lang/ko_kr.json"
 hash = "0d8b14dc1de01c576343c700b52b763b30b5dc609ca54e9cae60fa9ef06a5a12"
+
+[[files]]
+file = "kubejs/assets/thermal_dynamics/lang/ko_kr.json"
+hash = "fe92b512ca0cc1619fc7bc0636934846ec4234a6d3522db9d11fb568121d9c41"
 
 [[files]]
 file = "kubejs/assets/thermal_extra/lang/ko_kr.json"
@@ -4083,6 +4167,46 @@ hash = "c8f1bf6ccb61001318bd49f2c010d3bd9498b93425540f31268dbb519ccc8366"
 [[files]]
 file = "kubejs/data/culturaldelights/loot_tables/blocks/fruiting_avocado_leaves.json"
 hash = "40a9d688f2516e879610b7655049be5e8472bb7bddc1642091eec7036e6b8ce5"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/eternal_stella.json"
+hash = "0610354017b381ca8325486628da0e235a5f751643a1b0ca24e7078fcc3eab86"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/ferrognetic_mixture.json"
+hash = "0327dad68f50777ede9efb4ca958e8db0c35bd98f277c6ae3ec15199e9135d14"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/sea_prism.json"
+hash = "a725cf8f6b3ba8175ca6b48c5d601fa4d72f21b02d3793b47ae97b8290e6a7da"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/smelter_prism.json"
+hash = "120751a175277382cfc54cc408cb965df7d428c8b8e933d64091852d03453157"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/terrastomp_prism.json"
+hash = "437626f850d6848aac90c2189ba63a0edc00d98058438421ba71b6e550fa60c4"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/upgrade_tier_2.json"
+hash = "620b5c7b0522ed2eba0aff5106df08e02abb0eac8769e25caa2b50038a59071e"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/upgrade_tier_3.json"
+hash = "1b9f3ca9c5af9138cfa75e4bcfaa123505f5b0618bba0dc0153017c3f4215451"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/upgrade_tier_4.json"
+hash = "84dfe2156a4c04ebb2d9dac1e2de169204bacdea5111fa8d207c04596396afe5"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/upgrade_tier_5.json"
+hash = "86be27974186eefd82ba0c8dc99444ae5b4d269ff174ad5a405a1b8eea88772b"
+
+[[files]]
+file = "kubejs/data/forbidden_arcanus/recipes/whirlwind_prism.json"
+hash = "3e1cefe73de870aa947110ae1d0c7374adf9621ae83d10bc8e9a1f6b8421df09"
 
 [[files]]
 file = "kubejs/data/idas/integrated_structure_spawners/archmages_tower.json"
@@ -4397,6 +4521,10 @@ file = "kubejs/server_scripts/systems/sme_attribute_fix.js"
 hash = "66aaf6f886d4ce2bba5c769523afeac3d71b2afc0c826c927af892c8c5da3778"
 
 [[files]]
+file = "kubejs/server_scripts/systems/true_ending_decoy_fix.js"
+hash = "0b4ca7d9ba699a29364c08f4fb95cec6fcd46b6910eb903c50d976263e282516"
+
+[[files]]
 file = "kubejs/server_scripts/tags/boss_blacklist.js"
 hash = "634f83a5218c3a2f30fa0ae86509efdbf8ea92c5d377e5ae837c9a688e1abf54"
 
@@ -4442,7 +4570,7 @@ hash = "f121680e1799442aea7cfadb91fc5a98d8dd6d79e6b5252846dfc57726398a12"
 
 [[files]]
 file = "kubejs/startup_scripts/moreup_disabled_items.js"
-hash = "2248e8f377948036375164ab220ec77a9a40ecd9568d9c1ca7c86972ffc89cbb"
+hash = "a5b0f7d030d9e5edc862e1e43c383afd9be079f1d84657cbf3fdcfaac8c5a910"
 
 [[files]]
 file = "kubejs/startup_scripts/moreup_dusk_gear.js"
@@ -5828,7 +5956,7 @@ metafile = true
 
 [[files]]
 file = "mods/moreup-core.pw.toml"
-hash = "4b98d2bbd928f7a825aa3eadd793f095f0b025ead5932019c5fa87b61bbd6fc2"
+hash = "a7b36aca272bd7ac077eb96d880b42b399d2050e5f0b7ab9448a64d2439d89ca"
 metafile = true
 
 [[files]]

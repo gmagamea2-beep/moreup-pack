@@ -96,6 +96,98 @@ global.MOREUP_DISABLED_ITEMS = [
         reason: '사기 루트: 무한 아이템(상자), 무한 유체(유체 탱크), 무한 회전력(모터)',
         items: ['create:creative_crate', 'create:creative_fluid_tank', 'create:creative_motor'],
         recipeIds: ['create_creative:crate', 'create_creative:tank', 'create_creative:motor']
+    },
+    // ---------- 2026-12-05 테크 모드 전투용 갑옷 (사용자 요청 "메카슈트 AE2 갑옷같은게 풀려있는데 이것도 다막아", 범위 "전투용 갑옷 전부") ----------
+    // 갑옷은 판타지 모드에서 얻는다. 제트팩(일반)·프리러너(일반)·잠수 장비·백탱크·하즈맷·스쿠버·고글·판지 갑옷·프로펠러·패러데이 갑옷 같은 도구성 장비는 그대로 둔다
+    // 다른 조합법의 재료로 쓰이는 곳: IE 강철 갑옷을 녹이는 재활용(강철 조각)뿐이라 그대로 둔다 (2026-12-05 서버 mods jar 전체 조합법 확인)
+    {
+        group: 'Mekanism (갑옷)',
+        reason: '테크 모드 갑옷 (메카슈트, 장갑 제트팩, 장갑 프리러너)',
+        items: [
+            'mekanism:mekasuit_helmet', 'mekanism:mekasuit_bodyarmor', 'mekanism:mekasuit_pants', 'mekanism:mekasuit_boots',
+            'mekanism:jetpack_armored', 'mekanism:free_runners_armored'
+        ],
+        recipeIds: [
+            'mekanism:mekasuit_helmet', 'mekanism:mekasuit_bodyarmor', 'mekanism:mekasuit_pants', 'mekanism:mekasuit_boots',
+            'mekanism:jetpack_armored', 'mekanism:free_runners_armored'
+        ]
+    },
+    {
+        // *_item_reset 는 이미 가진 퀀텀 갑옷의 설정을 지우는 조합법인데, 결과물 기준으로 지우므로 같이 사라진다
+        group: 'Advanced AE (갑옷)',
+        reason: '테크 모드 갑옷 (AE2 퀀텀 갑옷)',
+        items: ['advanced_ae:quantum_helmet', 'advanced_ae:quantum_chestplate', 'advanced_ae:quantum_leggings', 'advanced_ae:quantum_boots'],
+        recipeIds: [
+            'advanced_ae:quantum_helmet', 'advanced_ae:quantum_chest', 'advanced_ae:quantum_leggings', 'advanced_ae:quantum_boots',
+            'advanced_ae:quantum_helmet_item_reset', 'advanced_ae:quantum_chestplate_item_reset',
+            'advanced_ae:quantum_leggings_item_reset', 'advanced_ae:quantum_boots_item_reset'
+        ]
+    },
+    {
+        group: 'Thermal Extra (갑옷)',
+        reason: '테크 모드 갑옷 (금속 갑옷 8종)',
+        items: [
+            'thermal_extra:signalum_helmet', 'thermal_extra:signalum_chestplate', 'thermal_extra:signalum_leggings', 'thermal_extra:signalum_boots',
+            'thermal_extra:lumium_helmet', 'thermal_extra:lumium_chestplate', 'thermal_extra:lumium_leggings', 'thermal_extra:lumium_boots',
+            'thermal_extra:enderium_helmet', 'thermal_extra:enderium_chestplate', 'thermal_extra:enderium_leggings', 'thermal_extra:enderium_boots',
+            'thermal_extra:soul_infused_helmet', 'thermal_extra:soul_infused_chestplate', 'thermal_extra:soul_infused_leggings', 'thermal_extra:soul_infused_boots',
+            'thermal_extra:twinite_helmet', 'thermal_extra:twinite_chestplate', 'thermal_extra:twinite_leggings', 'thermal_extra:twinite_boots',
+            'thermal_extra:shellite_helmet', 'thermal_extra:shellite_chestplate', 'thermal_extra:shellite_leggings', 'thermal_extra:shellite_boots',
+            'thermal_extra:dragonsteel_helmet', 'thermal_extra:dragonsteel_chestplate', 'thermal_extra:dragonsteel_leggings', 'thermal_extra:dragonsteel_boots',
+            'thermal_extra:abyssal_helmet', 'thermal_extra:abyssal_chestplate', 'thermal_extra:abyssal_leggings', 'thermal_extra:abyssal_boots'
+        ],
+        recipeIds: [
+            'thermal_extra:signalum_helmet', 'thermal_extra:signalum_chestplate', 'thermal_extra:signalum_leggings', 'thermal_extra:signalum_boots',
+            'thermal_extra:lumium_helmet', 'thermal_extra:lumium_chestplate', 'thermal_extra:lumium_leggings', 'thermal_extra:lumium_boots',
+            'thermal_extra:enderium_helmet', 'thermal_extra:enderium_chestplate', 'thermal_extra:enderium_leggings', 'thermal_extra:enderium_boots',
+            'thermal_extra:soul_infused_helmet', 'thermal_extra:soul_infused_chestplate', 'thermal_extra:soul_infused_leggings', 'thermal_extra:soul_infused_boots',
+            'thermal_extra:twinite_helmet', 'thermal_extra:twinite_chestplate', 'thermal_extra:twinite_leggings', 'thermal_extra:twinite_boots',
+            'thermal_extra:shellite_helmet', 'thermal_extra:shellite_chestplate', 'thermal_extra:shellite_leggings', 'thermal_extra:shellite_boots',
+            'thermal_extra:dragonsteel_helmet', 'thermal_extra:dragonsteel_chestplate', 'thermal_extra:dragonsteel_leggings', 'thermal_extra:dragonsteel_boots',
+            'thermal_extra:abyssal_helmet', 'thermal_extra:abyssal_chestplate', 'thermal_extra:abyssal_leggings', 'thermal_extra:abyssal_boots'
+        ]
+    },
+    {
+        group: 'Immersive Engineering (갑옷)',
+        reason: '테크 모드 갑옷 (강철 갑옷)',
+        items: [
+            'immersiveengineering:armor_steel_helmet', 'immersiveengineering:armor_steel_chestplate',
+            'immersiveengineering:armor_steel_leggings', 'immersiveengineering:armor_steel_boots'
+        ],
+        recipeIds: [
+            'immersiveengineering:crafting/armor_steel_helmet', 'immersiveengineering:crafting/armor_steel_chestplate',
+            'immersiveengineering:crafting/armor_steel_leggings', 'immersiveengineering:crafting/armor_steel_boots'
+        ]
+    },
+    {
+        group: 'PneumaticCraft (갑옷)',
+        reason: '테크 모드 갑옷 (공압 방어구, 압축 철 갑옷)',
+        items: [
+            'pneumaticcraft:pneumatic_helmet', 'pneumaticcraft:pneumatic_chestplate', 'pneumaticcraft:pneumatic_leggings', 'pneumaticcraft:pneumatic_boots',
+            'pneumaticcraft:compressed_iron_helmet', 'pneumaticcraft:compressed_iron_chestplate',
+            'pneumaticcraft:compressed_iron_leggings', 'pneumaticcraft:compressed_iron_boots'
+        ],
+        recipeIds: [
+            'pneumaticcraft:pneumatic_helmet', 'pneumaticcraft:pneumatic_chestplate', 'pneumaticcraft:pneumatic_leggings', 'pneumaticcraft:pneumatic_boots',
+            'pneumaticcraft:compressed_iron_helmet', 'pneumaticcraft:compressed_iron_chestplate',
+            'pneumaticcraft:compressed_iron_leggings', 'pneumaticcraft:compressed_iron_boots'
+        ]
+    },
+    {
+        group: 'Create Stuff & Additions (갑옷)',
+        reason: '테크 모드 갑옷 (구리·아연·황동 갑옷, 외골격)',
+        items: [
+            'create_sa:copper_helmet', 'create_sa:copper_chestplate', 'create_sa:copper_leggings', 'create_sa:copper_boots',
+            'create_sa:zinc_helmet', 'create_sa:zinc_chestplate', 'create_sa:zinc_leggings', 'create_sa:zinc_boots',
+            'create_sa:brass_helmet', 'create_sa:brass_chestplate', 'create_sa:brass_leggings', 'create_sa:brass_boots',
+            'create_sa:andesite_exoskeleton_chestplate', 'create_sa:copper_exoskeleton_chestplate', 'create_sa:brass_exoskeleton_chestplate'
+        ],
+        recipeIds: [
+            'create_sa:copper_helmet_recipe', 'create_sa:copper_chestplate_recipe', 'create_sa:copper_leggings_recipe', 'create_sa:copper_boots_recipe',
+            'create_sa:zinc_helmet_recipe', 'create_sa:zinc_chestplate_recipe', 'create_sa:zinc_leggings_recipe', 'create_sa:zinc_boots_recipe',
+            'create_sa:brass_helmet_recipe', 'create_sa:brass_chestplate_recipe', 'create_sa:brass_leggings_recipe', 'create_sa:brass_boots_recipe',
+            'create_sa:andesite_exoskeleton_recipe', 'create_sa:copper_exoskeleton_recipe', 'create_sa:brass_exoskeleton_recipe'
+        ]
     }
 ]
 

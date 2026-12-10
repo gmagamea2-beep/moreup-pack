@@ -5,11 +5,12 @@
 	group: "7E05AA7C371599AC"
 	icon: "bigreactors:basic_reactorcontroller"
 	id: "7211B824C4280CC0"
-	order_index: 32
+	order_index: 33
 	quest_links: [ ]
 	quests: [
 		{
 			description: ["옐로라이트 광석(오버월드 Y 32 아래)을 녹여 얻는다. 새로 생긴 지역에서만 나온다."]
+			icon: "bigreactors:yellorium_ingot"
 			id: "75E6787422C8C875"
 			rewards: [
 				{
@@ -27,7 +28,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 25"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "74603EF0FB544336"
 					team_reward: false
@@ -35,21 +35,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 16L
-					id: "09866FAC0C47723C"
-					item: "bigreactors:yellorium_ingot"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "09866FAC0C47723C"
+				item: "bigreactors:yellorium_ingot"
+				type: "item"
+			}]
 			title: "&e&l[ ✦ 옐로륨 ]"
 			x: 0.0d
 			y: -3.0d
-			icon: "bigreactors:yellorium_ingot"
 		}
 		{
 			description: ["원자로 벽과 감속재에 쓴다. 만드는 법은 JEI 에서 확인한다."]
+			icon: "bigreactors:graphite_ingot"
 			id: "3B7EF1D1C441F93F"
 			rewards: [
 				{
@@ -67,7 +65,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 20"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "5C898DD7838274E5"
 					team_reward: false
@@ -75,22 +72,23 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 16L
-					id: "799A23BDEF95A1FB"
-					item: "bigreactors:graphite_ingot"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "799A23BDEF95A1FB"
+				item: "bigreactors:graphite_ingot"
+				type: "item"
+			}]
 			title: "&8&l[ ✦ 흑연 ]"
 			x: 0.0d
 			y: -1.5d
-			icon: "bigreactors:graphite_ingot"
 		}
 		{
-			dependencies: ["75E6787422C8C875", "3B7EF1D1C441F93F"]
+			dependencies: [
+				"75E6787422C8C875"
+				"3B7EF1D1C441F93F"
+			]
 			description: ["케이스로 상자 모양 틀을 짜고 안에 연료봉을 세운다."]
+			icon: "bigreactors:basic_reactorcasing"
 			id: "79662C640DFBADBE"
 			rewards: [
 				{
@@ -108,7 +106,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7DA47261C4635E0D"
 					team_reward: false
@@ -138,11 +135,11 @@
 			title: "&7&l[ ✦ 원자로 부품 ]"
 			x: 1.75d
 			y: -2.25d
-			icon: "bigreactors:basic_reactorcasing"
 		}
 		{
 			dependencies: ["79662C640DFBADBE"]
 			description: ["이 팩에서는 제어기에 다이아몬드 대신 Mekanism 기본 회로가 들어간다. 전력 출력구를 달면 전기가 나온다."]
+			icon: "bigreactors:basic_reactorcontroller"
 			id: "7DB024E09E378C11"
 			rewards: [
 				{
@@ -160,7 +157,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7C61726BDCA88E43"
 					team_reward: false
@@ -183,11 +179,11 @@
 			title: "&a&l[ ✦ 기본 원자로 ]"
 			x: 3.5d
 			y: -3.0d
-			icon: "bigreactors:basic_reactorcontroller"
 		}
 		{
 			dependencies: ["7DB024E09E378C11"]
 			description: ["원자로의 증기로 돌린다. 이 팩에서는 제어기에 Mekanism 고급 회로가 들어간다."]
+			icon: "bigreactors:basic_turbinecontroller"
 			id: "745D89FEE11E91CA"
 			rewards: [
 				{
@@ -205,7 +201,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "0CA3CDF14BA4C329"
 					team_reward: false
@@ -229,11 +224,11 @@
 			title: "&b&l[ ✦ 기본 터빈 ]"
 			x: 5.25d
 			y: -2.25d
-			icon: "bigreactors:basic_turbinecontroller"
 		}
 		{
 			dependencies: ["7DB024E09E378C11"]
 			description: ["관문: 제어기에 다이아몬드 블록 대신 중급 보스 정수가 들어간다."]
+			icon: "bigreactors:reinforced_reactorcontroller"
 			id: "7A53AF48ADF07AE1"
 			rewards: [
 				{
@@ -251,7 +246,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 75"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "3E582BA6B5EA000C"
 					team_reward: false
@@ -259,23 +253,24 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "0A228C8F1ECF0A2E"
-					item: "bigreactors:reinforced_reactorcontroller"
-					type: "item"
-				}
-			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0A228C8F1ECF0A2E"
+				item: "bigreactors:reinforced_reactorcontroller"
+				type: "item"
+			}]
 			title: "&c&l[ ★ 강화 원자로 ]"
 			x: 5.25d
 			y: -0.75d
-			icon: "bigreactors:reinforced_reactorcontroller"
-			shape: "gear"
-			size: 1.5d
 		}
 		{
-			dependencies: ["745D89FEE11E91CA", "7A53AF48ADF07AE1"]
+			dependencies: [
+				"745D89FEE11E91CA"
+				"7A53AF48ADF07AE1"
+			]
 			description: ["관문: 제어기에 중급 보스 정수가 들어간다."]
+			icon: "bigreactors:reinforced_turbinecontroller"
 			id: "391B08409ADB5C32"
 			rewards: [
 				{
@@ -293,7 +288,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 75"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7A0B3EF29636EC8D"
 					team_reward: false
@@ -301,20 +295,18 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "74DEE5010BFB0F70"
-					item: "bigreactors:reinforced_turbinecontroller"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "74DEE5010BFB0F70"
+				item: "bigreactors:reinforced_turbinecontroller"
+				type: "item"
+			}]
 			title: "&c&l[ ✦ 강화 터빈 ]"
 			x: 7.0d
 			y: -1.5d
-			icon: "bigreactors:reinforced_turbinecontroller"
 		}
 		{
 			description: ["낮에 전기를 만든다. 이 팩은 발전량이 1.5배다."]
+			icon: "solarflux:sp_1"
 			id: "66F247E4460D9692"
 			rewards: [
 				{
@@ -332,7 +324,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 15"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7528CE6AA147FDCD"
 					team_reward: false
@@ -340,20 +331,18 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "0732114B31A9B543"
-					item: "solarflux:sp_1"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "0732114B31A9B543"
+				item: "solarflux:sp_1"
+				type: "item"
+			}]
 			title: "&e&l[ ✦ 태양광 판 1 ]"
 			x: 0.0d
 			y: 0.0d
-			icon: "solarflux:sp_1"
 		}
 		{
 			dependencies: ["66F247E4460D9692"]
+			icon: "solarflux:sp_3"
 			id: "3BD60E380AA10ED1"
 			rewards: [
 				{
@@ -371,7 +360,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "1801A8F9EC79EE9C"
 					team_reward: false
@@ -379,21 +367,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7C67DA15BCF84B90"
-					item: "solarflux:sp_3"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7C67DA15BCF84B90"
+				item: "solarflux:sp_3"
+				type: "item"
+			}]
 			title: "&e&l[ ✦ 태양광 판 3 ]"
 			x: 1.75d
 			y: -0.75d
-			icon: "solarflux:sp_3"
 		}
 		{
 			dependencies: ["3BD60E380AA10ED1"]
 			description: ["이 팩에서는 시계 대신 Thermal RF 코일이 들어간다."]
+			icon: "solarflux:sp_4"
 			id: "33DCB2E75D988F08"
 			rewards: [
 				{
@@ -411,7 +397,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7F308EE530604ED1"
 					team_reward: false
@@ -419,20 +404,18 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "62B529269329EE1D"
-					item: "solarflux:sp_4"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "62B529269329EE1D"
+				item: "solarflux:sp_4"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 태양광 판 4 ]"
 			x: 3.5d
 			y: -1.5d
-			icon: "solarflux:sp_4"
 		}
 		{
 			dependencies: ["33DCB2E75D988F08"]
+			icon: "solarflux:sp_5"
 			id: "536211ED806AFAD0"
 			rewards: [
 				{
@@ -450,7 +433,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "2DF4CAA917B5CE6E"
 					team_reward: false
@@ -458,21 +440,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "750CFB177BE574D0"
-					item: "solarflux:sp_5"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "750CFB177BE574D0"
+				item: "solarflux:sp_5"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 태양광 판 5 ]"
 			x: 5.25d
 			y: 0.75d
-			icon: "solarflux:sp_5"
 		}
 		{
 			dependencies: ["536211ED806AFAD0"]
 			description: ["관문: 다이아몬드 블록 대신 중급 보스 정수가 들어간다."]
+			icon: "solarflux:sp_6"
 			id: "771E41A7CD1CF1DB"
 			rewards: [
 				{
@@ -490,7 +470,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 60"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "325384E2660D3FFF"
 					team_reward: false
@@ -498,21 +477,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "0ABDC6340D5C9C68"
-					item: "solarflux:sp_6"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "0ABDC6340D5C9C68"
+				item: "solarflux:sp_6"
+				type: "item"
+			}]
 			title: "&c&l[ ✦ 태양광 판 6 ]"
 			x: 7.0d
 			y: 0.0d
-			icon: "solarflux:sp_6"
 		}
 		{
 			dependencies: ["771E41A7CD1CF1DB"]
 			description: ["관문: 드래곤의 숨결 대신 상급 보스 정수가 들어간다."]
+			icon: "solarflux:sp_7"
 			id: "71DDFB6D0C386BD3"
 			rewards: [
 				{
@@ -530,7 +507,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 75"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "3E6BEF07985AC01B"
 					team_reward: false
@@ -538,22 +514,20 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "595BE57B84C00E75"
-					item: "solarflux:sp_7"
-					type: "item"
-				}
-			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "595BE57B84C00E75"
+				item: "solarflux:sp_7"
+				type: "item"
+			}]
 			title: "&5&l[ ★ 태양광 판 7 ]"
 			x: 8.75d
 			y: 0.0d
-			icon: "solarflux:sp_7"
-			shape: "gear"
-			size: 1.5d
 		}
 		{
 			description: ["Advanced Generators 멀티블록의 벽이다."]
+			icon: "advgenerators:iron_frame"
 			id: "6AB600C0C0B27812"
 			rewards: [
 				{
@@ -571,7 +545,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 20"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "70394E44DCCB3637"
 					team_reward: false
@@ -579,22 +552,20 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 16L
-					id: "3072E7372ECF3B33"
-					item: "advgenerators:iron_frame"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 16L
+				id: "3072E7372ECF3B33"
+				item: "advgenerators:iron_frame"
+				type: "item"
+			}]
 			title: "&7&l[ ✦ 철 프레임 ]"
 			x: 0.0d
 			y: 1.5d
-			icon: "advgenerators:iron_frame"
 		}
 		{
 			dependencies: ["6AB600C0C0B27812"]
 			description: ["이 팩에서는 석영 대신 IE 전자 부품이 들어간다."]
+			icon: "advgenerators:controller"
 			id: "56D8812FAF6D0F65"
 			rewards: [
 				{
@@ -612,7 +583,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "71AF8594E6333A47"
 					team_reward: false
@@ -620,21 +590,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7F8D3000C997132E"
-					item: "advgenerators:controller"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7F8D3000C997132E"
+				item: "advgenerators:controller"
+				type: "item"
+			}]
 			title: "&a&l[ ✦ 조작 회로 ]"
 			x: 1.75d
 			y: 0.75d
-			icon: "advgenerators:controller"
 		}
 		{
 			dependencies: ["56D8812FAF6D0F65"]
 			description: ["증기로 도는 터빈 멀티블록이다."]
+			icon: "advgenerators:steam_turbine_controller"
 			id: "7DD7D33DB626DCA3"
 			rewards: [
 				{
@@ -652,7 +620,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "74499DFABE700501"
 					team_reward: false
@@ -675,11 +642,11 @@
 			title: "&b&l[ ✦ 증기 터빈 ]"
 			x: 3.5d
 			y: 0.0d
-			icon: "advgenerators:steam_turbine_controller"
 		}
 		{
 			dependencies: ["56D8812FAF6D0F65"]
 			description: ["합성 가스를 만들어 태운다. 재료는 JEI 에서 확인한다."]
+			icon: "advgenerators:syngas_controller"
 			id: "42CEBA7EDF1B4AC5"
 			rewards: [
 				{
@@ -697,7 +664,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "72B10FB85C59343C"
 					team_reward: false
@@ -705,20 +671,18 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "294C4D874598F962"
-					item: "advgenerators:syngas_controller"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "294C4D874598F962"
+				item: "advgenerators:syngas_controller"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 합성 가스 발전 ]"
 			x: 3.5d
 			y: 1.5d
-			icon: "advgenerators:syngas_controller"
 		}
 		{
 			description: ["연료를 태워 Create 회전력을 만든다. 이 팩에서는 부싯돌 대신 IE 강철 부품이 들어간다."]
+			icon: "createdieselgenerators:diesel_engine"
 			id: "75F2A897F881EB5D"
 			rewards: [
 				{
@@ -736,7 +700,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "702913F19FB1B435"
 					team_reward: false
@@ -744,21 +707,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "77E473CA07FF44B3"
-					item: "createdieselgenerators:diesel_engine"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "77E473CA07FF44B3"
+				item: "createdieselgenerators:diesel_engine"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 디젤 엔진 ]"
 			x: 0.0d
 			y: 3.0d
-			icon: "createdieselgenerators:diesel_engine"
 		}
 		{
 			dependencies: ["75F2A897F881EB5D"]
 			description: ["Create 동력으로 원유를 뽑는다. 원유 탐지기로 자리를 찾는다."]
+			icon: "createdieselgenerators:oil_scanner"
 			id: "36513C6E63966357"
 			rewards: [
 				{
@@ -776,7 +737,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "75066CF3F5C36E15"
 					team_reward: false
@@ -809,11 +769,11 @@
 			title: "&8&l[ ✦ 원유 펌프잭 ]"
 			x: 1.75d
 			y: 2.25d
-			icon: "createdieselgenerators:oil_scanner"
 		}
 		{
 			dependencies: ["36513C6E63966357"]
 			description: ["원유를 디젤·가솔린으로 나눈다."]
+			icon: "createdieselgenerators:distillation_controller"
 			id: "76564B84E6905ED3"
 			rewards: [
 				{
@@ -831,7 +791,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "34A64F13D7D70236"
 					team_reward: false
@@ -839,21 +798,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "78407759A9A77C74"
-					item: "createdieselgenerators:distillation_controller"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "78407759A9A77C74"
+				item: "createdieselgenerators:distillation_controller"
+				type: "item"
+			}]
 			title: "&7&l[ ✦ 증류기 ]"
 			x: 3.5d
 			y: 3.0d
-			icon: "createdieselgenerators:distillation_controller"
 		}
 		{
 			dependencies: ["76564B84E6905ED3"]
 			description: ["여러 개를 이어 붙이면 힘이 세진다."]
+			icon: "createdieselgenerators:large_diesel_engine"
 			id: "0A0A5B1C42E7D5BD"
 			rewards: [
 				{
@@ -871,7 +828,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "494D23ACC5C8B236"
 					team_reward: false
@@ -879,20 +835,18 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "79C6C47F9709CB19"
-					item: "createdieselgenerators:large_diesel_engine"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "79C6C47F9709CB19"
+				item: "createdieselgenerators:large_diesel_engine"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 대형 디젤 엔진 ]"
 			x: 5.25d
 			y: 2.25d
-			icon: "createdieselgenerators:large_diesel_engine"
 		}
 		{
 			dependencies: ["0A0A5B1C42E7D5BD"]
+			icon: "createdieselgenerators:huge_diesel_engine"
 			id: "78F6A219F35F7FA6"
 			rewards: [
 				{
@@ -910,7 +864,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 60"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "72142B2405C5195E"
 					team_reward: false
@@ -918,19 +871,16 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "78C935CF05E20EF0"
-					item: "createdieselgenerators:huge_diesel_engine"
-					type: "item"
-				}
-			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "78C935CF05E20EF0"
+				item: "createdieselgenerators:huge_diesel_engine"
+				type: "item"
+			}]
 			title: "&c&l[ ★ 거대 디젤 엔진 ]"
 			x: 7.0d
 			y: 1.5d
-			icon: "createdieselgenerators:huge_diesel_engine"
-			shape: "gear"
-			size: 1.5d
 		}
 	]
 	title: "&b&l✦ 발전소"

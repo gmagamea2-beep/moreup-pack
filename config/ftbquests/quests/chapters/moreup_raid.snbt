@@ -5,7 +5,7 @@
 	group: "7E05AA7C371599AC"
 	icon: "moreup:raid_altar"
 	id: "7D1C6476399800AD"
-	order_index: 24
+	order_index: 25
 	quest_links: [ ]
 	quests: [
 		{
@@ -19,6 +19,7 @@
 				""
 				"&e제작: 깎은 윤나는 흑암 5 + 금 주괴 2 + 하급 보스 정수 + 자석석"
 			]
+			icon: "moreup:raid_altar"
 			id: "41CEE615F4D38A55"
 			rewards: [
 				{
@@ -42,7 +43,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "0E65A3A5E3EBD3A1"
 					team_reward: false
@@ -50,19 +50,16 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "121670E691D2E413"
-					item: "moreup:raid_altar"
-					type: "item"
-				}
-			]
-			title: "&c&l[ ★ 레이드 제단 ]"
-			icon: "moreup:raid_altar"
-			x: 0.0d
-			y: 0.0d
 			shape: "gear"
 			size: 1.5d
+			tasks: [{
+				id: "121670E691D2E413"
+				item: "moreup:raid_altar"
+				type: "item"
+			}]
+			title: "&c&l[ ★ 레이드 제단 ]"
+			x: 0.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["41CEE615F4D38A55"]
@@ -72,6 +69,7 @@
 				"&7상급 = 상급 정수 2 + 네더라이트 주괴 · 전설 = 전설 정수 1 + 성룡의 비늘 4"
 				"&7서버가 레이드 도중 다시 시작되면 시작한 사람이 다음에 접속할 때 인장을 돌려받는다."
 			]
+			icon: "moreup:raid_key_low"
 			id: "20093DB673CE17D2"
 			rewards: [
 				{
@@ -89,7 +87,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 25"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "4626AFA754B88FB9"
 					team_reward: false
@@ -97,21 +94,23 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "1DBC6C9D97B04F80"
-					item: "moreup:raid_key_low"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1DBC6C9D97B04F80"
+				item: "moreup:raid_key_low"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 레이드 인장 ]"
-			icon: "moreup:raid_key_low"
 			x: 1.75d
 			y: 0.0d
 		}
 		{
 			dependencies: ["20093DB673CE17D2"]
-			description: ["&f하급 레이드를 끝까지 버텨 &a하급 토벌 전리품 주머니&f를 받는다.", "&7주머니를 열면 하급 정수 2~3, 토벌 증표 3~5, 아주 낮은 확률로 레이드 장비.", "&7별빛 120도 함께 받는다."]
+			description: [
+				"&f하급 레이드를 끝까지 버텨 &a하급 토벌 전리품 주머니&f를 받는다."
+				"&7주머니를 열면 하급 정수 2~3, 토벌 증표 3~5, 아주 낮은 확률로 레이드 장비."
+				"&7별빛 120도 함께 받는다."
+			]
+			icon: "moreup:raid_pouch_low"
 			id: "177A29A39D16EFAF"
 			rewards: [
 				{
@@ -135,7 +134,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7C2FD76949655F56"
 					team_reward: false
@@ -143,21 +141,22 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "4CADCB5EF61AB613"
-					item: "moreup:raid_pouch_low"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "4CADCB5EF61AB613"
+				item: "moreup:raid_pouch_low"
+				type: "item"
+			}]
 			title: "&a&l[ ✦ 하급 레이드 성공 ]"
-			icon: "moreup:raid_pouch_low"
 			x: 3.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["177A29A39D16EFAF"]
-			description: ["&f네더·황혼의 숲 몹과 6~7티어 보스. 레이드 보스에 정예 특성 1개.", "&7주머니: 중급 정수 2~3, 증표 6~9, 토벌 결정 10%, 레이드 장비 6%. 별빛 300."]
+			description: [
+				"&f네더·황혼의 숲 몹과 6~7티어 보스. 레이드 보스에 정예 특성 1개."
+				"&7주머니: 중급 정수 2~3, 증표 6~9, 토벌 결정 10%, 레이드 장비 6%. 별빛 300."
+			]
+			icon: "moreup:raid_pouch_mid"
 			id: "725CD5B54AF39482"
 			rewards: [
 				{
@@ -180,7 +179,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 75"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "54BEDE0A38479648"
 					team_reward: false
@@ -188,21 +186,22 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "3C9AF2635ABE6F37"
-					item: "moreup:raid_pouch_mid"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "3C9AF2635ABE6F37"
+				item: "moreup:raid_pouch_mid"
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 중급 레이드 성공 ]"
-			icon: "moreup:raid_pouch_mid"
 			x: 5.25d
 			y: 0.0d
 		}
 		{
 			dependencies: ["725CD5B54AF39482"]
-			description: ["&f정예 특성 2개짜리 몹 무리와 4~5티어 보스 (체력 x1.75).", "&7주머니: 상급 정수 1~2, 증표 10~14, 토벌 결정 35%, 레이드 장비 12%. 별빛 700."]
+			description: [
+				"&f정예 특성 2개짜리 몹 무리와 4~5티어 보스 (체력 x1.75)."
+				"&7주머니: 상급 정수 1~2, 증표 10~14, 토벌 결정 35%, 레이드 장비 12%. 별빛 700."
+			]
+			icon: "moreup:raid_pouch_high"
 			id: "73D09406553C7783"
 			rewards: [
 				{
@@ -225,7 +224,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 125"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "73796A60BF23D184"
 					team_reward: false
@@ -233,21 +231,22 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "40B9F3335DAC436B"
-					item: "moreup:raid_pouch_high"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "40B9F3335DAC436B"
+				item: "moreup:raid_pouch_high"
+				type: "item"
+			}]
 			title: "&e&l[ ✦ 상급 레이드 성공 ]"
-			icon: "moreup:raid_pouch_high"
 			x: 7.0d
 			y: -0.75d
 		}
 		{
 			dependencies: ["73D09406553C7783"]
-			description: ["&f3티어 보스 (체력 x2, 특성 2). 혼자서는 거의 불가능하다.", "&7주머니: 전설 정수 1, 증표 18~24, 토벌 결정 1~2, 레이드 장비 25%. 별빛 1500."]
+			description: [
+				"&f3티어 보스 (체력 x2, 특성 2). 혼자서는 거의 불가능하다."
+				"&7주머니: 전설 정수 1, 증표 18~24, 토벌 결정 1~2, 레이드 장비 25%. 별빛 1500."
+			]
+			icon: "moreup:raid_pouch_legendary"
 			id: "16FAA9533DCB6C04"
 			rewards: [
 				{
@@ -265,7 +264,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 200"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7315F8E4289C8C80"
 					team_reward: false
@@ -273,23 +271,21 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "3AF06D57702E996A"
-					item: "moreup:raid_pouch_legendary"
-					type: "item"
-				}
-			]
-			title: "&d&l[ ★ 전설 레이드 성공 ]"
-			icon: "moreup:raid_pouch_legendary"
-			x: 8.75d
-			y: -3.0d
 			shape: "gear"
 			size: 1.5d
+			tasks: [{
+				id: "3AF06D57702E996A"
+				item: "moreup:raid_pouch_legendary"
+				type: "item"
+			}]
+			title: "&d&l[ ★ 전설 레이드 성공 ]"
+			x: 8.75d
+			y: -3.0d
 		}
 		{
 			dependencies: ["725CD5B54AF39482"]
 			description: ["&f중급 이상 레이드 주머니에서 나오는 붉은 결정. 레이드 장비의 핵심 재료다."]
+			icon: "moreup:raid_crystal"
 			id: "7FD567B3C265C58D"
 			rewards: [
 				{
@@ -307,7 +303,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "1172CE1F83DF8244"
 					team_reward: false
@@ -315,15 +310,12 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7062B2EDF36FED34"
-					item: "moreup:raid_crystal"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7062B2EDF36FED34"
+				item: "moreup:raid_crystal"
+				type: "item"
+			}]
 			title: "&c&l[ ✦ 토벌 결정 ]"
-			icon: "moreup:raid_crystal"
 			x: 7.0d
 			y: 0.75d
 		}
@@ -335,6 +327,7 @@
 				"&f4부위: 16칸 안 팀원이 받는 피해의 10%를 대신 받는다 (최대 50%)."
 				"&7팀 = FTB 팀. 팀이 없으면 효과가 없다."
 			]
+			icon: "moreup:engraving_bond"
 			id: "7124A47BFC951C8D"
 			rewards: [
 				{
@@ -352,7 +345,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 100"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "710D65F6738BA4E4"
 					team_reward: false
@@ -360,19 +352,17 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "72B87F5052ECE9EC"
-					item: "moreup:engraving_bond"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "72B87F5052ECE9EC"
+				item: "moreup:engraving_bond"
+				type: "item"
+			}]
 			title: "&3&l[ ✦ 결속 각인석 ]"
-			icon: "moreup:engraving_bond"
 			x: 8.75d
 			y: -1.5d
 		}
 		{
+			can_repeat: true
 			dependencies: ["7FD567B3C265C58D"]
 			description: [
 				"&f토벌 증표 24 + 토벌 결정 2 → &3결속의 반지"
@@ -381,22 +371,26 @@
 				"&7반복 교환입니다. 보상을 받으면 바로 다시 할 수 있습니다."
 				"&c제출한 아이템은 사라집니다."
 			]
+			icon: "moreup:raid_ring_bond"
 			id: "715C28BB57DD4D8A"
 			rewards: [
 				{
 					id: "788C1A5F151F98A8"
+					team_reward: true
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
 					id: "3A10A6EEFA2761B5"
 					item: "moreup:raid_ring_bond"
+					team_reward: true
 					type: "item"
 				}
 				{
 					count: 8
 					id: "2FA2E04B29503542"
 					item: "minecraft:lapis_lazuli"
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -416,13 +410,12 @@
 					type: "item"
 				}
 			]
-			can_repeat: true
 			title: "&3&l[ ✦ 결속의 반지 교환 ]"
-			icon: "moreup:raid_ring_bond"
 			x: 8.75d
 			y: 0.0d
 		}
 		{
+			can_repeat: true
 			dependencies: ["7FD567B3C265C58D"]
 			description: [
 				"&f토벌 증표 24 + 토벌 결정 2 → &9수호의 반지"
@@ -431,22 +424,26 @@
 				"&7반복 교환입니다. 보상을 받으면 바로 다시 할 수 있습니다."
 				"&c제출한 아이템은 사라집니다."
 			]
+			icon: "moreup:raid_ring_guard"
 			id: "7B355EEE67FE8CDA"
 			rewards: [
 				{
 					id: "7AD11664C9432662"
+					team_reward: true
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
 					id: "05107A90A3B9015F"
 					item: "moreup:raid_ring_guard"
+					team_reward: true
 					type: "item"
 				}
 				{
 					count: 16
 					id: "18D7D389A8A3CD7F"
 					item: "minecraft:redstone"
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -466,13 +463,12 @@
 					type: "item"
 				}
 			]
-			can_repeat: true
 			title: "&9&l[ ✦ 수호의 반지 교환 ]"
-			icon: "moreup:raid_ring_guard"
 			x: 8.75d
 			y: 1.5d
 		}
 		{
+			can_repeat: true
 			dependencies: ["7FD567B3C265C58D"]
 			description: [
 				"&f토벌 증표 40 + 토벌 결정 4 → &c토벌대 깃발"
@@ -481,22 +477,26 @@
 				"&7반복 교환입니다. 보상을 받으면 바로 다시 할 수 있습니다."
 				"&c제출한 아이템은 사라집니다."
 			]
+			icon: "moreup:raid_banner"
 			id: "700BE2BC7BBFFF57"
 			rewards: [
 				{
 					id: "729DFBEE53FFD93A"
+					team_reward: true
 					type: "xp_levels"
 					xp_levels: 5
 				}
 				{
 					id: "3F00C219A8F3A13C"
 					item: "moreup:raid_banner"
+					team_reward: true
 					type: "item"
 				}
 				{
 					count: 8
 					id: "05DD6735C2A0FA26"
 					item: "minecraft:iron_ingot"
+					team_reward: true
 					type: "item"
 				}
 			]
@@ -516,9 +516,7 @@
 					type: "item"
 				}
 			]
-			can_repeat: true
 			title: "&c&l[ ✦ 토벌대 깃발 교환 ]"
-			icon: "moreup:raid_banner"
 			x: 8.75d
 			y: 3.0d
 		}

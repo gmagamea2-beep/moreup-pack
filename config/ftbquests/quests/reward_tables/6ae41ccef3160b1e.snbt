@@ -1,0 +1,21 @@
+{
+	icon: "minecraft:dragon_egg"
+	id: "6AE41CCEF3160B1E"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ item: "iceandfire:dragonegg_red", title: "&c빨간색 드래곤 알 &7(불)" }
+		{ item: "iceandfire:dragonegg_green", title: "&a초록색 드래곤 알 &7(불)" }
+		{ item: "iceandfire:dragonegg_bronze", title: "&6청동색 드래곤 알 &7(불)" }
+		{ item: "iceandfire:dragonegg_gray", title: "&7회색 드래곤 알 &7(불)" }
+		{ item: "iceandfire:dragonegg_blue", title: "&b파란색 드래곤 알 &7(얼음)" }
+		{ item: "iceandfire:dragonegg_white", title: "&f하얀색 드래곤 알 &7(얼음)" }
+		{ item: "iceandfire:dragonegg_sapphire", title: "&9사파이어색 드래곤 알 &7(얼음)" }
+		{ item: "iceandfire:dragonegg_silver", title: "&7은색 드래곤 알 &7(얼음)" }
+		{ item: "iceandfire:dragonegg_electric", title: "&3강청색 드래곤 알 &7(번개)" }
+		{ item: "iceandfire:dragonegg_amythest", title: "&d자주색 드래곤 알 &7(번개)" }
+		{ item: "iceandfire:dragonegg_copper", title: "&6구리색 드래곤 알 &7(번개)" }
+		{ item: "iceandfire:dragonegg_black", title: "&8검은색 드래곤 알 &7(번개)" }
+	]
+	title: "드래곤알"
+}

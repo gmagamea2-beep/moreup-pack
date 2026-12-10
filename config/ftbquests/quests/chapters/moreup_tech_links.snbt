@@ -5,11 +5,12 @@
 	group: "7E05AA7C371599AC"
 	icon: "fluxnetworks:flux_controller"
 	id: "7DE757BAC7C6FCF3"
-	order_index: 28
+	order_index: 29
 	quest_links: [ ]
 	quests: [
 		{
 			description: ["Flux Networks 의 시작이다. 만드는 법은 JEI 에서 확인한다."]
+			icon: "fluxnetworks:flux_dust"
 			id: "7C2F5A7D52DE9318"
 			rewards: [
 				{
@@ -27,7 +28,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 20"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "1655291564300967"
 					team_reward: false
@@ -35,22 +35,20 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 8L
-					id: "78E4DDFDBCC9A486"
-					item: "fluxnetworks:flux_dust"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 8L
+				id: "78E4DDFDBCC9A486"
+				item: "fluxnetworks:flux_dust"
+				type: "item"
+			}]
 			title: "&c&l[ ✦ 플럭스 가루 ]"
 			x: 0.0d
 			y: -2.25d
-			icon: "fluxnetworks:flux_dust"
 		}
 		{
 			dependencies: ["7C2F5A7D52DE9318"]
 			description: ["이 팩에서는 AE2 플루익스 수정이 들어간다."]
+			icon: "fluxnetworks:flux_core"
 			id: "75E0536A4A696A1F"
 			rewards: [
 				{
@@ -68,7 +66,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 25"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "78EA72DA9AE8CD31"
 					team_reward: false
@@ -76,22 +73,20 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 4L
-					id: "7105311DA91DC39D"
-					item: "fluxnetworks:flux_core"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "7105311DA91DC39D"
+				item: "fluxnetworks:flux_core"
+				type: "item"
+			}]
 			title: "&c&l[ ✦ 플럭스 코어 ]"
 			x: 1.75d
 			y: -2.25d
-			icon: "fluxnetworks:flux_core"
 		}
 		{
 			dependencies: ["75E0536A4A696A1F"]
 			description: ["플러그로 전기를 넣고 포인트로 뺀다. 떨어진 곳끼리 선 없이 전기를 보낸다."]
+			icon: "fluxnetworks:flux_plug"
 			id: "72645C9362D93FA2"
 			rewards: [
 				{
@@ -109,7 +104,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7D1675E857B92B33"
 					team_reward: false
@@ -132,11 +126,11 @@
 			title: "&b&l[ ✦ 플럭스 플러그와 포인트 ]"
 			x: 3.5d
 			y: -1.5d
-			icon: "fluxnetworks:flux_plug"
 		}
 		{
 			dependencies: ["72645C9362D93FA2"]
 			description: ["네트워크에 전기를 저장한다."]
+			icon: "fluxnetworks:basic_flux_storage"
 			id: "748F69A7C183BC22"
 			rewards: [
 				{
@@ -154,7 +148,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "0BC1403DB515633C"
 					team_reward: false
@@ -162,21 +155,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "1789C830C534F8ED"
-					item: "fluxnetworks:basic_flux_storage"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "1789C830C534F8ED"
+				item: "fluxnetworks:basic_flux_storage"
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 플럭스 저장소 ]"
 			x: 5.25d
 			y: -2.25d
-			icon: "fluxnetworks:basic_flux_storage"
 		}
 		{
 			dependencies: ["72645C9362D93FA2"]
 			description: ["관문: 중급 보스 정수가 필요하다. 근처 플레이어의 물건을 무선으로 충전한다."]
+			icon: "fluxnetworks:flux_controller"
 			id: "7F7BFF1FC7C81CF1"
 			rewards: [
 				{
@@ -194,7 +185,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "0DEB9D48CD64C956"
 					team_reward: false
@@ -202,20 +192,18 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7B44F67EF854F2E5"
-					item: "fluxnetworks:flux_controller"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7B44F67EF854F2E5"
+				item: "fluxnetworks:flux_controller"
+				type: "item"
+			}]
 			title: "&5&l[ ✦ 플럭스 컨트롤러 ]"
 			x: 5.25d
 			y: -0.75d
-			icon: "fluxnetworks:flux_controller"
 		}
 		{
 			description: ["LaserIO 의 시작이다. 규석 수정이 들어간 원판을 화로에 굽는다."]
+			icon: "laserio:logic_chip"
 			id: "7C89CBB5BEA33C8B"
 			rewards: [
 				{
@@ -233,7 +221,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 20"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7C4953FB9748F00D"
 					team_reward: false
@@ -241,22 +228,20 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 4L
-					id: "6B8215012B38DFFE"
-					item: "laserio:logic_chip"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 4L
+				id: "6B8215012B38DFFE"
+				item: "laserio:logic_chip"
+				type: "item"
+			}]
 			title: "&a&l[ ✦ 논리 칩 ]"
 			x: 0.0d
 			y: -0.75d
-			icon: "laserio:logic_chip"
 		}
 		{
 			dependencies: ["7C89CBB5BEA33C8B"]
 			description: ["레이저로 이어지는 노드의 재료다."]
+			icon: "laserio:laser_connector"
 			id: "79E171B4FF3DC80E"
 			rewards: [
 				{
@@ -274,7 +259,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 25"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "26FE56AD71ADAAF3"
 					team_reward: false
@@ -282,22 +266,20 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 2L
-					id: "7A5DE78CA8A6DE96"
-					item: "laserio:laser_connector"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "7A5DE78CA8A6DE96"
+				item: "laserio:laser_connector"
+				type: "item"
+			}]
 			title: "&e&l[ ✦ 레이저 커넥터 ]"
 			x: 1.75d
 			y: -0.75d
-			icon: "laserio:laser_connector"
 		}
 		{
 			dependencies: ["79E171B4FF3DC80E"]
 			description: ["노드끼리 레이저로 연결된다. 블록 여섯 면 모두에 카드를 꽂을 수 있다."]
+			icon: "laserio:laser_node"
 			id: "72586BEE42D47C43"
 			rewards: [
 				{
@@ -315,7 +297,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "70E921D490DEF22B"
 					team_reward: false
@@ -323,22 +304,20 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					count: 2L
-					id: "4440DFE4961191EA"
-					item: "laserio:laser_node"
-					type: "item"
-				}
-			]
+			tasks: [{
+				count: 2L
+				id: "4440DFE4961191EA"
+				item: "laserio:laser_node"
+				type: "item"
+			}]
 			title: "&b&l[ ✦ 레이저 노드 ]"
 			x: 3.5d
 			y: 0.0d
-			icon: "laserio:laser_node"
 		}
 		{
 			dependencies: ["72586BEE42D47C43"]
 			description: ["아이템·액체·전기를 나눠서 옮긴다."]
+			icon: "laserio:card_item"
 			id: "401F44FC9B8152D5"
 			rewards: [
 				{
@@ -356,7 +335,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "78BD81E444DA255B"
 					team_reward: false
@@ -384,11 +362,11 @@
 			title: "&b&l[ ✦ 전송 카드 ]"
 			x: 5.25d
 			y: 0.75d
-			icon: "laserio:card_item"
 		}
 		{
 			dependencies: ["72586BEE42D47C43"]
 			description: ["이 팩에서는 Mekanism 고급 회로가 들어간다. 먼 거리까지 닿는다."]
+			icon: "laserio:laser_connector_advanced"
 			id: "7DCEBC779AA8F40D"
 			rewards: [
 				{
@@ -406,7 +384,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7C0714F88D2E8C27"
 					team_reward: false
@@ -414,20 +391,18 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7FBB93A6813E9522"
-					item: "laserio:laser_connector_advanced"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7FBB93A6813E9522"
+				item: "laserio:laser_connector_advanced"
+				type: "item"
+			}]
 			title: "&d&l[ ✦ 고급 커넥터 ]"
 			x: 5.25d
 			y: 2.25d
-			icon: "laserio:laser_connector_advanced"
 		}
 		{
 			description: ["Applied Mekanistics: AE2 에 Mekanism 기체를 저장한다."]
+			icon: "appmek:chemical_cell_housing"
 			id: "25F3E02D5CDA0442"
 			rewards: [
 				{
@@ -445,7 +420,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "01A94AF2821B1048"
 					team_reward: false
@@ -453,21 +427,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "5045A7C54C15FC2A"
-					item: "appmek:chemical_cell_housing"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "5045A7C54C15FC2A"
+				item: "appmek:chemical_cell_housing"
+				type: "item"
+			}]
 			title: "&d&l[ ✦ 화학 셀 외장 ]"
 			x: 0.0d
 			y: 0.75d
-			icon: "appmek:chemical_cell_housing"
 		}
 		{
 			dependencies: ["25F3E02D5CDA0442"]
 			description: ["ME 네트워크가 Mekanism 기체를 다룰 수 있게 된다."]
+			icon: "appmek:chemical_storage_cell_1k"
 			id: "7509426C8CF7645F"
 			rewards: [
 				{
@@ -485,7 +457,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "76EC817AC6434C81"
 					team_reward: false
@@ -493,20 +464,18 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7C755710553B24CD"
-					item: "appmek:chemical_storage_cell_1k"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7C755710553B24CD"
+				item: "appmek:chemical_storage_cell_1k"
+				type: "item"
+			}]
 			title: "&d&l[ ✦ 화학 저장 셀 ]"
 			x: 1.75d
 			y: 0.75d
-			icon: "appmek:chemical_storage_cell_1k"
 		}
 		{
 			description: ["Applied Flux 의 핵심 부품이다."]
+			icon: "appflux:energy_processor"
 			id: "6D1AF127E9C5554F"
 			rewards: [
 				{
@@ -524,7 +493,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 30"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7717517589CCFCD9"
 					team_reward: false
@@ -532,21 +500,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "511D718EF62E6B37"
-					item: "appflux:energy_processor"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "511D718EF62E6B37"
+				item: "appflux:energy_processor"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 에너지 처리기 ]"
 			x: 0.0d
 			y: 2.25d
-			icon: "appflux:energy_processor"
 		}
 		{
 			dependencies: ["6D1AF127E9C5554F"]
 			description: ["ME 네트워크로 전기를 주고받는다. Thermal RF 코일이 들어간다."]
+			icon: "appflux:flux_accessor"
 			id: "0F751CE9838AEF54"
 			rewards: [
 				{
@@ -564,7 +530,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7F71A5829751E220"
 					team_reward: false
@@ -572,21 +537,19 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "033FCCD73439FED9"
-					item: "appflux:flux_accessor"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "033FCCD73439FED9"
+				item: "appflux:flux_accessor"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ 플럭스 접속기 ]"
 			x: 1.75d
 			y: 2.25d
-			icon: "appflux:flux_accessor"
 		}
 		{
 			dependencies: ["0F751CE9838AEF54"]
 			description: ["ME 드라이브에 전기를 저장한다."]
+			icon: "appflux:fe_1k_cell"
 			id: "1760395D1447E904"
 			rewards: [
 				{
@@ -604,7 +567,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 40"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "3A2C4D1EB7294F51"
 					team_reward: false
@@ -612,17 +574,14 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "7D3CB2CDD285F258"
-					item: "appflux:fe_1k_cell"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "7D3CB2CDD285F258"
+				item: "appflux:fe_1k_cell"
+				type: "item"
+			}]
 			title: "&6&l[ ✦ FE 저장 셀 ]"
 			x: 3.5d
 			y: 1.5d
-			icon: "appflux:fe_1k_cell"
 		}
 	]
 	title: "&b&l✦ 기계 연결"

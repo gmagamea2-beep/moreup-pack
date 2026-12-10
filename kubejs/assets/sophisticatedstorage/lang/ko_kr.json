@@ -75,5 +75,19 @@
   "gui.sophisticatedstorage.status.tier_upgrade_main_linked_storage_only": "주 연결 저장소만 등급을 올릴 수 있습니다",
   "gui.sophisticatedstorage.status.ender_linker.packed_storage": "포장된 저장소는 연결할 수 없습니다",
   "gui.sophisticatedstorage.status.packing_tape_linked_storage": "연결된 저장소는 포장할 수 없습니다",
-  "gui.sophisticatedstorage.tooltip.parts_stored": "저장된 부분"
+  "gui.sophisticatedstorage.tooltip.parts_stored": "저장된 부분",
+  "item.sophisticatedstorage.chipped.botanist_workbench_upgrade": "Chipped: 식물학자 작업대 강화",
+  "item.sophisticatedstorage.chipped.botanist_workbench_upgrade.tooltip": "강화 탭에서 쓰는 Chipped 식물학자 작업대",
+  "item.sophisticatedstorage.chipped.glassblower_upgrade": "Chipped: 유리공 작업대 강화",
+  "item.sophisticatedstorage.chipped.glassblower_upgrade.tooltip": "강화 탭에서 쓰는 Chipped 유리공 작업대",
+  "item.sophisticatedstorage.chipped.carpenters_table_upgrade": "Chipped: 목수 작업대 강화",
+  "item.sophisticatedstorage.chipped.carpenters_table_upgrade.tooltip": "강화 탭에서 쓰는 Chipped 목수 작업대",
+  "item.sophisticatedstorage.chipped.mason_table_upgrade": "Chipped: 석공 작업대 강화",
+  "item.sophisticatedstorage.chipped.mason_table_upgrade.tooltip": "강화 탭에서 쓰는 Chipped 석공 작업대",
+  "item.sophisticatedstorage.chipped.loom_table_upgrade": "Chipped: 베틀 작업대 강화",
+  "item.sophisticatedstorage.chipped.loom_table_upgrade.tooltip": "강화 탭에서 쓰는 Chipped 베틀 작업대",
+  "item.sophisticatedstorage.chipped.alchemy_bench_upgrade": "Chipped: 연금술 작업대 강화",
+  "item.sophisticatedstorage.chipped.alchemy_bench_upgrade.tooltip": "강화 탭에서 쓰는 Chipped 연금술 작업대",
+  "item.sophisticatedstorage.chipped.tinkering_table_upgrade": "Chipped: 땜장이 작업대 강화",
+  "item.sophisticatedstorage.chipped.tinkering_table_upgrade.tooltip": "강화 탭에서 쓰는 Chipped 땜장이 작업대"
 }

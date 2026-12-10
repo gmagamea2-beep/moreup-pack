@@ -52,13 +52,11 @@
 			]
 			shape: "gear"
 			size: 1.5d
-			tasks: [
-				{
-					id: "6531B1BD43C2BA28"
-					title: "[Chapter 3: 다차원 성전(聖殿)]"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "6531B1BD43C2BA28"
+				title: "[Chapter 3: 다차원 성전(聖殿)]"
+				type: "checkmark"
+			}]
 			title: "[Chapter 3: 다차원 성전(聖殿)]"
 			x: 0.0d
 			y: 0.0d
@@ -133,7 +131,12 @@
 									Name: "dmg"
 									Operation: 0
 									Slot: "mainhand"
-									UUID: [I; 2, 2, 2, 1]
+									UUID: [I;
+										2
+										2
+										2
+										1
+									]
 								}
 								{
 									Amount: 10
@@ -141,7 +144,12 @@
 									Name: "spd"
 									Operation: 0
 									Slot: "mainhand"
-									UUID: [I; 2, 2, 2, 2]
+									UUID: [I;
+										2
+										2
+										2
+										2
+									]
 								}
 							]
 							Damage: 0
@@ -156,15 +164,13 @@
 				}
 			]
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "minecraft:the_end"
-					icon: "minecraft:dragon_head"
-					id: "1CBFB9E8029E2F5F"
-					title: "&l \"최후 종말 의 땅\""
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: "minecraft:dragon_head"
+				id: "1CBFB9E8029E2F5F"
+				title: "&l \"최후 종말 의 땅\""
+				type: "dimension"
+			}]
 			title: "&f&l[ ✧ \"최후의 세계 종말의 땅 The End\" ]"
 			x: 10.5d
 			y: -1.5d
@@ -179,23 +185,20 @@
 				}
 			}
 			id: "14A1AE1B02423CA9"
-			tasks: [
-				{
-					id: "2D5770EE224611D9"
-					item: {
-						Count: 1
-						id: "endrem:old_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "2D5770EE224611D9"
+				item: {
+					Count: 1
+					id: "endrem:old_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&f&l[ 👁 1. 고대의 눈 (Old Eye) ]"
 			x: 10.5d
 			y: -7.0d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"지옥의 타오르는 불길 속에서 응집된, 분노로 가득 찬 시선입니다.\""]
@@ -207,23 +210,20 @@
 				}
 			}
 			id: "3C326EB4DD644902"
-			tasks: [
-				{
-					id: "22654128EEBF743D"
-					item: {
-						Count: 1
-						id: "endrem:nether_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "22654128EEBF743D"
+				item: {
+					Count: 1
+					id: "endrem:nether_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&c&l[ 👁 2. 네더의 눈 (Nether Eye) ]"
 			x: 8.5d
 			y: -6.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"영원한 빙하 속, 차가운 침묵을 지키던 얼어붙은 시선을 되찾으십시오.\""]
@@ -235,23 +235,20 @@
 				}
 			}
 			id: "0E8DE84BBD4F4033"
-			tasks: [
-				{
-					id: "7725CB90C4E3FD24"
-					item: {
-						Count: 1
-						id: "endrem:cold_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "7725CB90C4E3FD24"
+				item: {
+					Count: 1
+					id: "endrem:cold_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&b&l[ 👁 3. 차가운 눈 (Cold Eye) ]"
 			x: 6.5d
 			y: -5.5d
-			rewards: [ ]
 		}
 		{
 			icon: {
@@ -262,23 +259,20 @@
 				}
 			}
 			id: "094452B2CF3695D4"
-			tasks: [
-				{
-					id: "51298C20DBAF9228"
-					item: {
-						Count: 1
-						id: "endrem:rogue_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "51298C20DBAF9228"
+				item: {
+					Count: 1
+					id: "endrem:rogue_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&8&l[ 👁 4. 방랑자의 눈 (Rogue Eye) ]"
 			x: 5.5d
 			y: -3.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"빛조차 굴복시킨 어둠의 응집체, 심연의 본질이 담긴 눈입니다.\""]
@@ -290,23 +284,20 @@
 				}
 			}
 			id: "6A1A5A93369C6EBA"
-			tasks: [
-				{
-					id: "006180461A15EC63"
-					item: {
-						Count: 1
-						id: "endrem:black_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "006180461A15EC63"
+				item: {
+					Count: 1
+					id: "endrem:black_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&0&l[ 👁 5. 검은 눈 (Black Eye) ]"
 			x: 4.5d
 			y: -1.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"차원의 마력이 휘몰아치는 곳에서 발견된, 비전의 에너지가 넘치는 눈입니다.\""]
@@ -318,23 +309,20 @@
 				}
 			}
 			id: "253A96E5968241CF"
-			tasks: [
-				{
-					id: "0776BD03D0756147"
-					item: {
-						Count: 1
-						id: "endrem:magical_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "0776BD03D0756147"
+				item: {
+					Count: 1
+					id: "endrem:magical_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&d&l[ 👁 6. 마법의 눈 (Magical Eye) ]"
 			x: 5.0d
 			y: 0.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"역사의 저편으로 사라져 그 누구도 기억하지 못하는 고고학의 파편입니다.\""]
@@ -346,23 +334,20 @@
 				}
 			}
 			id: "39D49345BB32DA54"
-			tasks: [
-				{
-					id: "4AD7BD52B77D3E67"
-					item: {
-						Count: 1
-						id: "endrem:lost_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "4AD7BD52B77D3E67"
+				item: {
+					Count: 1
+					id: "endrem:lost_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&f&l[ 👁 7. 잃어버린 눈 (Lost Eye) ]"
 			x: 6.0d
 			y: 2.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"거짓된 왕의 지배 아래 오염되어 버린, 비극의 기록이 담긴 눈입니다.\""]
@@ -374,23 +359,20 @@
 				}
 			}
 			id: "77E41357C383861D"
-			tasks: [
-				{
-					id: "6A7365C92A64B31D"
-					item: {
-						Count: 1
-						id: "endrem:corrupted_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "6A7365C92A64B31D"
+				item: {
+					Count: 1
+					id: "endrem:corrupted_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&5&l[ 👁 8. 타락한 눈 (Corrupted Eye) ]"
 			x: 8.0d
 			y: 3.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"파괴의 화신, 위더의 저주가 응집된 죽음의 시선입니다.\""]
@@ -402,23 +384,20 @@
 				}
 			}
 			id: "5ECFE322E7EAD647"
-			tasks: [
-				{
-					id: "74DAADCEF9C802D3"
-					item: {
-						Count: 1
-						id: "endrem:wither_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "74DAADCEF9C802D3"
+				item: {
+					Count: 1
+					id: "endrem:wither_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&4&l[ 👁 9. 위더의 눈 (Wither Eye) ]"
 			x: 10.5d
 			y: 4.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"심해의 깊은 곳, 신성한 성역을 지키던 파수꾼의 눈을 취하십시오.\""]
@@ -430,23 +409,20 @@
 				}
 			}
 			id: "5751016A6CD09CCA"
-			tasks: [
-				{
-					id: "5D63279D4C6F2645"
-					item: {
-						Count: 1
-						id: "endrem:guardian_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "5D63279D4C6F2645"
+				item: {
+					Count: 1
+					id: "endrem:guardian_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&3&l[ 👁 10. 수호자의 눈 (Guardian Eye) ]"
 			x: 13.0d
 			y: 3.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"금지된 비약을 끓이던 마녀의 가마솥에서 나온, 저주받은 통찰의 눈입니다.\""]
@@ -458,23 +434,20 @@
 				}
 			}
 			id: "4C8BD408C441AD36"
-			tasks: [
-				{
-					id: "5FD34E8641324540"
-					item: {
-						Count: 1
-						id: "endrem:witch_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "5FD34E8641324540"
+				item: {
+					Count: 1
+					id: "endrem:witch_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&2&l[ 👁 11. 마녀의 눈 (Witch Eye) ]"
 			x: 15.0d
 			y: 2.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"누군가의 한 맺힌 기억이 깃들어 있는, 저주받은 권능의 조각입니다.\""]
@@ -486,23 +459,20 @@
 				}
 			}
 			id: "7EDB4487C38F7076"
-			tasks: [
-				{
-					id: "5A2C4DCB69EEC248"
-					item: {
-						Count: 1
-						id: "endrem:cursed_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "5A2C4DCB69EEC248"
+				item: {
+					Count: 1
+					id: "endrem:cursed_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&5&l[ 👁 12. 저주받은 눈 (Cursed Eye) ]"
 			x: 16.0d
 			y: 0.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"당신의 차원이 아닌, 미지의 먼 곳에서 날아온 낯설고 신비로운 힘의 눈입니다.\""]
@@ -514,23 +484,20 @@
 				}
 			}
 			id: "1E86712085CD9B2B"
-			tasks: [
-				{
-					id: "5F0A78FCC0CA498D"
-					item: {
-						Count: 1
-						id: "endrem:exotic_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "5F0A78FCC0CA498D"
+				item: {
+					Count: 1
+					id: "endrem:exotic_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&e&l[ 👁 13. 이국적인 눈 (Exotic Eye) ]"
 			x: 16.5d
 			y: -1.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"질투와 악의로 물든 시선, 모든 선한 것을 부정하는 사악한 힘의 눈입니다.\""]
@@ -542,23 +509,20 @@
 				}
 			}
 			id: "0EC5631FCE0C2FFA"
-			tasks: [
-				{
-					id: "2FF81C8AB4EE105F"
-					item: {
-						Count: 1
-						id: "endrem:evil_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "2FF81C8AB4EE105F"
+				item: {
+					Count: 1
+					id: "endrem:evil_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&c&l[ 👁 14. 사악한 눈 (Evil Eye) ]"
 			x: 15.5d
 			y: -3.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"죽음을 넘어선 뒤에도 눈을 뜨고 있는, 부패한 시체들의 시선입니다.\""]
@@ -570,23 +534,20 @@
 				}
 			}
 			id: "1364795938D1CB40"
-			tasks: [
-				{
-					id: "021F12DC2B73663C"
-					item: {
-						Count: 1
-						id: "endrem:undead_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "021F12DC2B73663C"
+				item: {
+					Count: 1
+					id: "endrem:undead_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&7&l[ 👁 15. 언데드의 눈 (Undead Eye) ]"
 			x: 14.5d
 			y: -5.5d
-			rewards: [ ]
 		}
 		{
 			description: ["&7\"마침내 모든 눈이 모였습니다. 이제 거짓된 세계의 진실을 꿰뚫어 볼 마지막 눈입니다.\""]
@@ -598,44 +559,37 @@
 				}
 			}
 			id: "325B905528A9FF58"
-			tasks: [
-				{
-					id: "38F95E5563D5BF48"
-					item: {
-						Count: 1
-						id: "endrem:cryptic_eye"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				id: "38F95E5563D5BF48"
+				item: {
+					Count: 1
+					id: "endrem:cryptic_eye"
+					tag: {
+						Damage: 0
 					}
-					type: "item"
 				}
-			]
+				type: "item"
+			}]
 			title: "&b&l[ 👁 16. 신비한 눈 (Cryptic Eye) ]"
 			x: 12.5d
 			y: -6.5d
-			rewards: [ ]
 		}
 		{
 			icon: "edenring:guide_book"
 			id: "46998F59D2B4B92E"
-			rewards: [
-				{
-					id: "7F8E7B519320642C"
-					item: "edenring:guide_book"
-					type: "item"
-				}
-			]
+			rewards: [{
+				id: "7F8E7B519320642C"
+				item: "edenring:guide_book"
+				type: "item"
+			}]
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "edenring:edenring"
-					icon: "edenring:guide_book"
-					id: "611D4C34B7527DBF"
-					title: "&l우주에 가까운 세계"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "edenring:edenring"
+				icon: "edenring:guide_book"
+				id: "611D4C34B7527DBF"
+				title: "&l우주에 가까운 세계"
+				type: "dimension"
+			}]
 			title: "&f&l[ ✧ 우주에 가까운 세계 ]"
 			x: 0.0d
 			y: -2.5d
@@ -649,30 +603,26 @@
 				}
 			}
 			id: "51332876DCCA804B"
-			rewards: [
-				{
-					count: 2
-					id: "7811B1F11D2B6EE1"
-					item: "ice_and_fire_delight:frost_cocktail"
-					type: "item"
-				}
-			]
+			rewards: [{
+				count: 2
+				id: "7811B1F11D2B6EE1"
+				item: "ice_and_fire_delight:frost_cocktail"
+				type: "item"
+			}]
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "theabyss:frost_world"
-					icon: {
-						Count: 1
-						id: "mowziesmobs:ice_crystal"
-						tag: {
-							Damage: 0
-						}
+			tasks: [{
+				dimension: "theabyss:frost_world"
+				icon: {
+					Count: 1
+					id: "mowziesmobs:ice_crystal"
+					tag: {
+						Damage: 0
 					}
-					id: "01F8918A362680C6"
-					title: "&l 냉정한 세계"
-					type: "dimension"
 				}
-			]
+				id: "01F8918A362680C6"
+				title: "&l 냉정한 세계"
+				type: "dimension"
+			}]
 			title: "&f&l[ ✧ 냉정한 세계 ]"
 			x: 0.0d
 			y: 3.0d
@@ -681,35 +631,29 @@
 			icon: "deeperdarker:heart_of_the_deep"
 			id: "77D016018B146B0B"
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "deeperdarker:otherside"
-					id: "1BC86F93C4B64032"
-					title: "&l 깨어진 세계"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "deeperdarker:otherside"
+				id: "1BC86F93C4B64032"
+				title: "&l 깨어진 세계"
+				type: "dimension"
+			}]
 			title: "&f&l[ ✧ 깨어진 세계 ]"
 			x: 0.0d
 			y: -5.0d
-			rewards: [ ]
 		}
 		{
 			icon: "minecraft:bundle"
 			id: "60BE3EE43964D9CA"
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "theabyss:pocket_dimension"
-					id: "57C0733FC1E59BE9"
-					title: "&l 주머니"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "theabyss:pocket_dimension"
+				id: "57C0733FC1E59BE9"
+				title: "&l 주머니"
+				type: "dimension"
+			}]
 			title: "&f&l[ ✧ 주머니 ]"
 			x: 0.0d
 			y: 5.5d
-			rewards: [ ]
 		}
 		{
 			icon: "ae2:singularity"
@@ -729,14 +673,12 @@
 				}
 			]
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "ae2:spatial_storage"
-					id: "20A75106B2F9F040"
-					title: "&l 끝없는 데이터"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "ae2:spatial_storage"
+				id: "20A75106B2F9F040"
+				title: "&l 끝없는 데이터"
+				type: "dimension"
+			}]
 			title: "&f&l[ ✧ 끝없는 데이터 ]"
 			x: 20.0d
 			y: 5.5d
@@ -745,18 +687,15 @@
 			icon: "mekanism_extras:enriched_spectrum"
 			id: "38D2516656762F8E"
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "theabyss:spectral_world"
-					id: "1F8CBD70492087DC"
-					title: "&l 스펙트랄 월드"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "theabyss:spectral_world"
+				id: "1F8CBD70492087DC"
+				title: "&l 스펙트랄 월드"
+				type: "dimension"
+			}]
 			title: "&f&l[ ✧ 스펙트랄 월드 ]"
 			x: 20.0d
 			y: 3.0d
-			rewards: [ ]
 		}
 		{
 			icon: "celestial_artifacts:abyss_core"
@@ -778,7 +717,12 @@
 									Name: "dmg"
 									Operation: 0
 									Slot: "mainhand"
-									UUID: [I; 1, 1, 1, 1]
+									UUID: [I;
+										1
+										1
+										1
+										1
+									]
 								}
 								{
 									Amount: 3
@@ -786,7 +730,12 @@
 									Name: "spd"
 									Operation: 0
 									Slot: "mainhand"
-									UUID: [I; 1, 1, 1, 2]
+									UUID: [I;
+										1
+										1
+										1
+										2
+									]
 								}
 								{
 									Amount: -1.5d
@@ -794,7 +743,12 @@
 									Name: "reach"
 									Operation: 0
 									Slot: "mainhand"
-									UUID: [I; 1, 1, 1, 3]
+									UUID: [I;
+										1
+										1
+										1
+										3
+									]
 								}
 							]
 							Damage: 0
@@ -807,7 +761,6 @@
 					type: "item"
 				}
 				{
-					count: 1
 					id: "72685FC7FCDD9704"
 					item: "moreup:boss_essence_high"
 					type: "item"
@@ -839,18 +792,15 @@
 			icon: "celestial_artifacts:angel_pearl"
 			id: "5B84FEAB5F9562A6"
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "aether:the_aether"
-					id: "4AB80D55E355B5D8"
-					title: "&l 에덴"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "4AB80D55E355B5D8"
+				title: "&l 에덴"
+				type: "dimension"
+			}]
 			title: "&f&l[ ✧ 에덴 ]"
 			x: 20.0d
 			y: -2.5d
-			rewards: [ ]
 		}
 		{
 			icon: {
@@ -862,18 +812,15 @@
 			}
 			id: "35D936CDEFB2943D"
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "undergarden:undergarden"
-					id: "634F0F3961D8DF70"
-					title: "&l 지하세계"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "undergarden:undergarden"
+				id: "634F0F3961D8DF70"
+				title: "&l 지하세계"
+				type: "dimension"
+			}]
 			title: "&f&l[ ✧ 지하세계 ]"
 			x: 20.0d
 			y: -5.5d
-			rewards: [ ]
 		}
 	]
 	title: "&6&l제3장 ⟡ 다차원의 성전"

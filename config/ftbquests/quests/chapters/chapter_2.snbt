@@ -61,7 +61,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7AB487225003F34D"
 					team_reward: false
@@ -71,13 +70,11 @@
 			]
 			shape: "gear"
 			size: 1.5d
-			tasks: [
-				{
-					id: "0D90C1E59C6AC598"
-					title: "&5&l[ 🌀 공허의 도약 ]"
-					type: "checkmark"
-				}
-			]
+			tasks: [{
+				id: "0D90C1E59C6AC598"
+				title: "&5&l[ 🌀 공허의 도약 ]"
+				type: "checkmark"
+			}]
 			title: "&5&l[ 🌀 공허의 도약 ]"
 			x: 0.0d
 			y: 0.0d
@@ -111,7 +108,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "70D6D80E57C87CFA"
 					team_reward: false
@@ -119,15 +115,13 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					icon: "quark:cobblestone_bricks"
-					id: "1ACC26A52B9D853F"
-					structure: "dungeoncrawl:dungeon"
-					title: "&7&l[ 🏰 잊혀진 지하 미궁 ]"
-					type: "structure"
-				}
-			]
+			tasks: [{
+				icon: "quark:cobblestone_bricks"
+				id: "1ACC26A52B9D853F"
+				structure: "dungeoncrawl:dungeon"
+				title: "&7&l[ 🏰 잊혀진 지하 미궁 ]"
+				type: "structure"
+			}]
 			title: "&7&l[ 🏰 잊혀진 지하 미궁 ]"
 			x: 0.0d
 			y: -2.0d
@@ -152,7 +146,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 150"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "4F63A80206708557"
 					team_reward: false
@@ -161,16 +154,14 @@
 				}
 			]
 			shape: "hexagon"
-			tasks: [
-				{
-					entity: "minecraft:zombie"
-					icon: "minecraft:zombie_spawn_egg"
-					id: "6F242A04ACC0A4D6"
-					title: "&6&l[ ⚔ 끝없는 투쟁과 전리품 ]"
-					type: "kill"
-					value: 50L
-				}
-			]
+			tasks: [{
+				entity: "minecraft:zombie"
+				icon: "minecraft:zombie_spawn_egg"
+				id: "6F242A04ACC0A4D6"
+				title: "&6&l[ ⚔ 끝없는 투쟁과 전리품 ]"
+				type: "kill"
+				value: 50L
+			}]
 			title: "&6&l[ ⚔ 끝없는 투쟁과 전리품 ]"
 			x: 1.5d
 			y: -1.0d
@@ -195,7 +186,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "38291AF41988860B"
 					team_reward: false
@@ -273,7 +263,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7C91878064DD0A42"
 					team_reward: false
@@ -282,15 +271,13 @@
 				}
 			]
 			shape: "diamond"
-			tasks: [
-				{
-					dimension: "twilightforest:twilight_forest"
-					icon: "twilightforest:twilight_portal_miniature_structure"
-					id: "704EC60C0A7E5663"
-					title: "&5&l[ 🌲 황혼의 장막 속으로 ]"
-					type: "dimension"
-				}
-			]
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				icon: "twilightforest:twilight_portal_miniature_structure"
+				id: "704EC60C0A7E5663"
+				title: "&5&l[ 🌲 황혼의 장막 속으로 ]"
+				type: "dimension"
+			}]
 			title: "&5&l[ 🌲 황혼의 장막 속으로 ]"
 			x: -2.0d
 			y: 0.0d
@@ -316,7 +303,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "7E63437C1C1E16E2"
 					team_reward: false
@@ -328,10 +314,7 @@
 				{
 					count: 2L
 					id: "371A2E3502889A4D"
-					item: {
-						Count: 2
-						id: "minecraft:golden_apple"
-					}
+					item: { Count: 2, id: "minecraft:golden_apple" }
 					type: "item"
 				}
 				{
@@ -371,7 +354,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "75BBBD3167C6D0A5"
 					team_reward: false
@@ -380,16 +362,14 @@
 				}
 			]
 			shape: "hexagon"
-			tasks: [
-				{
-					entity: "minecraft:wither_skeleton"
-					icon: "minecraft:wither_skeleton_skull"
-					id: "57B745C764BBAC86"
-					title: "&4&l[ 🏰 핏빛 성채의 부름 ]"
-					type: "kill"
-					value: 15L
-				}
-			]
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				icon: "minecraft:wither_skeleton_skull"
+				id: "57B745C764BBAC86"
+				title: "&4&l[ 🏰 핏빛 성채의 부름 ]"
+				type: "kill"
+				value: 15L
+			}]
 			title: "&5&l[ 💀 세 개의 제물 ]"
 			x: 8.0d
 			y: 0.5d
@@ -416,7 +396,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "672E6E1FFA530809"
 					team_reward: false
@@ -424,23 +403,20 @@
 					type: "command"
 				}
 				{
-					count: 1
 					id: "71D759CE88C55BA6"
 					item: "moreup:boss_essence_high"
 					type: "item"
 				}
 			]
 			shape: "hexagon"
-			tasks: [
-				{
-					entity: "minecraft:wither"
-					icon: "minecraft:wither_skeleton_spawn_egg"
-					id: "09FED8DEF755E132"
-					title: "&0&l[ ☠ 파괴의 화신, 위더 처치 ]"
-					type: "kill"
-					value: 1L
-				}
-			]
+			tasks: [{
+				entity: "minecraft:wither"
+				icon: "minecraft:wither_skeleton_spawn_egg"
+				id: "09FED8DEF755E132"
+				title: "&0&l[ ☠ 파괴의 화신, 위더 처치 ]"
+				type: "kill"
+				value: 1L
+			}]
 			title: "&0&l[ ☠ 파괴의 화신, 위더 처치 ]"
 			x: 10.5d
 			y: 0.5d
@@ -470,7 +446,12 @@
 									Name: "armor"
 									Operation: 0
 									Slot: "head"
-									UUID: [I; 4, 4, 4, 1]
+									UUID: [I;
+										4
+										4
+										4
+										1
+									]
 								}
 								{
 									Amount: 20
@@ -478,7 +459,12 @@
 									Name: "toughness"
 									Operation: 0
 									Slot: "head"
-									UUID: [I; 4, 4, 4, 2]
+									UUID: [I;
+										4
+										4
+										4
+										2
+									]
 								}
 								{
 									Amount: 1.0d
@@ -486,7 +472,12 @@
 									Name: "kb_res"
 									Operation: 0
 									Slot: "head"
-									UUID: [I; 4, 4, 4, 3]
+									UUID: [I;
+										4
+										4
+										4
+										3
+									]
 								}
 							]
 							Unbreakable: 1b
@@ -506,7 +497,6 @@
 					auto: "enabled"
 					command: "/starlight add @s 50"
 					elevate_perms: true
-					exclude_from_claim_all: false
 					icon: "minecraft:nether_star"
 					id: "64F9318CC0C5C8DD"
 					team_reward: false
@@ -514,13 +504,11 @@
 					type: "command"
 				}
 			]
-			tasks: [
-				{
-					id: "76CCD93E512D4C3E"
-					item: "minecraft:nether_star"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "76CCD93E512D4C3E"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
 			title: "&e&l[ 🌟 진정한 강철의 심장 ]"
 			x: 0.0d
 			y: -6.5d
