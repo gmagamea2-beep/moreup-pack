@@ -33,5 +33,9 @@
   "text.autoconfig.ecologics.option.plains.spawnSquirrels": "청설모 생성",
   "text.autoconfig.ecologics.option.plains.generateWalnutTrees": "호두나무 생성",
   "text.autoconfig.ecologics.option.lushCaves.replaceAzaleaTree": "바닐라 진달래 나무의 참나무 원목을 진달래 원목으로 바꾸기",
-  "text.autoconfig.ecologics.option.lushCaves.generateSurfaceMoss": "표면 이끼 생성"
+  "text.autoconfig.ecologics.option.lushCaves.generateSurfaceMoss": "표면 이끼 생성",
+  "item.ecologics.coconut_chest_boat": "코코넛 상자가 실린 보트",
+  "item.ecologics.walnut_chest_boat": "호두나무 상자가 실린 보트",
+  "item.ecologics.azalea_chest_boat": "진달래 상자가 실린 보트",
+  "item.ecologics.flowering_azalea_chest_boat": "꽃 핀 진달래 상자가 실린 보트"
 }

@@ -1,3 +1,7 @@
 {
-  "neruina.ticking.player_killed": "오류를 일으킨 플레이어를 잡아 %s을(를) 처치했다. (처치 대신 추방하려면 설정에서 'kill_players_instead'를 끄세요)"
+  "neruina.ticking.player_killed": "오류를 일으킨 플레이어를 잡아 %s을(를) 처치했다. (처치 대신 추방하려면 설정에서 'kill_players_instead'를 끄세요)",
+  "commands.neruina.info.block_state": "[%s] 블록이 정지되었습니다.",
+  "commands.neruina.reload": "설정을 다시 불러왔습니다.",
+  "commands.neruina.report.test.fail": "자동 보고: 실패",
+  "commands.neruina.report.test.pass": "자동 보고: 통과"
 }

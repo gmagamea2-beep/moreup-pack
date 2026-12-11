@@ -1,3 +1,5 @@
 {
-  "config.jade.plugin_gravestone.grave": "무덤"
+  "config.jade.plugin_gravestone.grave": "무덤",
+  "message.gravestone.restore.replace": "교체",
+  "message.gravestone.restore.add": "추가"
 }

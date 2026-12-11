@@ -56,5 +56,7 @@
   "item.edenring.onyx_chestplate": "오닉스 흉갑",
   "item.edenring.onyx_leggings": "오닉스 레깅스",
   "item.edenring.onyx_boots": "오닉스 부츠",
-  "container.edenring.onyx_infuser": "오닉스 주입기"
+  "container.edenring.onyx_infuser": "오닉스 주입기",
+  "block.edenring.alaespes": "알라에스페스",
+  "block.edenring.alaespes_small": "작은 알라에스페스"
 }

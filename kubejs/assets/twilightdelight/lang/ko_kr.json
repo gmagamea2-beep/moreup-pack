@@ -88,5 +88,6 @@
   "item.twilightdelight.torchberry_ice_cream": "토치베리 아이스크림",
   "item.twilightdelight.torchberry_milkshake": "토치베리 밀크셰이크",
   "item.twilightdelight.torchberry_venison_sandwich": "토치베리 사슴고기 샌드위치",
-  "item.twilightdelight.twilight_ice_cream": "황혼 아이스크림"
+  "item.twilightdelight.twilight_ice_cream": "황혼 아이스크림",
+  "twilightdelight.tooltip.chance": "%2$s%% 확률로 %1$s"
 }

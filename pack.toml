@@ -1,12 +1,12 @@
 name = "More Up"
 author = "More Up"
-version = "1.14.6"
+version = "1.14.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "aaf3c1c3b2780de666f1b7ee5cd8f1fb83b2f176b437f0fe0b35951cf9af6dfc"
+hash = "45a7575abccec742fe1ed3f2f037b966ec5b2b2e9671e4d51e1c341ffefbfce4"
 
 [versions]
 forge = "47.4.10"

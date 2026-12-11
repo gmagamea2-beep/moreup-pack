@@ -42,5 +42,6 @@
   "tag.item.supplementaries.sacks": "자루",
   "tag.item.supplementaries.sign_posts": "푯말",
   "tag.item.supplementaries.wattle_and_daub": "흙벽",
-  "tag.item.supplementaries.weapon_projectile_overlay_blacklist": "무기 투사체 표시 차단 목록"
+  "tag.item.supplementaries.weapon_projectile_overlay_blacklist": "무기 투사체 표시 차단 목록",
+  "commands.supplementaries.registry.elements_count": "항목 수: %s"
 }

@@ -2749,6 +2749,10 @@ file = "kubejs/assets/adhooks/lang/ko_kr.json"
 hash = "0d98e2cbd612e746749d4710c7520e35bfd86ba056d2b5936b79f557c25cb4e4"
 
 [[files]]
+file = "kubejs/assets/advanced_ae/lang/ko_kr.json"
+hash = "836c1595d3ba5e757169444c3ab01e6e2c765b4cfb9e39fcbd6407e848fa2a82"
+
+[[files]]
 file = "kubejs/assets/advgenerators/lang/ko_kr.json"
 hash = "3b91ff1267a6310086c4077e9801c025497122dac426e6b659a2f4e39b8b7214"
 
@@ -3022,7 +3026,7 @@ hash = "431e23fead3a43616c8d4d1ff19495f4ef9c85bf6161099a08864d7ae912474d"
 
 [[files]]
 file = "kubejs/assets/culturaldelights/lang/ko_kr.json"
-hash = "97f8cc03a8d326c3f038f69f0975ae69053751aecb8b6294d8340f4871be5bb8"
+hash = "1b3f8a2ed41fdc11d32db97b6662e13885760e3896b872c7bc6c5b8bd4b1388b"
 
 [[files]]
 file = "kubejs/assets/curios/lang/ko_kr.json"
@@ -3090,11 +3094,11 @@ hash = "84381f7c560857fe5b9c7fbb478b0c48231311be8ace2561e4a50170909f240f"
 
 [[files]]
 file = "kubejs/assets/ecologics/lang/ko_kr.json"
-hash = "dd86c79a0059152c8d4431675c87aaa647b9fa5f8f8dddace449a53bc9133490"
+hash = "442bdc85c41113e8045018b5f7dbb6752de08771578e4eba350fbc99378d56f3"
 
 [[files]]
 file = "kubejs/assets/edenring/lang/ko_kr.json"
-hash = "29d566cdff28af6c45091c01b006c0d473809e75120f22da554dcad0895c1f1a"
+hash = "bcf2fe3347e3f7d8497201ddcb85bb6774137ed5a4d825bdeaf2baf9bead3cd2"
 
 [[files]]
 file = "kubejs/assets/effortlessbuilding/lang/ko_kr.json"
@@ -3114,7 +3118,7 @@ hash = "d6df986a4ca9049a2c02ded04b68cb6d294c7a60c9c7437fe28a1bfa9730de46"
 
 [[files]]
 file = "kubejs/assets/enderio/lang/ko_kr.json"
-hash = "ab6474ef0dd35abe8a0a62de1b936649b86799eadeee09a014d0c226b27764b7"
+hash = "b8054d1c97200fd9e54e0b45f5c2758ebd204d6c5ad2cd9d01147c39d14a0e71"
 
 [[files]]
 file = "kubejs/assets/endersdelight/lang/ko_kr.json"
@@ -3122,7 +3126,7 @@ hash = "9130e197b277070a3bd8f7253c8fcd872df8d383d831487a2458384b309c2701"
 
 [[files]]
 file = "kubejs/assets/endertanks/lang/ko_kr.json"
-hash = "5fd1ffb3aac9d6ea621e75f84580d8ee7247b7a168ff83f5d4d5f7303511d0d4"
+hash = "a46d61d0073eb5e904f734d75a90f2db988fdc01356be098c9a0e61ed96b62c2"
 
 [[files]]
 file = "kubejs/assets/endertrigon/lang/ko_kr.json"
@@ -3158,7 +3162,7 @@ hash = "6db7ee9392374e10a91175f26577a6cfa34cc7c8f87500190aea6b6fff4cc52c"
 
 [[files]]
 file = "kubejs/assets/enigmaticlegacy/lang/ko_kr.json"
-hash = "8cc76b9ac49a65d9c49644a07337859fab92decf67e72c7b5d964421fdf3cab9"
+hash = "d7268962f8900986f17db51c5332ff45893311737922d333a5e062d324f88fd4"
 
 [[files]]
 file = "kubejs/assets/entityculling/lang/ko_kr.json"
@@ -3262,7 +3266,7 @@ hash = "5e8af16bb88cf6f0c8c2ff3ad45643bb39d0bf3b4713d4223c9fe1ab0de07bd1"
 
 [[files]]
 file = "kubejs/assets/gravestone/lang/ko_kr.json"
-hash = "6670575bf58cc3ee379712d84034f5f767e96907556000ea8ec3791ce0e859cb"
+hash = "f60f0c2c6aace919fef7bd8e1541901958c86bcbeb25dfb74dd7b02056e2c6b8"
 
 [[files]]
 file = "kubejs/assets/great-scrollable-tooltips/lang/ko_kr.json"
@@ -3395,6 +3399,10 @@ hash = "45a5f56eba6066ad05c70988a32b72c50cfeb6e35857739bd582007011ea002b"
 [[files]]
 file = "kubejs/assets/l2complements/lang/ko_kr.json"
 hash = "c3980a8b29d3b0e27b8872e0ed8c13e5a3ed22e0a3d8a460a6179b31d3a599f5"
+
+[[files]]
+file = "kubejs/assets/languagereload/lang/ko_kr.json"
+hash = "e118e46febb4266b75d0974b7e72acef22f42d63fbd5a666e79c53d0f3b30f6b"
 
 [[files]]
 file = "kubejs/assets/laserio/lang/ko_kr.json"
@@ -3842,7 +3850,7 @@ hash = "8515373c3b46cc527df9e5661b8327d31c93d1534517e5698235f31012042554"
 
 [[files]]
 file = "kubejs/assets/neruina/lang/ko_kr.json"
-hash = "28e590733d412231b70586d728bea8b4010e825c0a1c6b32d0bac5d57dcba291"
+hash = "e24329662d6904c078fb87912c1dc321cb078e427115d55d4c6a49e4f9cfbc92"
 
 [[files]]
 file = "kubejs/assets/netherportalfix/lang/ko_kr.json"
@@ -4030,7 +4038,7 @@ hash = "15b65a554b431db0ce2464c04850430a65db22a1e30aae8e65c2546d68cde1f5"
 
 [[files]]
 file = "kubejs/assets/supplementaries/lang/ko_kr.json"
-hash = "9a7938ca8e24eaad1a4509e80aee4cb5193f631713858d43eb0c07a8f3221f29"
+hash = "1299c2d8bc813b46824d1681b6a1f6cdb7fdcfb9efff1c23a9b65214fd793a3a"
 
 [[files]]
 file = "kubejs/assets/terrablender/lang/ko_kr.json"
@@ -4078,7 +4086,7 @@ hash = "ab608ab44ed65358968cd33219c9ec9901a5f423b28d58e8177b4815c831b555"
 
 [[files]]
 file = "kubejs/assets/twilightdelight/lang/ko_kr.json"
-hash = "886d4f2f49c8461d5f2a90ab16eb990848f206f2d8f6a80552218134d1f3c107"
+hash = "6175a5bd217f8a1b3cec6d57805fec0c3962d9f04931810f64f0c74690947e92"
 
 [[files]]
 file = "kubejs/assets/twilightforest/lang/ko_kr.json"
