@@ -1186,7 +1186,7 @@ hash = "56acf4843257d16c96e0bed3cc5e382fd277ba602377b39808d4e723ea2e6249"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_3.snbt"
-hash = "9bafad9610b5e4a37d3a80a4b1dce4ca24fa0fdd53a2fcc7dac244417b07273b"
+hash = "ece78e41197d442bc64d7b65dfc0891c390c373730b1e06396158f35e051decb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/chapter_4.snbt"
@@ -5964,7 +5964,7 @@ metafile = true
 
 [[files]]
 file = "mods/moreup-core.pw.toml"
-hash = "a7b36aca272bd7ac077eb96d880b42b399d2050e5f0b7ab9448a64d2439d89ca"
+hash = "aa13ee9dbe9954b742b62e52f3029ce544e5ddaf1960b2823582a0e78d102aaa"
 metafile = true
 
 [[files]]
