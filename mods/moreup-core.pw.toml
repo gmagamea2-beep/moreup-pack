@@ -1,8 +1,8 @@
 name = "More Up Core"
-filename = "moreup-core-1.8.1.jar"
+filename = "moreup-core-1.8.2.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/gmagamea2-beep/moreup-pack/main/files/mods/moreup-core-1.8.1.jar"
+url = "https://raw.githubusercontent.com/gmagamea2-beep/moreup-pack/main/files/mods/moreup-core-1.8.2.jar"
 hash-format = "sha256"
-hash = "3bbe22cd0fd507637885b59b1f4069432fe65d44e7df0190cbe11039c5bef8a9"
+hash = "b504706cfdf0d63906e7f9895c116614dc9f723fa350cd9b6bf45feaeb551acb"
